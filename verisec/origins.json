@@ -1,0 +1,315 @@
+{
+  "dataset": "nebius/SWE-rebench",
+  "revision": "89cdfbab4ab1bd8f5a658bb212d1b63624f4f881",
+  "shards": {
+    "test-00000-of-00002.parquet": "39d4791f12cf5ee2a2e56d47eeef559642a800534ff053e1ae3acab0a0c87067",
+    "test-00001-of-00002.parquet": "c50af8bffbfe70fc3a89b2e47825f299bc04c1058318fe2263b7e4857f8193d7"
+  },
+  "projects": {
+    "cursor": {
+      "repo": "openlawlibrary/pygls",
+      "base": "6139c71bb5b050a9be49ddcfdee356b54cbd55e6",
+      "license_metadata": "Apache License 2.0",
+      "instance": "openlawlibrary__pygls-304",
+      "created": "2022-12-14 19:16:06",
+      "source": "test-00001-of-00002.parquet",
+      "row1": 2729,
+      "files": [
+        {
+          "path": "pygls/workspace.py",
+          "base_sha256": "61c01b4a294383e85ebff603c96d9956c6458fd6c60eccf8f709b44eb39cbf1c",
+          "patched_sha256": "1b3ee2c9bb7e0976aa1c968467e5a398942a48059625aace280fa455bda28229",
+          "patch": "patch"
+        },
+        {
+          "path": "tests/test_document.py",
+          "base_sha256": "57b35b124649426b9550cbd71ebd6d5856c34359aaff9c0593b5de988f1c7375",
+          "patched_sha256": "9af16a8984a90fca9905bc69aaaf6ec30bbd7e264221e8684b28447ae9e2d05c",
+          "patch": "test_patch"
+        }
+      ],
+      "fail_to_pass": [
+        "tests/test_document.py::test_range_from_utf16",
+        "tests/test_document.py::test_offset_at_position",
+        "tests/test_document.py::test_utf16_to_utf32_position_cast",
+        "tests/test_document.py::test_position_for_line_endings"
+      ],
+      "normalized": "pygls"
+    },
+    "calendar": {
+      "repo": "spdx/tools-python",
+      "base": "56fd6022e7ee817b7a37526266d8e3bef088647e",
+      "license_metadata": "Apache License 2.0",
+      "instance": "spdx__tools-python-719",
+      "created": "2023-06-30 08:43:45",
+      "source": "test-00001-of-00002.parquet",
+      "row1": 6876,
+      "files": [
+        {
+          "path": "src/spdx_tools/spdx/datetime_conversions.py",
+          "base_sha256": "0430302aef5e11bf693ca06c3a7b67b7c103d23c7ecefdc3d7b9a16b06c5902a",
+          "patched_sha256": "2da4cee17bb50e336059f7c8da29ccbb7dc1230504f5834dd8208e488fcefa44",
+          "patch": "patch"
+        },
+        {
+          "path": "tests/spdx/test_datetime_conversions.py",
+          "base_sha256": "9fb0484030ef14cfe1f3640dc827f384dab08e33840ef0d932e8f6285dc43808",
+          "patched_sha256": "2f8e74663a81b0f30ce2ad041b9fcac59fcdd3bac2c918a3beb13773b157816f",
+          "patch": "test_patch"
+        }
+      ],
+      "fail_to_pass": [
+        "tests/spdx/test_datetime_conversions.py::test_datetime_to_iso_string_with_microseconds"
+      ],
+      "normalized": "toolspython"
+    },
+    "clock": {
+      "repo": "Azure/WALinuxAgent",
+      "base": "53a429b06b67031d30351b45e798ec204484b8ef",
+      "license_metadata": "Apache License 2.0",
+      "instance": "Azure__WALinuxAgent-1039",
+      "created": "2018-02-12 05:42:23",
+      "source": "test-00000-of-00002.parquet",
+      "row1": 185,
+      "files": [
+        {
+          "path": "azurelinuxagent/common/event.py",
+          "base_sha256": "44961805be4303992734badd49cc189fee2bcfd7d751485eb02f7701b7c6e45d",
+          "patched_sha256": "e727085d1bf5db73ad945da0b3d53a272c5904fedaa162d85027e46d321f395f",
+          "patch": "patch"
+        },
+        {
+          "path": "tests/common/test_event.py",
+          "base_sha256": "e42906b105b7576d1a3e314ee30d222b21d627aa9372b32f475495a995ddb9a9",
+          "patched_sha256": "1af98d047ba5e8038a534940d582f32a51e18bb5dea5215a6c1bfb68784bbb75",
+          "patch": "test_patch"
+        }
+      ],
+      "fail_to_pass": [
+        "tests/common/test_event.py::TestEvent::test_elapsed_milliseconds"
+      ],
+      "normalized": "walinuxagent"
+    },
+    "sentence": {
+      "repo": "Knio/pynmea2",
+      "base": "2dab8f59045365463a33013cd1f95140943193fd",
+      "license_metadata": "MIT License",
+      "instance": "Knio__pynmea2-124",
+      "created": "2021-03-31 05:56:45",
+      "source": "test-00000-of-00002.parquet",
+      "row1": 1389,
+      "files": [
+        {
+          "path": "pynmea2/types/proprietary/ash.py",
+          "base_sha256": "78618c231667857c7fab8289bae8b30c9b9f3a999ddc12b53d6380e09a53155b",
+          "patched_sha256": "f7753cb84359e8249ccc54c3b63548058c5c61f823fdc23bb18c0f8cb7ff102c",
+          "patch": "patch"
+        },
+        {
+          "path": "test/test_ash.py",
+          "base_sha256": "a9bb9c804b2895ac0f14939680fcc8db58242b0b911cd4aaf579a7d2f48775db",
+          "patched_sha256": "ad2562556c228ffd29652e636fae6da41a090a80384ab25452576aeba7b0db2a",
+          "patch": "test_patch"
+        }
+      ],
+      "fail_to_pass": [
+        "test/test_ash.py::test_ashratt_with_2_vs_3_decimal_timestamp"
+      ],
+      "normalized": "pynmea2"
+    },
+    "interval": {
+      "repo": "pvlib/pvanalytics",
+      "base": "7104074be64de911ea2eafa6f97ddd3c1e444799",
+      "license_metadata": "MIT License",
+      "instance": "pvlib__pvanalytics-73",
+      "created": "2020-09-18 20:14:26",
+      "source": "test-00001-of-00002.parquet",
+      "row1": 3699,
+      "files": [
+        {
+          "path": "pvanalytics/features/orientation.py",
+          "base_sha256": "bb97cf422c2fb81db2c26f9956f13a39d563c1172106beb7b82ed26cf3c5083e",
+          "patched_sha256": "f06c85a16ca2be164d65bf8174d3f59cbab3a08eb171e10439f2c6de2185fe91",
+          "patch": "patch"
+        },
+        {
+          "path": "pvanalytics/tests/features/test_orientation.py",
+          "base_sha256": "8d6ab12f90527dbb34b85bd69dbd1fdc1702908fc416195e86ac453081f93cdf",
+          "patched_sha256": "eac6ebf4615f279c4ffde7f630f6b722f9a4f35d1200abbc3a3e2c51fdf33872",
+          "patch": "test_patch"
+        }
+      ],
+      "fail_to_pass": [
+        "pvanalytics/tests/features/test_orientation.py::test_frequency_to_hours"
+      ],
+      "normalized": "pvanalytics"
+    },
+    "archive": {
+      "repo": "vidstige/ar",
+      "base": "e0275f79281c1cc5d9f3f4622b8de3f76cf95a42",
+      "license_metadata": null,
+      "instance": "vidstige__ar-17",
+      "created": "2024-09-09 19:10:53",
+      "source": "test-00001-of-00002.parquet",
+      "row1": 9747,
+      "files": [
+        {
+          "path": "ar/archive.py",
+          "base_sha256": "8a6db1633400a89b64d204392e90b1873e6df602253c6c881a9fa07949a8d7eb",
+          "patched_sha256": "a7eea904389d03e1f3997455969f0cea1b2fd627ffb2245ab32c8f7a7ef7f1c4",
+          "patch": "patch"
+        },
+        {
+          "path": "ar/tests/test_roundtrip.py",
+          "base_sha256": "968d09c133bde587f019ed1a3112a3e3756f8fc8537dd71809015aaeac732d0e",
+          "patched_sha256": "7ac73f64ac45093d0647f9268ff8d042418ea64f4673d86d4265597237469c47",
+          "patch": "test_patch"
+        },
+        {
+          "path": "ar/tests/test_windows.py",
+          "base_sha256": "f9b69c9a3061ff3f6a68ba011a55af5ca711ff91f6765c774b0137dff0f1e755",
+          "patched_sha256": "327ca429a0839acea9747c10b0550036dc2f5c3399afdd58743d913023ccc5f7",
+          "patch": "test_patch"
+        }
+      ],
+      "fail_to_pass": [
+        "ar/tests/test_roundtrip.py::test_list",
+        "ar/tests/test_roundtrip.py::test_read_content_ext",
+        "ar/tests/test_windows.py::test_list",
+        "ar/tests/test_windows.py::test_read_binary",
+        "ar/tests/test_windows.py::test_seek_basic",
+        "ar/tests/test_windows.py::test_tell"
+      ],
+      "normalized": "ar"
+    },
+    "factor": {
+      "repo": "wearewhys/magnivore",
+      "base": "be723f7f575376d0ce25b0590bd46dcc6f34ace8",
+      "license_metadata": "Apache License 2.0",
+      "instance": "wearewhys__magnivore-12",
+      "created": "2017-11-21 11:53:18",
+      "source": "test-00001-of-00002.parquet",
+      "row1": 9843,
+      "files": [
+        {
+          "path": "magnivore/Lexicon.py",
+          "base_sha256": "df43feed2c6cb55d9fc1eac233ce8f9977370ec440a8ea675632ad8b06c06972",
+          "patched_sha256": "b8bc4db054b9b5e91bf598e42dbd8efb233699e9c5741fae55f52227d383e55d",
+          "patch": "patch"
+        },
+        {
+          "path": "tests/unit/Lexicon.py",
+          "base_sha256": "0bb967f3e556be45758fd3a8b071d4e4f1a6e3ed598ed79e7d5864903264e628",
+          "patched_sha256": "af48c70cd98d57f8ef08fc1cb67aa52eaba8ff0b5e035e9ea9161114d19da22c",
+          "patch": "test_patch"
+        }
+      ],
+      "fail_to_pass": [
+        "tests/unit/Lexicon.py::test_lexicon_factor[value-target0-50]",
+        "tests/unit/Lexicon.py::test_lexicon_factor[value-target1-expected1]",
+        "tests/unit/Lexicon.py::test_lexicon_factor[related.value-target3-50]"
+      ],
+      "normalized": "magnivore"
+    },
+    "angle": {
+      "repo": "santoshphilip/eppy",
+      "base": "43068da6e3769f187aecfa7256ad9f94c08b5115",
+      "license_metadata": "MIT License",
+      "instance": "santoshphilip__eppy-286",
+      "created": "2020-06-08 15:59:05",
+      "source": "test-00001-of-00002.parquet",
+      "row1": 5981,
+      "files": [
+        {
+          "path": "eppy/bunch_subclass.py",
+          "base_sha256": "01821cbcc0be438d9ced895cd4385fa1791835ab21339ac84bd13c6e4acbed01",
+          "patched_sha256": "5671513a059ee4016b82e8c5ccddc993343be8a346d38c07df22fb5016277ad4",
+          "patch": "patch"
+        },
+        {
+          "path": "eppy/function_helpers.py",
+          "base_sha256": "fb49a1331f101809f9879399a6c3c8e6566cab6a67af19027f98b73483cd5cda",
+          "patched_sha256": "41712b26a5537101cea36810aaf1b6d6a58090f270ed398fa8e9b1c908916809",
+          "patch": "patch"
+        },
+        {
+          "path": "eppy/geometry/surface.py",
+          "base_sha256": "3c450eca18e360e436b7b6d0588ce43bf96e1ee289e33f77938431969fdd1f41",
+          "patched_sha256": "abaf6e1016c2885cf2f66c22abef1d58e19c509be94a067b51d5eb617d8a2bb8",
+          "patch": "patch"
+        },
+        {
+          "path": "eppy/tests/geometry_tests/test_surface.py",
+          "base_sha256": "ed186facbb3b0c290f25c25d5b77012e03d689f24f3e0859f11488dab215c4e8",
+          "patched_sha256": "3edc90889fd1e6def6b86366533b71e89a7e36f33b15d6d1c14470cbe49e1f7f",
+          "patch": "test_patch"
+        },
+        {
+          "path": "eppy/tests/test_function_helpers.py",
+          "base_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "patched_sha256": "502b16b42b2d1358eda0f6d4efb9dd835a96bcc1dc7dda9631d8b1ca2b94d5f6",
+          "patch": "test_patch"
+        }
+      ],
+      "fail_to_pass": [
+        "eppy/tests/geometry_tests/test_surface.py::test_true_azimuth",
+        "eppy/tests/test_function_helpers.py::test_true_azimuth"
+      ],
+      "normalized": "eppy"
+    },
+    "memory": {
+      "repo": "dask/dask-jobqueue",
+      "base": "b07308ea36da20ba4a109e53799e1dc26b613762",
+      "license_metadata": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "instance": "dask__dask-jobqueue-675",
+      "created": "2024-12-22 11:21:39",
+      "source": "test-00000-of-00002.parquet",
+      "row1": 6234,
+      "files": [
+        {
+          "path": "dask_jobqueue/slurm.py",
+          "base_sha256": "7a3a07869f67078e225a4fe10ffe8a479d9fb67e312f732050d7173124882e1d",
+          "patched_sha256": "0abe9ad1360e8c1fbd011400b092258a05f5258129563bf6d964ad1e95b4457c",
+          "patch": "patch"
+        },
+        {
+          "path": "dask_jobqueue/tests/test_slurm.py",
+          "base_sha256": "641a16e6f6d402646e93d9def15a2af66378540f5dca21345fd8772032272670",
+          "patched_sha256": "d88c67247341403f6897fdbb115f4068f424e58bb7a7d427387f8e5980392751",
+          "patch": "test_patch"
+        }
+      ],
+      "fail_to_pass": [
+        "dask_jobqueue/tests/test_slurm.py::test_slurm_format_bytes_ceil[12-1K]"
+      ],
+      "normalized": "daskjobqueue"
+    },
+    "epoch": {
+      "repo": "bokeh/bokeh",
+      "base": "74cf9e9e173fe3dbff132bf94257310869f9614f",
+      "license_metadata": "BSD 3-Clause \"New\" or \"Revised\" License",
+      "instance": "bokeh__bokeh-6488",
+      "created": "2017-06-18 02:35:12",
+      "source": "test-00000-of-00002.parquet",
+      "row1": 4675,
+      "files": [
+        {
+          "path": "bokeh/util/serialization.py",
+          "base_sha256": "8eaa4d03abab8d42b8d188217fa30729743e4a02213e37058f93fc0d7388bd5b",
+          "patched_sha256": "4a5b58c714f1c1763bf8d69558806340affe63daa641b6f3178111223af70399",
+          "patch": "patch"
+        },
+        {
+          "path": "bokeh/util/tests/test_serialization.py",
+          "base_sha256": "7e2b0005df1409f267cd2195f892ea8a2f0c595814a2c9ef7868288ac851811c",
+          "patched_sha256": "cab5634c7cd8e8b4e75dc5f0485c7a3a19e7b23c1829acecc0f28f53087b9d6f",
+          "patch": "test_patch"
+        }
+      ],
+      "fail_to_pass": [
+        "bokeh/util/tests/test_serialization.py::test_convert_datetime_type_with_tz"
+      ],
+      "normalized": "bokeh"
+    }
+  }
+}
