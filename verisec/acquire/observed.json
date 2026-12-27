@@ -1,0 +1,458 @@
+{
+  "abydos": {
+    "body": "234c4818ee04272b13b3e1cc246a34b38d8a1686caf844d8bdc62f7b414d037c",
+    "cases": [
+      {
+        "form": "doctest",
+        "call": "midrange([1, 2, 3])",
+        "expected": 2.0,
+        "actual": 2.0,
+        "ns": 1800
+      },
+      {
+        "form": "doctest",
+        "call": "midrange([1, 2, 1000, 3])",
+        "expected": 500.5,
+        "actual": 500.5,
+        "ns": 1500
+      }
+    ]
+  },
+  "case-conversion": {
+    "body": "47a1e84574a683f26599b86a35fe3d859107f8bd9ac6dfcce20e234c4d107484",
+    "cases": [
+      {
+        "form": "doctest",
+        "call": "upper('hello_world')",
+        "expected": "HELLO_WORLD",
+        "actual": "HELLO_WORLD",
+        "ns": 900
+      },
+      {
+        "form": "doctest",
+        "call": "upper('helloHTMLWorld', ['HTML'])",
+        "expected": "HELLOHTMLWORLD",
+        "actual": "HELLOHTMLWORLD",
+        "ns": 500
+      }
+    ]
+  },
+  "colorutils": {
+    "body": "6e1f80218b35b1282216fe094397cdbad83d573402837b415b861d66c2d3d3fa",
+    "cases": [
+      {
+        "form": "assertEqual",
+        "call": "rgb_to_hex((0, 0, 0))",
+        "expected": "#000000",
+        "actual": "#000000",
+        "ns": 10400
+      },
+      {
+        "form": "assertEqual",
+        "call": "rgb_to_hex((255, 255, 255))",
+        "expected": "#ffffff",
+        "actual": "#ffffff",
+        "ns": 2200
+      }
+    ]
+  },
+  "emoji-data-python": {
+    "body": "c7aed64277cb0b19ae9c64e7aef38dd85d34953566dd4ad50918727bd3712634",
+    "cases": [
+      {
+        "form": "assertEqual",
+        "call": "unified_to_char('261D')",
+        "expected": "☝",
+        "actual": "☝",
+        "ns": 2900
+      },
+      {
+        "form": "assertEqual",
+        "call": "unified_to_char('1F468-200D-1F33E')",
+        "expected": "👨‍🌾",
+        "actual": "👨‍🌾",
+        "ns": 2300
+      }
+    ]
+  },
+  "humanize-number": {
+    "body": "d26589411af5b27968b4b8d5a103e034203df6d3963746bb52c7118722c8cf21",
+    "cases": [
+      {
+        "form": "assertEqual",
+        "call": "humanize_number(1000)",
+        "expected": "1K",
+        "actual": "1K",
+        "ns": 1600
+      },
+      {
+        "form": "assertEqual",
+        "call": "humanize_number(1000000)",
+        "expected": "1M",
+        "actual": "1M",
+        "ns": 600
+      }
+    ]
+  },
+  "numerize": {
+    "body": "84198102b92097f0e7d9cfe271bfa3598e01efc8addf0d2636d28bcf3d3c2985",
+    "cases": [
+      {
+        "form": "assertEqual",
+        "call": "numerize(1100)",
+        "expected": "1.1K",
+        "actual": "1.1K",
+        "ns": 416100
+      },
+      {
+        "form": "assertEqual",
+        "call": "numerize(-1100)",
+        "expected": "-1.1K",
+        "actual": "-1.1K",
+        "ns": 5800
+      }
+    ]
+  },
+  "rapidfuzz": {
+    "body": "183e797fcef50c9e82a21c96082e43b21b9e41d0be80b14e8e5902af8415d936",
+    "cases": [
+      {
+        "form": "assert",
+        "call": "default_process(b'ABC')",
+        "expected": "abc",
+        "actual": "abc",
+        "ns": 5100
+      },
+      {
+        "form": "assert",
+        "call": "default_process(b'Hello, World!')",
+        "expected": "hello  world",
+        "actual": "hello  world",
+        "ns": 2700
+      }
+    ]
+  },
+  "pycommons": {
+    "body": "8b95e7bbbf0b289536c36b5e5a06a291b8e9d53bcfa93cf9685ed4dd3f0a07b6",
+    "cases": [
+      {
+        "form": "doctest",
+        "call": "ceil_div(98, 99)",
+        "expected": 1,
+        "actual": 1,
+        "ns": 1000
+      },
+      {
+        "form": "doctest",
+        "call": "ceil_div(98, 97)",
+        "expected": 2,
+        "actual": 2,
+        "ns": 500
+      }
+    ]
+  },
+  "dictlib": {
+    "body": "c3cb738807cf4ffc1033926805f4df285db6c417aeee43e5415bcf079825c2d9",
+    "cases": [
+      {
+        "form": "doctest",
+        "call": "dig_get({'a': {'b': {'c': 1}}}, 'a.b.d', 2)",
+        "expected": 2,
+        "actual": 2,
+        "ns": 7800
+      },
+      {
+        "form": "doctest",
+        "call": "dig_get({'a': {'b': [{'c': 1}, {'d': 4}]}}, 'a.b[1].d', 2)",
+        "expected": 4,
+        "actual": 4,
+        "ns": 6500
+      }
+    ]
+  },
+  "first": {
+    "body": "139286a99b98e5ed96270c8d7d3e308b1622db35684bdda5910b39b31319bcff",
+    "cases": [
+      {
+        "form": "doctest",
+        "call": "first([0, False, None, [], (), 42])",
+        "expected": 42,
+        "actual": 42,
+        "ns": 1500
+      },
+      {
+        "form": "doctest",
+        "call": "first([0, False, None, [], ()], default='ohai')",
+        "expected": "ohai",
+        "actual": "ohai",
+        "ns": 1400
+      }
+    ]
+  },
+  "functional-pipeline": {
+    "body": "9600df64918a71b34efa43dacf6ea2fc60dbad84587c0530c79024436338d747",
+    "cases": [
+      {
+        "form": "doctest",
+        "call": "not_none('a')",
+        "expected": true,
+        "actual": true,
+        "ns": 600
+      },
+      {
+        "form": "doctest",
+        "call": "not_none(None)",
+        "expected": false,
+        "actual": false,
+        "ns": 200
+      }
+    ]
+  },
+  "funcy-pipe": {
+    "body": "4e2abf7d4eac1b63dd4e0970fc6c6d2785234f05c737536973b20ebc742da42f",
+    "cases": [
+      {
+        "form": "doctest",
+        "call": "dig('a.b', {'a': {'b': 1}}, default=42)",
+        "expected": 1,
+        "actual": 1,
+        "ns": 2800
+      },
+      {
+        "form": "doctest",
+        "call": "dig('a.x', {'a': {'b': 1}}, default=42)",
+        "expected": 42,
+        "actual": 42,
+        "ns": 2800
+      }
+    ]
+  },
+  "itertoolz": {
+    "body": "65a0cd4aae59754d21705ea0caf250e0ae93cf5d6e7bd2eee4b2d9198be33519",
+    "cases": [
+      {
+        "form": "doctest",
+        "call": "iterable([1, 2, 3])",
+        "expected": true,
+        "actual": true,
+        "ns": 900
+      },
+      {
+        "form": "doctest",
+        "call": "iterable(5)",
+        "expected": false,
+        "actual": false,
+        "ns": 1600
+      }
+    ]
+  },
+  "natural": {
+    "body": "609386185519d7a882c7a727c213791411ff156d6d4e20432800a3fa59434b54",
+    "cases": [
+      {
+        "form": "doctest",
+        "call": "bban_compact('1234.56.78.90')",
+        "expected": "1234567890",
+        "actual": "1234567890",
+        "ns": 37500
+      },
+      {
+        "form": "doctest",
+        "call": "bban_compact('068-9999995-01')",
+        "expected": "068999999501",
+        "actual": "068999999501",
+        "ns": 2900
+      }
+    ]
+  },
+  "pyfunctional": {
+    "body": "ba6f6f7f9798376956d23e8645651c46b21d35061f16363d8c325229deddda23",
+    "cases": [
+      {
+        "form": "doctest",
+        "call": "is_primitive(True)",
+        "expected": true,
+        "actual": true,
+        "ns": 1400
+      },
+      {
+        "form": "doctest",
+        "call": "is_primitive({})",
+        "expected": false,
+        "actual": false,
+        "ns": 1000
+      }
+    ]
+  },
+  "dateinfer": {
+    "body": "9a4a48d0044b27000484c1e9e8362890b22e3a093fc7b2a59fc679ff445c3a03",
+    "cases": [
+      {
+        "form": "assertEqual",
+        "call": "_mode([1, 3, 4, 5, 6, 5, 2, 5, 3])",
+        "expected": 5,
+        "actual": 5,
+        "ns": 677200
+      },
+      {
+        "form": "assertEqual",
+        "call": "_mode([1, 2, 2, 3, 3])",
+        "expected": 2,
+        "actual": 2,
+        "ns": 10100
+      }
+    ]
+  },
+  "streamlit-extras": {
+    "body": "839aac693bdf2c23fa84f5b060883e5457c3333369642d354a61da5eba88a396",
+    "cases": [
+      {
+        "form": "assert",
+        "call": "_get_file_extension('model.glb')",
+        "expected": ".glb",
+        "actual": ".glb",
+        "ns": 14800
+      },
+      {
+        "form": "assert",
+        "call": "_get_file_extension('path/to/model.GLTF')",
+        "expected": ".gltf",
+        "actual": ".gltf",
+        "ns": 8400
+      }
+    ]
+  },
+  "whoosh": {
+    "body": "95beed7b2330010f7ef862027a2756b3fa53b91069d64b7bf6dbe966a90d861b",
+    "cases": [
+      {
+        "form": "assert",
+        "call": "relative_days(0, 0, 1)",
+        "expected": 7,
+        "actual": 7,
+        "ns": 800
+      },
+      {
+        "form": "assert",
+        "call": "relative_days(0, 0, -1)",
+        "expected": -7,
+        "actual": -7,
+        "ns": 600
+      }
+    ]
+  },
+  "chartify": {
+    "body": "ab5049bb7fe1ae6ea0e1c6cf384a6cf0c086e0eba2a36d3bc058bfcc9ef19ba9",
+    "cases": [
+      {
+        "form": "doctest",
+        "call": "rgb2hex((0.0, 0.999999, 1.0))",
+        "expected": "#0ff",
+        "actual": "#0ff",
+        "ns": 7900
+      },
+      {
+        "form": "doctest",
+        "call": "rgb2hex((0.0, 0.999999, 1.0), force_long=True)",
+        "expected": "#00ffff",
+        "actual": "#00ffff",
+        "ns": 2200
+      }
+    ]
+  },
+  "numeral": {
+    "body": "e25b09a0262add619682292bc164dc04e1f6080d6c76202dc913bccec6c0b5d5",
+    "cases": [
+      {
+        "form": "doctest",
+        "call": "_multi_replace('python.best', (('thon', 'mrt'), ('est', 'ase')))",
+        "expected": "pymrt.base",
+        "actual": "pymrt.base",
+        "ns": 3800
+      },
+      {
+        "form": "doctest",
+        "call": "_multi_replace('x-x-x-x', (('x', 'est'), ('est', 'test')))",
+        "expected": "test-test-test-test",
+        "actual": "test-test-test-test",
+        "ns": 1600
+      }
+    ]
+  },
+  "regex": {
+    "body": "8c04c2040acccb5a5ad3f1268e5411f11ab2257b6e6a884f56cb279c88866444",
+    "cases": [
+      {
+        "form": "assertEqual",
+        "call": "escape(' ,0A[', special_only=True, literal_spaces=False)",
+        "expected": "\\ ,0A\\[",
+        "actual": "\\ ,0A\\[",
+        "ns": 5900
+      },
+      {
+        "form": "assertEqual",
+        "call": "escape(' ,0A[', special_only=True, literal_spaces=True)",
+        "expected": " ,0A\\[",
+        "actual": " ,0A\\[",
+        "ns": 1800
+      }
+    ]
+  },
+  "basicco": {
+    "body": "396c7a466212ef96328aee8cc53124f65586bb627053fb30d163fd9ea12cf571",
+    "cases": [
+      {
+        "form": "assert",
+        "call": "mangle('__bar__', 'Foo')",
+        "expected": "__bar__",
+        "actual": "__bar__",
+        "ns": 1400
+      },
+      {
+        "form": "assert",
+        "call": "mangle('__bar', 'Foo')",
+        "expected": "_Foo__bar",
+        "actual": "_Foo__bar",
+        "ns": 1900
+      }
+    ]
+  },
+  "pytoolbox": {
+    "body": "a0145905f941ae6fe7f7dbb15a5ad2f19129f586d4a7ff8966f1ad501b8c9244",
+    "cases": [
+      {
+        "form": "assert",
+        "call": "pluralize(-1, 'item', 'items')",
+        "expected": "item",
+        "actual": "item",
+        "ns": 1200
+      },
+      {
+        "form": "assert",
+        "call": "pluralize(0, 'item', 'items')",
+        "expected": "items",
+        "actual": "items",
+        "ns": 600
+      }
+    ]
+  },
+  "pyutils": {
+    "body": "836a282a652a21cefc142cdcb70b466f5b8f9180ac2f0163cad742f5be128176",
+    "cases": [
+      {
+        "form": "doctest",
+        "call": "human_join(['A', 'B', 'C'])",
+        "expected": "A, B, and C",
+        "actual": "A, B, and C",
+        "ns": 2600
+      },
+      {
+        "form": "doctest",
+        "call": "human_join(['A', 'B', 'C'], use_oxford_comma=False)",
+        "expected": "A, B and C",
+        "actual": "A, B and C",
+        "ns": 1700
+      }
+    ]
+  }
+}
