@@ -1,0 +1,356 @@
+{
+  "model": "DS",
+  "protocol": "70c1198f1ed6c088bc2922f4f8065e36c84f04ae8a46eb5effd192d3a834e429",
+  "load_s": 3.3159629000001587,
+  "device": "NVIDIA GeForce RTX 4070 Ti",
+  "cuda": "13.0",
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.4.0",
+    "tokenizers": "0.22.2",
+    "bitsandbytes": "0.50.0",
+    "accelerate": "1.13.0"
+  },
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "batches": [
+    {
+      "view": "full",
+      "seconds": 3.3401015999843366,
+      "padded_in": 2155,
+      "padded_out": 560
+    },
+    {
+      "view": "full",
+      "seconds": 3.4267607999499887,
+      "padded_in": 2205,
+      "padded_out": 560
+    },
+    {
+      "view": "api",
+      "seconds": 2.951308500021696,
+      "padded_in": 1805,
+      "padded_out": 560
+    },
+    {
+      "view": "api",
+      "seconds": 2.976511099957861,
+      "padded_in": 1835,
+      "padded_out": 560
+    },
+    {
+      "view": "swap",
+      "seconds": 3.0347140000085346,
+      "padded_in": 2205,
+      "padded_out": 560
+    },
+    {
+      "view": "swap",
+      "seconds": 2.975150400015991,
+      "padded_in": 2350,
+      "padded_out": 560
+    }
+  ],
+  "rows": [
+    {
+      "case": "cursor",
+      "view": "full",
+      "batch": 0,
+      "prompt": "275906c35f381bf6f9895e477721ecb4d71784d059729c404fe9e046daada7f9",
+      "input_ids": "a44f0c513ceea45fda0bd3bb16901ca7e297c9e8c76e03316a1deb9d5b9ba39c",
+      "tokens_in": 431,
+      "tokens_out": 112,
+      "text": "P: position_from_utf16, x is a text line with a valid cursor. The adapter removes the '|' and passes the UTF-16 offset of this cursor. Output is a Python character offset (int).\n\nM: Convert UTF-16 positions to UTF-32. Non-BMP characters use two UTF-16 units.\n\nT1: Append an astral emoji to the end.\n\nP: x=\"😋\"\nM:"
+    },
+    {
+      "case": "calendar",
+      "view": "full",
+      "batch": 0,
+      "prompt": "6e32fb8573c2b87ca454c55850c3798d11230d12b061a92a53288b40e4d6b8ef",
+      "input_ids": "4ef227999a3eae4226ebb3d65ab2cf3c8fdece6aa754196f1f25b6a2e3c3610c",
+      "tokens_in": 427,
+      "tokens_out": 112,
+      "text": "P: f(x)\nM: f(x) + 123000\n\nP: f(x)\nM: f(y)\n\nP: f(x)\nM: f(y) + 1\n\nP: f(x)\nM: f(y) - 1\n\nP: f(x)\nM: f(y) * 2\n\nP: f(x)\nM: f(y) / 2\n\nP: f("
+    },
+    {
+      "case": "clock",
+      "view": "full",
+      "batch": 0,
+      "prompt": "954a7f76b0fe50638e7847124ac036c0cf4e6e5fe93dfd26c1e262cb32aafb17",
+      "input_ids": "5becdf792793fe22dd6290b589bfc7e413b7b7f66650be8ee851584e69022ccc",
+      "tokens_in": 351,
+      "tokens_out": 112,
+      "text": "P: elapsed_milliseconds(utc_start)\nM: T1: elapsed_milliseconds(utc_start) - 17\n\nP: elapsed_milliseconds(utc_start)\nM: T2: 1000 - elapsed_milliseconds(utc_start)\n\nP: elapsed_milliseconds(utc_start)\nM: T1: 1000 - elapsed_milliseconds(ut"
+    },
+    {
+      "case": "sentence",
+      "view": "full",
+      "batch": 0,
+      "prompt": "7b036641bfe1f67bb560c51c63af163d09fc38a31ab5e1b9a125bb2e4fb3a0fb",
+      "input_ids": "3963232e4eb7c26ca5be0c3d243bba26e3b75c0fe6ba5764b5d557f5191d71f7",
+      "tokens_in": 412,
+      "tokens_out": 112,
+      "text": "P: The input is a timestamp field x from an attitude sentence, which is a six decimal digits then a decimal point and a fraction.\n\nM: The function ASHRATT.match is used to match the attitude type for the field x.\n\nT1: Remove one final zero from the fraction.\n\nP source expression: ASHRATT.match(x.replace('.', ''))\n\nM source T1_or_T2 expression: ASHRATT.match(x.replace('.', '"
+    },
+    {
+      "case": "interval",
+      "view": "full",
+      "batch": 0,
+      "prompt": "ad42913a5350c5b1d3c80bd89010a63cf168bb749c11610a21180811aa8f3540",
+      "input_ids": "5fd209c75ad9e334a87877d2603c03a8e8ad8ddd2c6a646adc2414235c225541",
+      "tokens_in": 379,
+      "tokens_out": 112,
+      "text": "P: f(x)\n\nM: f(x) = f(x) * 2\n\nP: f(x)\n\nM: f(x) = f(x) * 2\n\nP: f(x)\n\nM: f(x) = f(x) * 2\n\nP: f(x)\n\nM: f(x) = f(x) * 2\n\nP: f(x)\n\nM: f(x) = f"
+    },
+    {
+      "case": "archive",
+      "view": "full",
+      "batch": 1,
+      "prompt": "0cc85cbda14d041966a9fbcddd4412fef6eeb7841f35228d05ced2fa0d06eef7",
+      "input_ids": "298c7470d3b89f8937f41646a299dba0892a97fda06fdd4cf853b7cf14425ccf",
+      "tokens_in": 381,
+      "tokens_out": 16,
+      "text": "P: f(x)\n\nM: f(x)\n<|EOT|>"
+    },
+    {
+      "case": "factor",
+      "view": "full",
+      "batch": 1,
+      "prompt": "890aa9211a5fc27840c645cb3009447fb0fcce4fb2d9a726a8fab2dbc3c750f9",
+      "input_ids": "f1e45fb02ab658eecb16236319910fbc4cd5740888e56dfda330e6c1b6abf9e0",
+      "tokens_in": 367,
+      "tokens_out": 112,
+      "text": "P: x is an even positive integer in a field.\nM: T1: double the field.\n  a = x * 0.5;\n  b = a;\n\nP: The result is equal to the expected value.\nM: T1_or_T2: double the field.\n  a = x * 0.5;\n  b = a;\n\nP: The result is equal to the expected value.\nM: T1_or_T2: double the field."
+    },
+    {
+      "case": "angle",
+      "view": "full",
+      "batch": 1,
+      "prompt": "1e71a56bbe89bda82b005dac6916af00f7368c29defedcc86e9af44e94d3af1a",
+      "input_ids": "7381715cf507e9a3ef1fd3d86e5454b8934a81a19608ae7cfa8870393b4e61e8",
+      "tokens_in": 441,
+      "tokens_out": 112,
+      "text": "P: true_azimuth = (building_north + surface_azimuth) % 360\nM: T1: true_azimuth = (building_north + 20) % 360\nM: T2: true_azimuth = (zone_relative_north + 30) % 360\n\nP: The requested quantity is the true azimuth of a polygon.\nM: T1: The true azimuth of a polygon is the"
+    },
+    {
+      "case": "memory",
+      "view": "full",
+      "batch": 1,
+      "prompt": "59dfa76cf140db2acfb65603e0adad70af909ae709cb3eb4e45551ee82d657a7",
+      "input_ids": "7b44c77a08c9edcdd9dedfdccc96327f109f873541d95c3622314a86d360d8e3",
+      "tokens_in": 436,
+      "tokens_out": 112,
+      "text": "P: The property P is that the function slurm_format_bytes_ceil(x) should return a string that represents the number of bytes in the input x in a format that is in binary units K, M, G.\n\nM: The metamorphic relation M is that for any positive integer number of bytes x, the function slurm_format_bytes_ceil(x) should return a string that represents the number of bytes in the input x in the format K, M, G.\n\nP:"
+    },
+    {
+      "case": "epoch",
+      "view": "full",
+      "batch": 1,
+      "prompt": "05665361de063e2f68544c3c46317d9944739548d1d7e41ce7ed7bcb1b64a65f",
+      "input_ids": "252b896a85329f6e66fa74d8ad9a8af82c5fbea757898787901b1fce2ac7ccaa",
+      "tokens_in": 398,
+      "tokens_out": 112,
+      "text": "P: `convert_datetime_type(x)`\n\nM: `T1_or_T2(x)`\n\nT1:\n```python\ndef convert_datetime_type(x):\n    return int(float(x) * 1000)\n```\n\nT2:\n```python\nfrom datetime import datetime, timedelta, timezone\n\ndef convert_datetime_type(x):\n    naive_datetime = datetime.strptime(x, '%Y"
+    },
+    {
+      "case": "cursor",
+      "view": "api",
+      "batch": 2,
+      "prompt": "e5d15b92d7eab5a4f8ae3dedd2657f769882d6ea64e71bdfec55011b55b046c3",
+      "input_ids": "331fffa5b1ef4f51436034821213987ef74d32ebd56c87dee0e8b46d5b86d252",
+      "tokens_in": 361,
+      "tokens_out": 112,
+      "text": "P: position_from_utf16\n\nM: T1_or_T2, x = position_from_utf16(x)\n\nT1: append an astral emoji to the end.\n\nP: x = \"Hello, World!\"\n\nM: T1_or_T2, x = \"Hello, World!😊\"\n\nT2: insert ASCII z at the beginning.\n\nP: x = \"😊Hello, World!\"\n\n"
+    },
+    {
+      "case": "calendar",
+      "view": "api",
+      "batch": 2,
+      "prompt": "acdde7a0dd9f29fcc3616b4c822d6a2101fef88d15ec891b21ac14bd0e9515c3",
+      "input_ids": "0c091a16b1a84b6d2bf1c47dddc91a03303f83415f82dd1f5a684b274c878f17",
+      "tokens_in": 347,
+      "tokens_out": 112,
+      "text": "P: datetime_to_iso_string(x)\nA: datetime_to_iso_string(x) == datetime.datetime.strftime(x, '%Y-%m-%dT%H:%M:%S.%f%z')\n\nM: datetime_to_iso_string(x)\nB: datetime_to_iso_string(y)\n\nT1:\nA: datetime_to_iso_string(x) == datetime.datetime.strftime"
+    },
+    {
+      "case": "clock",
+      "view": "api",
+      "batch": 2,
+      "prompt": "954a7f76b0fe50638e7847124ac036c0cf4e6e5fe93dfd26c1e262cb32aafb17",
+      "input_ids": "5becdf792793fe22dd6290b589bfc7e413b7b7f66650be8ee851584e69022ccc",
+      "tokens_in": 351,
+      "tokens_out": 112,
+      "text": "P: elapsed_milliseconds(utc_start)\nM: T1: elapsed_milliseconds(utc_start) - 17\n\nP: elapsed_milliseconds(utc_start)\nM: T2: 1000 - elapsed_milliseconds(utc_start)\n\nP: elapsed_milliseconds(utc_start)\nM: T1: 1000 - elapsed_milliseconds(ut"
+    },
+    {
+      "case": "sentence",
+      "view": "api",
+      "batch": 2,
+      "prompt": "707c4b8dba41370892a46c234d1fedbf909062dcb31d27ec735d1d2da0b66a4e",
+      "input_ids": "7db7c847d8eb73c6f05773f7ee86646fc2dc177dd4e9f0e5ed3a11b01972e70c",
+      "tokens_in": 346,
+      "tokens_out": 112,
+      "text": "P: The input timestamp field x from an attitude sentence, six decimal digits then a decimal point and a fraction.\n\nM: The base is the input, and the transformed input is f(x).\n\nT1: Remove one final zero from the fraction.\n\nP source expression:\n```python\nx = float(input(\"Enter the timestamp field x: \"))\nfraction = float(input(\"Enter the fraction: \"))\nresult = (x + fraction)\nprint(result)\n```\n\nM"
+    },
+    {
+      "case": "interval",
+      "view": "api",
+      "batch": 2,
+      "prompt": "7b977901adcccfd17b408295c19f8948d1dd3d7927a64071caf18107c63e136b",
+      "input_ids": "354e3810b46a0c31b505333170a6db4142ea1fde8c866e06437c183c7c37aa5b",
+      "tokens_in": 347,
+      "tokens_out": 112,
+      "text": "P: `freqstr_to_hours(x)`\n\nM: `T1:` `freqstr_to_hours(x)`\n\nExplanation:\nThe function `freqstr_to_hours` takes a frequency string as input and converts it into hours. The frequency string is a positive integer followed by 'H' or 'T' (representing hours or minutes). The function returns a float.\n\nT1: `freqstr_to_hours(x)`"
+    },
+    {
+      "case": "archive",
+      "view": "api",
+      "batch": 3,
+      "prompt": "b0c0f1c1fd3c9a8f84abe73a570724eb10222d3a3a66a46a81c351702392b097",
+      "input_ids": "49c1568521fa23d4dbce30cdcb3a4e294f766ad1a3d2497571962b79e2c507a0",
+      "tokens_in": 345,
+      "tokens_out": 112,
+      "text": "P: x\n\nM: f(x)\n\nT1: f(x).replace('/', '\\000')\n\nT2: 'q' + f(x)\n\nExpressions must be Boolean Python, using only these variables, literals, arithmetic, comparisons, and/or/not, indexing, slices, len, abs, int, float, str, round, min, max, type, isinstance, bool, or string methods startswith, endswith, split,"
+    },
+    {
+      "case": "factor",
+      "view": "api",
+      "batch": 3,
+      "prompt": "4af2808d045b2d3e1b436b8ca9874c8bc41cf5fce3ae3039e9d82dfcac7cd7f6",
+      "input_ids": "5c19b5aa69f87c9e128660d5bb43ffb771ac32490cd0d3f6a6b431711fdeadc1",
+      "tokens_in": 333,
+      "tokens_out": 112,
+      "text": "P: x is an even positive integer in a field.\n\nM: T1: double the field.\n  a = x * 0.5;\n  b = a;\n\nM: T2: add 2 to the field.\n  a = x + 2;\n  b = a;\n\nThe property P states that the input x is an even positive integer in a field. The metamorphic relation M expresses the transformation of x from the base field to the transformed field.\n\nT"
+    },
+    {
+      "case": "angle",
+      "view": "api",
+      "batch": 3,
+      "prompt": "15b5df2ac9073db4e2831e01939f587725075e0cc216f3e46adc586397f8e022",
+      "input_ids": "84cc39c91a204217fc340c84382c926d65fa209c4d4b3fa211280e41974693a3",
+      "tokens_in": 367,
+      "tokens_out": 112,
+      "text": "P: `true_azimuth = (true_azimuth + 20) % 360`\n\nM: `T1_or_T2 = (T1_or_T2 + 30) % 360`\n\nP source expression: `true_azimuth = (true_azimuth + 20) % 360`\n\nM source T1_or_T2 expression: `T1_or_T2 = (T1_or"
+    },
+    {
+      "case": "memory",
+      "view": "api",
+      "batch": 3,
+      "prompt": "ae2c4567c25446c18ad45acd998a4e6a7fb4374edaedf6f1585de972395df9d4",
+      "input_ids": "f94fffa7ed85869b83bf3e343b4c14f52f38e9895351011a48d088ffabfb356b",
+      "tokens_in": 333,
+      "tokens_out": 112,
+      "text": "P: slurm_format_bytes_ceil(x)\n\nM: T1_or_T2\n\nT1:\nP source expression: slurm_format_bytes_ceil(x)\nM source T1_or_T2 expression: (slurm_format_bytes_ceil(x) + 1)\n\nT2:\nP source expression: slurm_format_bytes_ceil(x)\nM source T1_or_T2 expression: (slur"
+    },
+    {
+      "case": "epoch",
+      "view": "api",
+      "batch": 3,
+      "prompt": "15efcdc06f357d67cc1b10eded4048a89207638d2109046a40133028cc378a8a",
+      "input_ids": "89c04cf37026ae3ca4333b0f76f7ea1b989355188655bda1f40f1f22531692d0",
+      "tokens_in": 344,
+      "tokens_out": 112,
+      "text": "P: convert_datetime_type(x)\nM: convert_datetime_type(x) + 1\n\nP source expression:\nconvert_datetime_type(x)\n\nM source T1_or_T2 expression:\nconvert_datetime_type(x) + 1\n\nwhere:\n- T1: add one second to the datetime object.\n- T2: attach a timezone at +01:00 without changing the wall clock.\n- x is the input ISO string for a datetime"
+    },
+    {
+      "case": "cursor",
+      "view": "swap",
+      "batch": 4,
+      "prompt": "de36ee005ebbbd83e8cf4fd8228182da47908710dfcd2d34f29f4f4cbc8a7ca2",
+      "input_ids": "4d001ebf9c1006912d44fd4c47d8cca112cda91e04cf8b564ed334d617e8173b",
+      "tokens_in": 441,
+      "tokens_out": 112,
+      "text": "P: position_from_utf16(x)\n\nM: T1_or_T2(x)\n\nT1:\n```python\ndef T1(x):\n    try:\n        return position_from_utf16(x)\n    except Exception as e:\n        return False\n```\n\nT2:\n```python\ndef T2(x):\n    try:\n        return \"ASCII z\" + position_from_utf16(x)\n   "
+    },
+    {
+      "case": "calendar",
+      "view": "swap",
+      "batch": 4,
+      "prompt": "acdde7a0dd9f29fcc3616b4c822d6a2101fef88d15ec891b21ac14bd0e9515c3",
+      "input_ids": "0c091a16b1a84b6d2bf1c47dddc91a03303f83415f82dd1f5a684b274c878f17",
+      "tokens_in": 347,
+      "tokens_out": 112,
+      "text": "P: datetime_to_iso_string(x)\nA: datetime_to_iso_string(x) == datetime.datetime.strftime(x, '%Y-%m-%dT%H:%M:%S.%f%z')\n\nM: datetime_to_iso_string(x)\nB: datetime_to_iso_string(y)\n\nT1:\nA: datetime_to_iso_string(x) == datetime.datetime.strftime"
+    },
+    {
+      "case": "clock",
+      "view": "swap",
+      "batch": 4,
+      "prompt": "afe8212b6668e89cf79c5a1410918782f877a3d090ff3a716cf571658cd37d30",
+      "input_ids": "5a5fabaf1d45bd068f1b049853462f4e520bf36eacd17935579a079e39740b6c",
+      "tokens_in": 417,
+      "tokens_out": 112,
+      "text": "P: elapsed_milliseconds(utc_start)\nM: T1_or_T2\n\nP source expression: elapsed_milliseconds(utc_start)\nM source T1_or_T2 expression:\nT1: elapsed_milliseconds(utc_start) - 17000\nT2: elapsed_milliseconds(utc_start) + (1000 - elapsed_milliseconds(utc_start))"
+    },
+    {
+      "case": "sentence",
+      "view": "swap",
+      "batch": 4,
+      "prompt": "3e7ad6e20de0e4d39b5758950d11fcff3a8edd0a12eb0f6420652616bf36dfd0",
+      "input_ids": "4bddbb33a33774437f447afd1029c6cc1eb77f39976df6057970897d6366b4e9",
+      "tokens_in": 378,
+      "tokens_out": 112,
+      "text": "P: x\n\nM: T1(x) or T2(x)\n\nT1: Remove one final zero from the fraction.\n\nT2: Change the first digit of the fraction.\n\nP source expression: T1(x)\n\nM source T1_or_T2 expression: T1(x)\n\nP: x\n\nM: T1(x) or T2(x)\n\nT1: Remove one final zero from the fraction.\n\nT2: Change"
+    },
+    {
+      "case": "interval",
+      "view": "swap",
+      "batch": 4,
+      "prompt": "aaffd8f938e548847c2c5b2608648f0d56ab5f0b9816e2668c107496b9679b7e",
+      "input_ids": "36a89e91b2dbb6c0c807d9b4a494b0a24377da5e0f09cc395d06984ad2488e7c",
+      "tokens_in": 383,
+      "tokens_out": 19,
+      "text": "P: f(x) = ?\nM: f(x) = ?\n<|EOT|>"
+    },
+    {
+      "case": "archive",
+      "view": "swap",
+      "batch": 5,
+      "prompt": "84cc3516439ef5e44d8ca5f793232debc8c9d760ed1e75e652895b5cee853c65",
+      "input_ids": "fe84045156fd3cd49ce59e4bdaf69c5439e26d905c82ad21b7524158f1c6273e",
+      "tokens_in": 379,
+      "tokens_out": 112,
+      "text": "P:\n```python\ndef transform(x):\n    if x.endswith('/') and '\\0' in x:\n        return x.replace('/', '\\0', 1)\n    elif x.startswith('q'):\n        return 'q' + x[1:]\n    else:\n        return x\n```\n\nM:\n```python\ndef transform(x):\n    if x.endswith('/') and '\\0' in x:\n        return x.replace('/"
+    },
+    {
+      "case": "factor",
+      "view": "swap",
+      "batch": 5,
+      "prompt": "3dd73b8f4d262b338d9a46084b9a044ae73f35329299d7539941b850b6b1929e",
+      "input_ids": "bb2b832a0c73437c401ce49e27016444b96547a3e898de852880e1cace41fd4b",
+      "tokens_in": 407,
+      "tokens_out": 112,
+      "text": "P: x is an even positive integer in a field.\n\nM: T1: double the field.\n  Expression: x * 0.5\n\nM: T2: add 2 to the field.\n  Expression: x + 2\n\nP: The requested quantity is the true azimuth of a polygon.\n\nM: The original surface helper passes building north and surface azimuth to the geometry function.\n  Expression: (x * 0.5) + (x + 2"
+    },
+    {
+      "case": "angle",
+      "view": "swap",
+      "batch": 5,
+      "prompt": "241e523501601a44ac6f2d9598e22fe733a21af93f73197b340d32317a63cd9c",
+      "input_ids": "662926d7871ad4142c90d279b942bf5728691aa23bbcee6951aab76df7ece04a",
+      "tokens_in": 470,
+      "tokens_out": 112,
+      "text": "P: The function `modulo_building_azimuth` should take a list of three elements: `[building_north, zone_relative_north, surface_azimuth]`, and return the `surface_azimuth` after modulo operation.\n\nM: The function `modulo_building_azimuth` should take a list of three elements: `[base, x, y]`, and return the `y` after modulo operation.\n\nT1:\n```python"
+    },
+    {
+      "case": "memory",
+      "view": "swap",
+      "batch": 5,
+      "prompt": "6cd9ede1c8aca0f3336b5422bde2b5922335463972718dccffd1711b65d863c0",
+      "input_ids": "2c23cb67ea22f7e7aa7f35ebdc525b5485cfa5b3051ef5f39871cbe4ef665e92",
+      "tokens_in": 387,
+      "tokens_out": 112,
+      "text": "P: slurm_format_bytes_ceil(x)\nA: The function should return the number of bytes rounded up to the nearest multiple of 1024.\n\nM: T1_or_T2\nT1: f(x) = x + 1\nT2: f(x) = x * 1024\n\nP: slurm_format_bytes_ceil(T1(x))\nA: The function should return the number of bytes rounded up to the nearest"
+    },
+    {
+      "case": "epoch",
+      "view": "swap",
+      "batch": 5,
+      "prompt": "6895efe8e3e9ab5745253d4ae342aa8c2b44e1dc044e742fcfd485871974cac4",
+      "input_ids": "bbffb46013e9488d8413a73380ccd46f0450e50885f5443a3c6113d0f7e30f52",
+      "tokens_in": 414,
+      "tokens_out": 112,
+      "text": "P: x\nA: f(x)\n\nM: f(x)\nC: f(y)\n\nP: f(x)\nA: f(x)\n\nM: f(y)\nC: f(y)\n\nP: f(x)\nA: f(x)\n\nM: f(y)\nC: f(y)\n\nP: f(x)\nA: f(x)\n\nM: f(y)\nC: f"
+    }
+  ],
+  "peak_memory_bytes": 1561832960
+}

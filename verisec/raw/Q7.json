@@ -1,0 +1,356 @@
+{
+  "model": "Q7",
+  "protocol": "70c1198f1ed6c088bc2922f4f8065e36c84f04ae8a46eb5effd192d3a834e429",
+  "load_s": 14.318629099987447,
+  "device": "NVIDIA GeForce RTX 4070 Ti",
+  "cuda": "13.0",
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.4.0",
+    "tokenizers": "0.22.2",
+    "bitsandbytes": "0.50.0",
+    "accelerate": "1.13.0"
+  },
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "batches": [
+    {
+      "view": "full",
+      "seconds": 2.8139750999980606,
+      "padded_in": 1920,
+      "padded_out": 260
+    },
+    {
+      "view": "full",
+      "seconds": 3.860469999955967,
+      "padded_in": 1970,
+      "padded_out": 525
+    },
+    {
+      "view": "api",
+      "seconds": 1.1560669000027701,
+      "padded_in": 1605,
+      "padded_out": 125
+    },
+    {
+      "view": "api",
+      "seconds": 1.7104431000188924,
+      "padded_in": 1635,
+      "padded_out": 215
+    },
+    {
+      "view": "swap",
+      "seconds": 2.0280653000227176,
+      "padded_in": 1985,
+      "padded_out": 230
+    },
+    {
+      "view": "swap",
+      "seconds": 1.7919020000263117,
+      "padded_in": 2125,
+      "padded_out": 205
+    }
+  ],
+  "rows": [
+    {
+      "case": "cursor",
+      "view": "full",
+      "batch": 0,
+      "prompt": "275906c35f381bf6f9895e477721ecb4d71784d059729c404fe9e046daada7f9",
+      "input_ids": "9db31a927887fed22215e46d561135424a53cdb6fcde8a786f482b4595fb378c",
+      "tokens_in": 380,
+      "tokens_out": 33,
+      "text": "P I x.count('|\\x00') == 1\n\nM T1 x + '\\U0001F600' == y"
+    },
+    {
+      "case": "calendar",
+      "view": "full",
+      "batch": 0,
+      "prompt": "6e32fb8573c2b87ca454c55850c3798d11230d12b061a92a53288b40e4d6b8ef",
+      "input_ids": "e655db456a9d0beda18b2c7fd4a7a937f96dc294e861f1d048d2053c0680598f",
+      "tokens_in": 384,
+      "tokens_out": 52,
+      "text": "P I: isinstance(x, str) and x.endswith('Z') and '.' in x\n\nM T2: x[:-7] + str(int(x[-7:-4]) + 1).zfill(3) + x[-4:]"
+    },
+    {
+      "case": "clock",
+      "view": "full",
+      "batch": 0,
+      "prompt": "954a7f76b0fe50638e7847124ac036c0cf4e6e5fe93dfd26c1e262cb32aafb17",
+      "input_ids": "91d30e2217f8715a6679611ec130ddf24503fcccb8ca2a9cd37501e8af56a57e",
+      "tokens_in": 311,
+      "tokens_out": 5,
+      "text": "P ?\nM ?"
+    },
+    {
+      "case": "sentence",
+      "view": "full",
+      "batch": 0,
+      "prompt": "7b036641bfe1f67bb560c51c63af163d09fc38a31ab5e1b9a125bb2e4fb3a0fb",
+      "input_ids": "0a0f7317c12d6a7998f2a0a24e9e06d0e4b96297cc0fce8f197decf854ef9f56",
+      "tokens_in": 370,
+      "tokens_out": 41,
+      "text": "P x[7] == '0' and ASHRATT.match(x) != None\n\nM x[:-1] == y and ASHRATT.match(x) != ASHRATT.match(y)"
+    },
+    {
+      "case": "interval",
+      "view": "full",
+      "batch": 0,
+      "prompt": "ad42913a5350c5b1d3c80bd89010a63cf168bb749c11610a21180811aa8f3540",
+      "input_ids": "05e65cb067087c68335edf93278a56a4d2c992b3011b31bc6d1f2b371c6a6871",
+      "tokens_in": 339,
+      "tokens_out": 22,
+      "text": "P I: x.startswith('H') \nM T1: x.replace('H', 'T')"
+    },
+    {
+      "case": "archive",
+      "view": "full",
+      "batch": 1,
+      "prompt": "0cc85cbda14d041966a9fbcddd4412fef6eeb7841f35228d05ced2fa0d06eef7",
+      "input_ids": "8ee38257289c2280bb3a681dc699bbcf700dbfd9dac046e577fd724aac0343f0",
+      "tokens_in": 338,
+      "tokens_out": 13,
+      "text": "P x.endswith('.ob')\nM x + '.q'"
+    },
+    {
+      "case": "factor",
+      "view": "full",
+      "batch": 1,
+      "prompt": "890aa9211a5fc27840c645cb3009447fb0fcce4fb2d9a726a8fab2dbc3c750f9",
+      "input_ids": "51d0cde49e788217801586f775d5506232e6072cb64d17cd9a54f3caff235276",
+      "tokens_in": 332,
+      "tokens_out": 33,
+      "text": "P I: x % 2 == 0 and x > 0\n\nM I: y = x * 2; a == b / 2"
+    },
+    {
+      "case": "angle",
+      "view": "full",
+      "batch": 1,
+      "prompt": "1e71a56bbe89bda82b005dac6916af00f7368c29defedcc86e9af44e94d3af1a",
+      "input_ids": "c7f153a70443fdf60aa61b3e590bfa3b46fc945b21c38b3a71304c3df7701ff9",
+      "tokens_in": 393,
+      "tokens_out": 47,
+      "text": "P I: x[0] + x[1] == 360\n\nM T1: (x[0] + 20) % 360, x[1], x[2]"
+    },
+    {
+      "case": "memory",
+      "view": "full",
+      "batch": 1,
+      "prompt": "59dfa76cf140db2acfb65603e0adad70af909ae709cb3eb4e45551ee82d657a7",
+      "input_ids": "a776429041f6289bcd8b52f9bfb5f44c781f08fd5853f6788ca07b6028bac58f",
+      "tokens_in": 394,
+      "tokens_out": 44,
+      "text": "P I x > 0 and isinstance(a, str)\n\nM I x * 1024 == y and a.startswith(str(round(x / 1024 ** 2)) + 'G')"
+    },
+    {
+      "case": "epoch",
+      "view": "full",
+      "batch": 1,
+      "prompt": "05665361de063e2f68544c3c46317d9944739548d1d7e41ce7ed7bcb1b64a65f",
+      "input_ids": "72f4024b7a2eaaaf8a00c92f5625b03b00fe761aa32345fdec487f425ceaff4c",
+      "tokens_in": 357,
+      "tokens_out": 105,
+      "text": "P I x == \"2016-05-11T00:00:00\" implies a == 1462924800000.0\n\nM I x == \"2016-05-11T00:00:00\" implies y == \"2016-05-11T00:00:01\" and a == b + 1000"
+    },
+    {
+      "case": "cursor",
+      "view": "api",
+      "batch": 2,
+      "prompt": "e5d15b92d7eab5a4f8ae3dedd2657f769882d6ea64e71bdfec55011b55b046c3",
+      "input_ids": "93f4582f66d9bc525e5d7782423a9d45a6774aa2cf27db87de5dd2814ff5012f",
+      "tokens_in": 321,
+      "tokens_out": 6,
+      "text": "P ?  \nM ?"
+    },
+    {
+      "case": "calendar",
+      "view": "api",
+      "batch": 2,
+      "prompt": "acdde7a0dd9f29fcc3616b4c822d6a2101fef88d15ec891b21ac14bd0e9515c3",
+      "input_ids": "878af165da81121be9b81df392bf1417fb28d1dd7e87a44551ca7c1829d4d3fc",
+      "tokens_in": 308,
+      "tokens_out": 25,
+      "text": "P I x == datetime.datetime.fromisoformat(a)\n\nM T2 x + datetime.timedelta(seconds=1) == y"
+    },
+    {
+      "case": "clock",
+      "view": "api",
+      "batch": 2,
+      "prompt": "954a7f76b0fe50638e7847124ac036c0cf4e6e5fe93dfd26c1e262cb32aafb17",
+      "input_ids": "91d30e2217f8715a6679611ec130ddf24503fcccb8ca2a9cd37501e8af56a57e",
+      "tokens_in": 311,
+      "tokens_out": 5,
+      "text": "P ?\nM ?"
+    },
+    {
+      "case": "sentence",
+      "view": "api",
+      "batch": 2,
+      "prompt": "707c4b8dba41370892a46c234d1fedbf909062dcb31d27ec735d1d2da0b66a4e",
+      "input_ids": "ef661650dd31cd178e7d5ff3ff51ca648439b840660e1b86c3be5e6439e87c9a",
+      "tokens_in": 310,
+      "tokens_out": 18,
+      "text": "P I x[7] == '0'\nM T1 x[:-1]"
+    },
+    {
+      "case": "interval",
+      "view": "api",
+      "batch": 2,
+      "prompt": "7b977901adcccfd17b408295c19f8948d1dd3d7927a64071caf18107c63e136b",
+      "input_ids": "0c9dcc8b1850c301eb569ae8fbe88b9a5a181cc042cc99de4e1a6204154d1b20",
+      "tokens_in": 310,
+      "tokens_out": 22,
+      "text": "P I x.startswith('H') \nM T1 x.replace('H', 'T') == y"
+    },
+    {
+      "case": "archive",
+      "view": "api",
+      "batch": 3,
+      "prompt": "b0c0f1c1fd3c9a8f84abe73a570724eb10222d3a3a66a46a81c351702392b097",
+      "input_ids": "9678b5987f86dcc3e39b33254878a3da865063a12e662cfcccc6db10824ab02a",
+      "tokens_in": 308,
+      "tokens_out": 15,
+      "text": "P x.endswith('\\0')\nM x + '\\0' == y"
+    },
+    {
+      "case": "factor",
+      "view": "api",
+      "batch": 3,
+      "prompt": "4af2808d045b2d3e1b436b8ca9874c8bc41cf5fce3ae3039e9d82dfcac7cd7f6",
+      "input_ids": "f2e62eccb7850b189f876374862a498400ac117bbeac8bc0556c6dc095086a5c",
+      "tokens_in": 298,
+      "tokens_out": 28,
+      "text": "P I: x % 2 == 0\n\nM I: y = x * 2; a == b / 2"
+    },
+    {
+      "case": "angle",
+      "view": "api",
+      "batch": 3,
+      "prompt": "15b5df2ac9073db4e2831e01939f587725075e0cc216f3e46adc586397f8e022",
+      "input_ids": "f39c5aa621ee0beb04d118cddb25af48f8055bf9be121469b06649a651e0b0bf",
+      "tokens_in": 327,
+      "tokens_out": 40,
+      "text": "P I x[0] + x[1] == 90\n\nM T1 x[0] = (x[0] + 20) % 360"
+    },
+    {
+      "case": "memory",
+      "view": "api",
+      "batch": 3,
+      "prompt": "ae2c4567c25446c18ad45acd998a4e6a7fb4374edaedf6f1585de972395df9d4",
+      "input_ids": "fdf18b773cdff70e8576133976dc99e68ef49457a8911ad41b0d7bc9c4f8a2f0",
+      "tokens_in": 296,
+      "tokens_out": 16,
+      "text": "P I x > 0\nM I x + 1 == y"
+    },
+    {
+      "case": "epoch",
+      "view": "api",
+      "batch": 3,
+      "prompt": "15efcdc06f357d67cc1b10eded4048a89207638d2109046a40133028cc378a8a",
+      "input_ids": "91789d8230c1a73c3f77017e2d5a3562c51644f883b491131be86339aa513028",
+      "tokens_in": 308,
+      "tokens_out": 43,
+      "text": "P I x == datetime.fromisoformat(x) and isinstance(a, int)\n\nM I x == datetime.fromisoformat(x) and isinstance(b, int) and a == b + 3600"
+    },
+    {
+      "case": "cursor",
+      "view": "swap",
+      "batch": 4,
+      "prompt": "de36ee005ebbbd83e8cf4fd8228182da47908710dfcd2d34f29f4f4cbc8a7ca2",
+      "input_ids": "2dccfaf300adf757407c632842bc470990d4803c8a3ebfdfe1d5c38015033e49",
+      "tokens_in": 397,
+      "tokens_out": 33,
+      "text": "P I: x.startswith('|') and isinstance(a, int)\n\nM T1: x + '\\U0001F600' == y"
+    },
+    {
+      "case": "calendar",
+      "view": "swap",
+      "batch": 4,
+      "prompt": "acdde7a0dd9f29fcc3616b4c822d6a2101fef88d15ec891b21ac14bd0e9515c3",
+      "input_ids": "878af165da81121be9b81df392bf1417fb28d1dd7e87a44551ca7c1829d4d3fc",
+      "tokens_in": 308,
+      "tokens_out": 46,
+      "text": "P I: x.startswith('20') and x.endswith('+00:00')\n\nM T2: x[:-7] + str(int(x[-6:-3]) + 1) + x[-3:]"
+    },
+    {
+      "case": "clock",
+      "view": "swap",
+      "batch": 4,
+      "prompt": "afe8212b6668e89cf79c5a1410918782f877a3d090ff3a716cf571658cd37d30",
+      "input_ids": "a122196d51da1063913ea68b88c4eb9efccfbf677110c81fce19c6157383def3",
+      "tokens_in": 371,
+      "tokens_out": 5,
+      "text": "P ?\nM ?"
+    },
+    {
+      "case": "sentence",
+      "view": "swap",
+      "batch": 4,
+      "prompt": "3e7ad6e20de0e4d39b5758950d11fcff3a8edd0a12eb0f6420652616bf36dfd0",
+      "input_ids": "7b20f53300260d74be6da392503b58b9c0075e625ceed7cfbcb1ec36668e9bc8",
+      "tokens_in": 339,
+      "tokens_out": 23,
+      "text": "P I.startswith('0') and not I.endswith('.0')\n\nM I.replace('.0', '') == Y"
+    },
+    {
+      "case": "interval",
+      "view": "swap",
+      "batch": 4,
+      "prompt": "aaffd8f938e548847c2c5b2608648f0d56ab5f0b9816e2668c107496b9679b7e",
+      "input_ids": "6b4ec1d30c8128ce7e524b7b7629c2b4bca5d993d426cd21b41a429f855c12bd",
+      "tokens_in": 340,
+      "tokens_out": 36,
+      "text": "P I x.endswith('H') ? a == float(x[:-1])\n\nM I y = x.replace('H', 'T') ; a == b * 60"
+    },
+    {
+      "case": "archive",
+      "view": "swap",
+      "batch": 5,
+      "prompt": "84cc3516439ef5e44d8ca5f793232debc8c9d760ed1e75e652895b5cee853c65",
+      "input_ids": "a3c3a2698f21b1d558a8dae7bf682137136fdbfbe7f9d043b1f077ec582a1f79",
+      "tokens_in": 342,
+      "tokens_out": 26,
+      "text": "P x.endswith('\\x00') and len(x) > 1\n\nM x + '\\x00' y"
+    },
+    {
+      "case": "factor",
+      "view": "swap",
+      "batch": 5,
+      "prompt": "3dd73b8f4d262b338d9a46084b9a044ae73f35329299d7539941b850b6b1929e",
+      "input_ids": "a10acc1984e71724fbed96e19c3949226bdaf186fed7cbdb7720cd42e1d65768",
+      "tokens_in": 364,
+      "tokens_out": 22,
+      "text": "P I: x % 2 == 0\n\nM T1: y = x * 2"
+    },
+    {
+      "case": "angle",
+      "view": "swap",
+      "batch": 5,
+      "prompt": "241e523501601a44ac6f2d9598e22fe733a21af93f73197b340d32317a63cd9c",
+      "input_ids": "368a23817da322a092e18fa9d773d77c3d647e2efacd9e52d6658c023818a745",
+      "tokens_in": 425,
+      "tokens_out": 41,
+      "text": "P I x[0] + 20 % 360 == a\n\nM I x[0] = (x[0] + 20) % 360"
+    },
+    {
+      "case": "memory",
+      "view": "swap",
+      "batch": 5,
+      "prompt": "6cd9ede1c8aca0f3336b5422bde2b5922335463972718dccffd1711b65d863c0",
+      "input_ids": "546fc75cb93af2ee468c0ba3ad4491eaeb9d50dbc9028057ea89b97a6cb2a87a",
+      "tokens_in": 345,
+      "tokens_out": 17,
+      "text": "P I x > 0\n\nM T1 x + 1 == y"
+    },
+    {
+      "case": "epoch",
+      "view": "swap",
+      "batch": 5,
+      "prompt": "6895efe8e3e9ab5745253d4ae342aa8c2b44e1dc044e742fcfd485871974cac4",
+      "input_ids": "eb2947d1549237d0ea0cdbe0862c6ce854c36209ae966e477b5e094fe7729026",
+      "tokens_in": 367,
+      "tokens_out": 24,
+      "text": "P I x == \"ISO string\"\nM T2 x.replace(\"Z\", \"+01:00\")"
+    }
+  ],
+  "peak_memory_bytes": 6349002752
+}
