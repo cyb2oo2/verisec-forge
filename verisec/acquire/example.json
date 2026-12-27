@@ -1,0 +1,23 @@
+{
+  "case": "fixture-7/format-list",
+  "actual": "A, B, and C",
+  "register": {
+    "case": "fixture-7/format-list",
+    "active": ["brief"],
+    "ref": "demo-deployment/active-policies"
+  },
+  "claims": [
+    {
+      "case": "fixture-7/format-list",
+      "profile": "brief",
+      "expected": "A, B and C",
+      "ref": "demo-policy/brief/clause-2"
+    },
+    {
+      "case": "fixture-7/format-list",
+      "profile": "formal",
+      "expected": "A, B, and C",
+      "ref": "demo-policy/formal/clause-3"
+    }
+  ]
+}

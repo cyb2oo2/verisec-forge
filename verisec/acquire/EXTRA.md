@@ -1,0 +1,3 @@
+# Additional checks specified during inference, before reading any scores
+
+Supplemental checks stay outside the primary test. Compare the independent JSON receipt checker to every visible panel. Re-tokenize the exact rendered prompts and verify per-record ID digests, per-batch totals and token counts on the policies' realized paths, without discounts for cached branches. Enumerate coverage minima and maxima under any resolution of exact logit ties as a function of the visible history. Preserve the original seeded tie rule for the primary analysis. Report first and second choices and successful readings among the histories with a sufficient certificate. These checks add no queries, model conditions, project exclusions or selection criteria.
