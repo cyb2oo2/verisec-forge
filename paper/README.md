@@ -1,8 +1,14 @@
 # verisec · Paper status
 
+[Active acquisition](../verisec/acquire/ENGLISH.md) · [Tables](../verisec/acquire/TABLES.md) · [Reproduction](../verisec/acquire/REPRODUCE.md)
+
+The new study tests which evidence a model chooses under a fixed budget. Exact laboratory ceilings, sealed measurements, controls and negative results are available. Independent human validation and naturally occurring contract conflicts remain open.
+
+## Contract interventions
+
 [Contract interventions](../verisec/contracts/ENGLISH.md) · [Results](../verisec/contracts/TABLES.md) · [Reproduction](../verisec/contracts/REPRODUCE.md)
 
-The latest study keeps the implementation and execution trace fixed. It measures whether verdicts follow applicable evidence across missing, conflicting and counterfactual specifications.
+The contract study keeps the implementation and execution trace fixed. It measures whether verdicts follow applicable evidence across missing, conflicting and counterfactual specifications.
 
 ## Previous test-oracle study
 

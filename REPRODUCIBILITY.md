@@ -1,8 +1,14 @@
 # Reproducing verisec
 
+[Active acquisition](verisec/acquire/ENGLISH.md) · [Tables](verisec/acquire/TABLES.md) · [Reproduction](verisec/acquire/REPRODUCE.md)
+
+Run `python -B -S verisec/acquire/verify.py` and `python -B -S verisec/acquire/publish.py --check` in a clean checkout. The optional source replay and local GPU procedure are documented separately.
+
+## Contract interventions
+
 [Contract interventions](verisec/contracts/ENGLISH.md) · [Results](verisec/contracts/TABLES.md) · [Reproduction](verisec/contracts/REPRODUCE.md)
 
-The latest study keeps the implementation and execution trace fixed. It measures whether verdicts follow applicable evidence across missing, conflicting and counterfactual specifications.
+The contract study keeps the implementation and execution trace fixed. It measures whether verdicts follow applicable evidence across missing, conflicting and counterfactual specifications.
 
 ## Previous test-oracle study
 

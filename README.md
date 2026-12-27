@@ -2,11 +2,26 @@
 
 [![CI](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml)
 
+**Can a model find the missing evidence, then use it to flag a wrong return?**
+
+[中文报告与审稿](verisec/acquire/README.md) · [English](verisec/acquire/ENGLISH.md) · [Tables](verisec/acquire/TABLES.md) · [Reproduce](verisec/acquire/REPRODUCE.md) · [Try the evidence checker](verisec/acquire/CHECKER.md)
+
+The new study uses 48 verified assertions or examples from 24 fresh Python projects. With two queries Qwen Coder 7B reached the 50% evidence ceiling, matching static name lookup even when the selector could see neither code nor output. It made 114 justified decisions across 384 controlled deployments. Only 18 of 120 violations were detected with evidence, including zero in the eight-project confirmation split. The profiles are experimental interventions. These rates apply to the benchmark.
+
+Download [the single-file explorer](verisec/acquire/explore.html) to replay any case locally. The standard-library audit works offline.
+
+```sh
+python -B -S verisec/acquire/verify.py
+python -B -S verisec/acquire/publish.py --check
+```
+
+## Previous study · Contract interventions
+
 **Which rule makes this behavior wrong, and when must a model abstain?**
 
 [契约实验与审稿](verisec/contracts/README.md) · [English](verisec/contracts/ENGLISH.md) · [Tables](verisec/contracts/TABLES.md) · [Reproduce](verisec/contracts/REPRODUCE.md) · [Offline inspector](verisec/contracts/explore.html)
 
-The latest study fixes the implementation, calls and returns of 24 real Python library functions. It changes only which behavioral obligations apply, with controls for missing and conflicting evidence. The design was committed before collecting new source. No repair was used. The contracts are experimental scenarios.
+The contract study fixes the implementation, calls and returns of 24 real Python library functions. It changes only which behavioral obligations apply, with controls for missing and conflicting evidence. The design was committed before collecting new source. No repair was used. The contracts are experimental scenarios.
 
 Three local models each passed zero of 48 matched sets across two edit orders. The 7B model selected the correct value under opposing standalone rules for 11 of 24 projects. When the task required interpreting multiple sources, it made a definitive judgment on 188 of 192 ambiguous presentations. The [confirmation split](verisec/contracts/TABLES.md) contains eight new projects and no prompt tuning.
 

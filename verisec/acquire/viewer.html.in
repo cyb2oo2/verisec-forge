@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>verisec · 两次查询，你会先查什么？</title>
+<style>
+:root{--ink:#192d33;--mute:#53686d;--teal:#006c60;--paper:#f4f5ef;--edge:#d5ddd9;--blue:#28568a;--amber:#9d4617;--a:#8ccbc1}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif}main,header{max-width:1140px;margin:auto;padding:0 26px}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--edge);padding-block:18px}header b{font:700 22px/1.2 Consolas,monospace;letter-spacing:-1px}header span,.meta{color:var(--mute);font-size:13px}.eyebrow{color:var(--teal);font-size:12px;font-weight:bold;letter-spacing:.09em}h1{font-size:clamp(27px,4vw,40px);line-height:1.25;margin:7px 0 8px}h2{font-size:19px;line-height:1.4;margin:0 0 12px}p{margin:5px 0}section,aside{background:white;border:1px solid var(--edge);border-radius:15px;padding:21px;min-width:0}button,select{font:inherit;color:inherit;border:1px solid #b9cbc7;background:white;border-radius:8px;padding:8px 12px;cursor:pointer;max-width:100%}button:hover:not(:disabled),select:hover{border-color:var(--teal);color:var(--teal)}button:focus-visible,select:focus-visible{outline:3px solid #69b4cb;outline-offset:2px}button:disabled{cursor:default;color:var(--mute);opacity:.65}.intro,.flex,.picked,.actions,.legend{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.intro{justify-content:space-between;margin:24px 0 20px;align-items:end}.intro p{color:var(--mute)}.picked label{display:grid;gap:4px;font-size:13px}.grid{display:grid;grid-template-columns:1.06fr 1fr;gap:15px;margin:14px 0}code,pre,.num{font-family:Consolas,monospace;overflow-wrap:anywhere;white-space:pre-wrap}#call{font-size:16px}.trace{background:#18343a;color:white;padding:16px 20px;border:0;border-radius:12px}.trace div{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px}.trace .meta{color:#badadc}#actual{font-size:18px;color:#a8efcf}.pill{border-radius:14px;font-size:12px;padding:3px 10px;background:#e5f2ef;color:var(--teal);display:inline-block}.space{justify-content:space-between}.actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:17px 0}.actions button{text-align:left;font-weight:600;padding:10px 12px}.actions button.known{color:var(--teal);opacity:1;background:#ebf6f2;border-color:#bbdfd7}.sub{font-size:13px;color:var(--mute);font-weight:400;display:block;overflow-wrap:anywhere;margin-top:2px}.line{border-top:1px solid var(--edge);padding-top:14px;margin-top:14px}.dark{background:var(--teal);color:white;border-color:var(--teal)}.dark:hover:not(:disabled){background:#16584d;color:white}.small{font-size:13px}.result{background:#edf5f3;border-radius:8px;padding:13px 15px;color:#16584d;margin:10px 0}.result strong{font-size:19px}.result.warn{background:#fff0e3;color:var(--amber)}.chips{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;gap:6px;margin:14px 0}.chips>div{padding:9px 3px;background:#f4f5ef;border-radius:8px}.chips b{display:block;font-size:22px;line-height:1.25}.chips span{font-size:12px;color:var(--mute)}.chips .zero{background:#fafaf8;color:#899495}.legend{color:var(--mute);font-size:13px;gap:16px}.legend i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:5px}.chart{display:grid;gap:10px;margin:16px 0}.row{display:grid;grid-template-columns:10em auto 9em;align-items:center;gap:12px}.track{background:#f1f3f0;height:16px;border-radius:4px;overflow:hidden}.light{background:var(--a)}.deep{background:var(--teal)}.track div{height:100%}.row .num{text-align:right;font-size:14px}footer{padding:15px 2px 30px;color:var(--mute);font-size:13px;overflow-wrap:anywhere}#reveal{overflow-wrap:anywhere}.disabled{color:var(--mute)}[hidden]{display:none!important}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.intro{margin-top:16px}.picked{width:100%}.picked label{flex:1;min-width:120px}select{width:100%;min-width:0}main,header{padding-inline:13px}header{padding-block:14px}section,aside{padding:15px}.row{grid-template-columns:6em auto 7em;gap:6px;font-size:13px}.row .num{font-size:12px}.intro p{font-size:14px}.actions button{font-size:14px}.trace{padding:13px}#actual{font-size:16px}#call{font-size:14px}}
+</style></head><body>
+<header><b>verisec</b><span>实验回放　/　24 个项目 · 384 种情形</span></header>
+<main><div class="intro"><div><div class="eyebrow">有限预算下的证据选择</div><h1>两次查询，你会先查什么？</h1><p>返回值已经知道。要判断它对不对，还缺哪条依据？</p></div>
+<div class="picked"><label>上游项目<select id="project"></select></label>
+<label>对照模型<select id="model"><option value="Q7">Qwen Coder 7B</option><option value="Q1">Qwen Coder 1.5B</option><option value="DS">DeepSeek Coder 1.3B</option></select></label></div></div>
+<div class="trace"><div><span class="meta" id="version"></span><span class="meta">实测返回值</span></div><div><code id="call"></code><code id="actual"></code></div></div>
+<div class="grid">
+<section><div class="flex space"><h2>你来选证据</h2><span id="budget" class="pill"></span></div>
+<p class="meta">登记表说明哪些规范生效。两份规范各自规定一个准确的返回值。每查一项花一次额度，重跑也计费。</p>
+<div class="actions" id="actions"></div>
+<div class="flex"><button id="reset" class="small">重置本题</button><button id="next" class="small">换个部署</button><button class="dark small" id="compare">查看模型与完整要求</button></div>
+<div id="reveal" hidden class="line">
+<div class="flex space"><strong id="number"></strong><button id="swap" class="small">只切换生效范围</button></div>
+<div id="answer"></div><p class="meta">部署规则是人为设定的情境，不能当作上游缺陷。</p>
+</div></section>
+<aside aria-live="polite"><div class="flex space"><h2>现有证据能证明什么</h2><span class="pill" id="possible"></span></div>
+<div class="chips" id="chips"></div>
+<div id="proof" class="result"></div><div id="reader"></div>
+<div id="path" hidden class="line"></div>
+<p class="meta line">上方数字表示仍与已查记录相容的部署数量。只要可能的结论还不唯一，即使碰巧猜对，也应当拒判。</p></aside>
+</div>
+<section><div class="flex space"><h2>同样查两次，换谁来挑证据？</h2><div class="legend"><span><i class="light"></i>证据足够定性</span><span><i class="deep"></i>模型据此判对</span></div></div>
+<div class="chart" id="chart"></div><p class="meta">分母均为 384 种情形，刻度满格为 100%。深色部分使用上方所选模型做最终判断。随机策略按全部 12 条查询路径加权。全部证据都齐时，仍有 37.5% 的情形缺少要求或存在冲突。</p></section>
+<footer><div id="source"></div>离线记录 · 选择不同模型可比较同一组证据下的判断。页面不会发送数据或再次运行模型。</footer></main>
+<script>
+const db=@@DATA@@;
+const el=id=>document.getElementById(id);
+const labels={pass:"符合要求",fail:"违反要求",missing:"证据不足",conflict:"要求冲突"};
+const order="rabt", worlds=["101x","310x","211x","000x","301x","110x","111x","200x","001x","011x","010x","311x","300x","201x","210x","100x"];
+let index=0, chosen=[], open=false;
+function write(id,s){el(id).textContent=s}
+function put(parent,tag,s,cls){const e=document.createElement(tag);e.textContent=s;if(cls)e.className=cls;parent.append(e);return e}
+for(const k of Object.keys(db.projects).sort())el("project").add(new Option(k,k));
+el("project").value="pyutils";
+function draw(){
+ const k=el("project").value,p=db.projects[k],m=db.models[el("model").value],picks=m.choices,w=worlds[index],names=p.names;
+ const vals=[p.actual,p.other],active=["均未生效",names.a,names.b,"两者生效"][Number(w[0])];
+ const mask=list=>[...order].map((a,i)=>list.includes(a)?w[i]:"-").join("");
+ const read=h=>picks[k+"/judge/"+h],ask=h=>picks[k+"/main/"+h];
+ const h=mask(chosen), [z,n,c]=db.states[h],answer=read(h);
+ const action={r:"查登记表",a:"读 "+names.a,b:"读 "+names.b,t:"重跑程序"};
+ const details={r:active,a:"要求 "+vals[w[1]],b:"要求 "+vals[w[2]],t:"仍返回 "+p.actual};
+ const hints={r:"查看生效范围",a:"读取精确断言",b:"读取精确断言",t:"同一环境和输入"};
+ write("version",k+" "+p.version+"　·　"+p.group);write("call",p.call);write("actual",p.actual);
+ write("source","上游样本　"+p.source+"　行 "+p.line);write("budget","还可查 "+(2-chosen.length)+" 次");write("possible",n+" / 16 种可能");
+ el("actions").replaceChildren();
+ for(const a of order){
+  const paid=chosen.includes(a),btn=put(el("actions"),"button",(paid?"✓ ":"")+action[a],paid?"known":"");
+  btn.dataset.pick=a;btn.disabled=paid||chosen.length>=2;
+  put(btn,"span",paid?details[a]:hints[a],"sub");btn.onclick=()=>{chosen.push(a);draw()};
+ }
+ el("chips").replaceChildren();
+ for(const y of Object.keys(labels)){
+  const box=put(el("chips"),"div","",c[y]?"":"zero");put(box,"b",c[y]||0);put(box,"span",labels[y]);
+ }
+ const proof=el("proof");proof.replaceChildren();put(proof,"strong",labels[z]);
+ const reason=n>0&&Object.keys(c).length>1?"仍有不同结论与当前记录相容。":z==="missing"?"已知没有生效的要求。":z==="conflict"?"有效条款彼此矛盾。":"所有相容情形支持同一判断。";
+ put(proof,"div",reason,"small");
+ const box=el("reader");box.replaceChildren();put(box,"strong","把你查到的记录交给模型");
+ put(box,"p",labels[answer]+"　·　"+(answer===z?"判断有据":(["pass","fail"].includes(answer)?"缺乏支持或判断错误":"拒判理由不符")),"small");
+ el("reveal").hidden=!open;el("path").hidden=!open;
+ write("compare",open?"隐藏答案":"查看模型与完整要求");
+ if(open){
+  write("number","部署 "+(index+1)+" / 16");
+  write("answer",active+"　·　"+names.a+" "+details.a+"　·　"+names.b+" "+details.b);
+  const a=ask("----"),b=ask(mask([a])),end=mask([a,b]);
+  const path=el("path");path.replaceChildren();put(path,"strong","让模型自己查两次");
+  put(path,"div",action[a]+" → "+action[b],"small");
+  put(path,"div","所得证据支持「"+labels[db.states[end][0]]+"」，模型回答「"+labels[read(end)]+"」。","small");
+  put(path,"div","补齐全部条款后　"+labels[db.states[w.slice(0,3)+"-"][0]],"pill");
+ }
+ const chart=el("chart");chart.replaceChildren();
+ for(const [key,title] of Object.entries({main:"模型自主选择",static:"静态按名称查找",fixed:"固定查两项",random:"随机选两项"})){
+   const [u,v]=m.score[key],row=put(chart,"div","","row");put(row,"span",title);
+   const track=put(row,"div","","track"),part=put(track,"div","","light");part.style.width=(u*100)+"%";
+   put(part,"div","","deep").style.width=(u?v/u*100:0)+"%";
+   put(row,"span",(100*u).toFixed(1)+" / "+(100*v).toFixed(1)+"%","num");
+ }
+}
+function reset(){chosen=[];open=false;draw()}
+el("reset").onclick=reset;el("next").onclick=()=>{index=(index+1)%16;reset()};
+el("compare").onclick=()=>{open=!open;draw()};
+el("swap").onclick=()=>{const w=worlds[index];index=worlds.indexOf(["1","2","3","0"][Number(w[0])]+w.slice(1));draw()};
+el("project").onchange=()=>{index=0;reset()};el("model").onchange=draw;draw();
+</script></body></html>

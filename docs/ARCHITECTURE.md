@@ -1,8 +1,14 @@
 # verisec · Architecture
 
+[Active acquisition](../verisec/acquire/ENGLISH.md) · [Tables](../verisec/acquire/TABLES.md) · [Reproduction](../verisec/acquire/REPRODUCE.md)
+
+The acquisition study separates the history available to the selector, a reader that sees only purchased records and the recorded execution, and an independent checker for precise claims. A separate evaluator retains all compatible deployments.
+
+## Contract interventions
+
 [Contract interventions](../verisec/contracts/ENGLISH.md) · [Results](../verisec/contracts/TABLES.md) · [Reproduction](../verisec/contracts/REPRODUCE.md)
 
-The latest study keeps the implementation and execution trace fixed. It measures whether verdicts follow applicable evidence across missing, conflicting and counterfactual specifications.
+The contract study keeps the implementation and execution trace fixed. It measures whether verdicts follow applicable evidence across missing, conflicting and counterfactual specifications.
 
 ## Previous test-oracle study
 

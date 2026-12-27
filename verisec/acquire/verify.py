@@ -142,6 +142,10 @@ def main():
     require(sha(supplementary()) == sha(read("supplement.json")), "sensitivity drift")
     from budget import compute
     require(sha(compute()) == sha(read("budget.json")), "budget drift")
+    from probe import inspect
+    require(sha(inspect()) == sha(read("interface.json")), "interface drift")
+    from gated import calculate
+    require(sha(calculate()) == sha(read("gated.json")), "gated readout drift")
     print("OK | 24 projects | 384 deployments | 6480 prompts | 23688 placements | all scores reproduced")
 
 

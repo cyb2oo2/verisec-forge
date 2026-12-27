@@ -1,8 +1,14 @@
 # verisec · Result status
 
+[Active acquisition](../verisec/acquire/ENGLISH.md) · [Tables](../verisec/acquire/TABLES.md) · [Reproduction](../verisec/acquire/REPRODUCE.md)
+
+Compare evidence selection against exact random, nonadaptive, static and optimal routes. The study uses 24 held-out projects and controlled requirements. Results do not estimate the prevalence of defects.
+
+## Contract interventions
+
 [Contract interventions](../verisec/contracts/ENGLISH.md) · [Results](../verisec/contracts/TABLES.md) · [Reproduction](../verisec/contracts/REPRODUCE.md)
 
-The latest study keeps the implementation and execution trace fixed. It measures whether verdicts follow applicable evidence across missing, conflicting and counterfactual specifications.
+The contract study keeps the implementation and execution trace fixed. It measures whether verdicts follow applicable evidence across missing, conflicting and counterfactual specifications.
 
 ## Previous test-oracle study
 
