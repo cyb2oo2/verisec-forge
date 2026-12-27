@@ -140,6 +140,8 @@ def main():
     check("release.lock.json")
     from diagnostics import supplementary
     require(sha(supplementary()) == sha(read("supplement.json")), "sensitivity drift")
+    from budget import compute
+    require(sha(compute()) == sha(read("budget.json")), "budget drift")
     print("OK | 24 projects | 384 deployments | 6480 prompts | 23688 placements | all scores reproduced")
 
 

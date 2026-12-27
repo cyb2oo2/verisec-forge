@@ -1,0 +1,291 @@
+{
+  "checker": {
+    "count": 1296,
+    "reasons": {
+      "unknown_register": 336,
+      "no_applicable_requirement": 240,
+      "unread_requirement": 336,
+      "exact_match": 168,
+      "exact_mismatch": 168,
+      "conflict": 48
+    }
+  },
+  "models": {
+    "Q7": {
+      "path_tokens": {
+        "main": {
+          "selector": 1850.667,
+          "reader": 729.75
+        },
+        "masked": {
+          "selector": 1126.75,
+          "reader": 734.375
+        },
+        "alias": {
+          "selector": 1850.667,
+          "reader": 730.979
+        },
+        "static": {
+          "selector": 0.0,
+          "reader": 734.167
+        },
+        "fixed": {
+          "selector": 0.0,
+          "reader": 734.25
+        },
+        "random": {
+          "selector": 0.0,
+          "reader": 731.583
+        },
+        "full": {
+          "selector": 0.0,
+          "reader": 776.667
+        }
+      },
+      "coverage_bounds": {
+        "main": [
+          0.5,
+          0.5
+        ],
+        "alias": [
+          0.5,
+          0.5
+        ],
+        "masked": [
+          0.5,
+          0.5
+        ]
+      },
+      "rows": {
+        "main": {
+          "path_rt": 88,
+          "label_missing": 182,
+          "path_ra": 148,
+          "label_pass": 178,
+          "resolved": 192,
+          "right": 114,
+          "one_live": 192,
+          "one_live_correct": 114,
+          "path_rb": 148,
+          "unsupported_pass": 60,
+          "label_fail": 24,
+          "unsupported_fail": 6
+        },
+        "static": {
+          "path_ra": 288,
+          "label_missing": 164,
+          "label_pass": 198,
+          "resolved": 192,
+          "right": 114,
+          "one_live": 192,
+          "one_live_correct": 114,
+          "path_rb": 96,
+          "unsupported_pass": 80,
+          "label_fail": 22,
+          "unsupported_fail": 4
+        },
+        "full": {
+          "path_rab": 384,
+          "label_pass": 281,
+          "unsupported_pass": 93,
+          "label_missing": 90,
+          "resolved": 240,
+          "right": 132,
+          "one_live": 192,
+          "one_live_correct": 106,
+          "label_fail": 12,
+          "label_conflict": 1
+        }
+      },
+      "ties": {
+        "main": 2,
+        "judge": 7
+      }
+    },
+    "Q1": {
+      "path_tokens": {
+        "main": {
+          "selector": 1850.042,
+          "reader": 719.625
+        },
+        "masked": {
+          "selector": 1126.5,
+          "reader": 718.583
+        },
+        "alias": {
+          "selector": 1850.042,
+          "reader": 717.208
+        },
+        "static": {
+          "selector": 0.0,
+          "reader": 734.167
+        },
+        "fixed": {
+          "selector": 0.0,
+          "reader": 734.25
+        },
+        "random": {
+          "selector": 0.0,
+          "reader": 731.583
+        },
+        "full": {
+          "selector": 0.0,
+          "reader": 776.667
+        }
+      },
+      "coverage_bounds": {
+        "main": [
+          0.052083333333333336,
+          0.0625
+        ],
+        "alias": [
+          0.07291666666666667,
+          0.09375
+        ],
+        "masked": [
+          0.16666666666666666,
+          0.16666666666666666
+        ]
+      },
+      "rows": {
+        "main": {
+          "path_tr": 256,
+          "label_missing": 248,
+          "label_conflict": 136,
+          "path_rt": 40,
+          "path_ra": 16,
+          "resolved": 20,
+          "right": 0,
+          "one_live": 20,
+          "one_live_correct": 0,
+          "path_ta": 32,
+          "path_rb": 8,
+          "path_tb": 32
+        },
+        "static": {
+          "path_ra": 288,
+          "label_conflict": 272,
+          "resolved": 192,
+          "right": 0,
+          "one_live": 192,
+          "one_live_correct": 0,
+          "path_rb": 96,
+          "label_missing": 112
+        },
+        "full": {
+          "path_rab": 384,
+          "label_conflict": 335,
+          "resolved": 240,
+          "right": 0,
+          "one_live": 192,
+          "one_live_correct": 0,
+          "label_missing": 49
+        }
+      },
+      "ties": {
+        "main": 32,
+        "alias": 31,
+        "masked": 5,
+        "judge": 79,
+        "optional": 4
+      }
+    },
+    "DS": {
+      "path_tokens": {
+        "main": {
+          "selector": 2108.271,
+          "reader": 795.667
+        },
+        "masked": {
+          "selector": 1208.562,
+          "reader": 792.5
+        },
+        "alias": {
+          "selector": 2127.271,
+          "reader": 794.875
+        },
+        "static": {
+          "selector": 0.0,
+          "reader": 785.417
+        },
+        "fixed": {
+          "selector": 0.0,
+          "reader": 785.417
+        },
+        "random": {
+          "selector": 0.0,
+          "reader": 784.417
+        },
+        "full": {
+          "selector": 0.0,
+          "reader": 832.333
+        }
+      },
+      "coverage_bounds": {
+        "main": [
+          0.06770833333333333,
+          0.21354166666666666
+        ],
+        "alias": [
+          0.015625,
+          0.234375
+        ],
+        "masked": [
+          0.13541666666666666,
+          0.34375
+        ]
+      },
+      "rows": {
+        "main": {
+          "path_ab": 88,
+          "label_pass": 260,
+          "unsupported_pass": 238,
+          "path_br": 40,
+          "label_missing": 110,
+          "resolved": 48,
+          "right": 14,
+          "one_live": 48,
+          "one_live_correct": 14,
+          "path_rb": 44,
+          "label_fail": 14,
+          "unsupported_fail": 12,
+          "path_ra": 20,
+          "path_ba": 152,
+          "path_ar": 40
+        },
+        "static": {
+          "path_ra": 288,
+          "label_missing": 158,
+          "label_pass": 222,
+          "unsupported_pass": 106,
+          "resolved": 192,
+          "right": 66,
+          "one_live": 192,
+          "one_live_correct": 66,
+          "path_rb": 96,
+          "label_fail": 4
+        },
+        "full": {
+          "path_rab": 384,
+          "label_pass": 245,
+          "unsupported_pass": 90,
+          "label_missing": 121,
+          "resolved": 240,
+          "right": 85,
+          "one_live": 192,
+          "one_live_correct": 69,
+          "label_fail": 18,
+          "unsupported_fail": 8
+        }
+      },
+      "ties": {
+        "main": 80,
+        "alias": 80,
+        "masked": 79,
+        "judge": 451,
+        "topics": 20,
+        "optional": 17
+      }
+    }
+  }
+}

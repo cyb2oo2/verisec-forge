@@ -1,0 +1,7 @@
+# Exploratory diagnostic after seeing primary results
+
+Motivation. Q7 recovered the correct two records for all single-profile deployments, but detected no violation in the eight-project confirmation split. Separate inability to see the literal mismatch from failure to use it as a reason to flag. This is a post-hoc interface study on already seen cases. Neither subset supplies a fresh confirmation. No changes to the original scores or promotion of this view into the primary benchmark.
+
+Use all 96 distinct single-active panels with their sole requirement opened (24 projects × 2 names × agreement/disagreement). Do not double count the unopened profile. Compare the four-way recorded answers to two new conditions. First keep the entire question and remove just the two deferrals from the menu. Then isolate the same recorded and required values as printed in the prompt, drop all other context and ask if the printed Python literals are identical or different. In all cases rotate every candidate through all positions. Retain the original three checkpoints and precision. Freeze questions, scoring and separate logs before inspecting these results.
+
+For each interface measure correct agreement, correct disagreement, both contrasts per name, and both contrasts for both names per project. Report ties and the original split descriptively. A binary comparison gives no evidence of knowing when to defer. The shorter question changes the task and the response words. None of these differences identifies any particular internal mechanism.
