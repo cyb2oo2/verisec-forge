@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>verisec · 测试判据复核</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f5f0;color:#162d2b;font:15px/1.55 "Segoe UI","Microsoft YaHei",sans-serif;margin:0}
+main{max-width:1190px;margin:auto;padding:24px 30px}header,nav,.flex{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{border-bottom:1px solid #a8bcb5;padding-bottom:12px}header strong{font:bold 25px monospace;letter-spacing:-1px}
+h1{font-size:clamp(22px,3vw,35px);margin:27px 0 7px}h2{font-size:21px;margin:0}h3{font-size:15px;margin:16px 0 6px}
+p{margin:6px 0 15px}small,header span,.muted{color:#516864}a{color:#006457}select,button{font:inherit;cursor:pointer;border-radius:5px;padding:9px 12px;border:1px solid #aec4bb;color:#103731;background:white;max-width:100%}
+nav{margin:20px 0 10px}#swap{background:#153e38;color:white}#stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}
+#stats div,article,aside{background:white;border:1px solid #d6dfda;border-radius:9px;padding:15px 19px}
+b{font-size:26px;font-weight:650;display:block;font-variant-numeric:tabular-nums}#body{display:grid;grid-template-columns:minmax(245px,30%) minmax(0,1fr);gap:13px}
+aside{padding:12px;height:max-content}aside button{display:flex;width:100%;align-items:center;justify-content:space-between;gap:9px;border:0;text-align:left;font-size:14px;overflow-wrap:anywhere}
+aside button:hover{background:#f0f4ee}aside button[aria-current=true]{background:#dceee8;box-shadow:inset 3px 0 #126953}
+.hit{color:#007055;font-weight:600}.fp{color:#a83615;font-weight:600}aside span{white-space:nowrap;font-size:12px}
+pre,code{font:14px/1.6 Consolas,monospace}pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:6px 0;background:#eff3f1;border-radius:5px;padding:11px}article{min-width:0;overflow-wrap:anywhere}
+table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:left;vertical-align:top;padding:8px 6px;border-bottom:1px solid #e0e7e3;overflow-wrap:anywhere}
+th{color:#44635b}td:nth-child(1){white-space:nowrap}td code{font-size:13px}tr.delta{background:#fcf2dd}
+details{margin-top:11px}summary{cursor:pointer;color:#005f56}footer{margin:25px 0;color:#526964}#mobile{display:none}
+@media(max-width:760px){main{padding:16px 13px}#stats{grid-template-columns:1fr 1fr}#stats div{padding:10px}#body{display:block}aside{display:none}#mobile{display:block;width:100%;margin-bottom:10px}article{padding:12px}table{table-layout:fixed}th:first-child{width:14%}td code{font-size:11px}nav select,nav button{width:100%}}
+</style>
+<main>
+<header><strong>verisec</strong><span>测试判据复核　/　10 个历史项目　/　离线回放</span></header>
+<h1>换一下变换次序，判据还成立吗？</h1>
+<p class="muted">选一个项目，检查模型提出的断言在哪个输入上失败，以及修复版是否仍会报警。</p>
+<nav><select id="method" aria-label="方法"></select><button id="swap">交换两种变换的次序</button></nav>
+<div id="stats"></div>
+<div id="body"><aside id="list"></aside><select id="mobile" aria-label="选择项目"></select><article id="detail"></article></div>
+<footer>先生成判据，再用相同输入执行两个版本。配对核实要求同一条判据在原版失败且在修复版整组通过。不同规则可以在同一项目上分别命中和误报。历史样本由研究者筛选，无法外推线上故障率。<br>生成、补全、菜单与事后位置对照属于不同实验。所有页面数据均嵌在本文件中。只有打开来源链接时才需要联网。</footer>
+</main>
+<script>
+const data=DATA_HERE;
+const el=id=>document.getElementById(id), safe=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const base="menu/Q1/full/model", flipped="flip";
+let selected="cursor";
+for(const [key,m] of Object.entries(data.methods))el('method').add(new Option(m.label,key));
+for(const [k,o] of Object.entries(data.info))el('mobile').add(new Option(o.repo,k));
+el('method').value=base;
+const outcome=d=>d.exception||JSON.stringify(d.v)+' · '+d.type;
+const stat=(n,s)=>'<div><small>'+s+'</small><b>'+n+'</b></div>';
+const labels={alarm:'报警',no_violation:'未发现违例',abstain:'拒判'};
+function render(){
+ const key=el('method').value,m=data.methods[key],s=m.scores;
+ el('swap').textContent=key===flipped?'恢复 1.5B 原次序':'交换 1.5B 的两种变换';
+ el('stats').innerHTML=stat(s.silent+' / 8','正常返回错误命中')+stat(s.fn+' / 10','总漏检，含拒判')+stat(s.fp+' / 10','修复版误报')+stat(s.yield_ratio===null?'无报警':(100*s.yield_ratio).toFixed(1)+'%','核实项目占全部报警');
+ el('list').innerHTML='';
+ for(const [k,o] of Object.entries(data.info)){
+  const b=document.createElement('button'),a=m.det[k];
+  let mark=a.verified.length?'<span class="hit">核实</span>':'';
+  if(Object.keys(a.fixed.alerts).length)mark+='<span class="fp">误报</span>';
+  b.setAttribute('aria-current',k===selected?'true':'false');b.innerHTML=safe(o.repo.split('/')[1])+'<span>'+(mark||'—')+'</span>';
+  b.onclick=()=>{selected=k;render()};el('list').append(b);
+ }
+ el('mobile').value=selected;
+ const k=selected,o=data.info[k],d=m.det[k],p=data.obs[k];
+ let msg='<div class="flex"><h2>'+safe(o.repo)+'</h2><small>'+o.scope+'</small></div><p>原版 '+labels[d.base.verdict]+'　·　修复版 '+labels[d.fixed.verdict]+'　·　核实规则 '+safe(d.verified.join(', ')||'无')+'</p>';
+ msg+='<h3>候选判据</h3><pre>'+safe(m.texts[k]||'仅使用已有的静态规则')+'</pre>';
+ if(key===flipped)msg+='<p class="fp">这里已将模型的选择映射回原始编号。模型看到的 T1 对应下表的 T2。</p>';
+ msg+='<small>P 检查单次输出 a，M 比较变换前后的 a 和 b。I 表示仅引用接口。</small>';
+ msg+='<details><summary>查看原始接口与变更前证据</summary><p>'+safe(o.api)+'</p>'+o.cards.map(([c,t,href])=>'<p><a target="_blank" rel="noopener" href="'+safe(href)+'">'+c+'</a>　'+safe(t)+'</p>').join('')+'</details>';
+ msg+='<h3>实际执行记录</h3><small>T1　'+safe(o.ts[0])+'<br>T2　'+safe(o.ts[1])+'</small><table><thead><tr><th>组</th><th>输入</th><th>原版</th><th>修复版</th></tr></thead><tbody>';
+ const failed=(s,i,j)=>Object.entries(d[s].alerts).filter(([a,locs])=>locs.includes(i+'.'+j)).map(([a])=>a).join(', ');
+ p.base.forEach((g,i)=>g.forEach((a,j)=>{
+  let b=p.fixed[i][j],l=failed("base",i,j),r=failed("fixed",i,j);
+  msg+='<tr class="'+(outcome(a)===outcome(b)?'':'delta')+'"><td>'+(i+1)+(j?'·T'+j:'')+'</td><td><code>'+safe(JSON.stringify(a.x))+'</code></td><td><code>'+safe(outcome(a))+'</code><div class="hit">'+safe(l)+'</div></td><td><code>'+safe(outcome(b))+'</code><div class="fp">'+safe(r)+'</div></td></tr>'
+ }));
+ el('detail').innerHTML=msg+'</tbody></table><small>淡黄色标出类型或返回值差异，输出下方的标签表示触发报警的规则。</small><details><summary>核查所有规则和拒判原因</summary><pre>'+safe(JSON.stringify(d,null,2))+'</pre></details>';
+}
+el('mobile').onchange=e=>{selected=e.target.value;render()};
+el('method').onchange=render;
+el('swap').onclick=()=>{el('method').value=el('method').value===flipped?base:flipped;render()};
+render();
+</script></html>

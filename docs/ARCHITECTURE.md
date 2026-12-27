@@ -1,4 +1,8 @@
-# Code map
+# verisec · Architecture
+
+The [oracle experiment](../verisec/README.md) separates constraint extraction, generation, target execution, online decisions and paired scoring. Offline replay uses only the Python standard library. [Source map](../verisec/REPRODUCE.md).
+
+## Earlier components
 
 Current research status is defined by the [scientific review](../reports/scientific_review_2026_09_07/REVIEW.md).
 

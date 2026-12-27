@@ -1,4 +1,8 @@
-# Result status
+# verisec · Result status
+
+Does a model infer a useful test oracle from a project's existing contracts? The [verisec oracle study](../verisec/README.md) pairs historical versions with their repairs and checks evidence under fixed execution budgets. [Reproduce the results](../verisec/REPRODUCE.md).
+
+## Historical status
 
 Updated September 15, 2026. The latest entries of the [scientific review](../reports/scientific_review_2026_09_07/REVIEW.md) take precedence over its older chronological entries.
 

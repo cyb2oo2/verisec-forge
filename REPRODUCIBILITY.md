@@ -1,4 +1,8 @@
-# Reproducing the current review
+# Reproducing verisec
+
+Run `python verisec/verify.py` from the repository root. [Execution, scoring, model snapshots and source verification](verisec/REPRODUCE.md).
+
+## Earlier studies
 
 The evidence inventory preserves the original local byte hashes. Where Git's LF representation differs from the recorded Windows CRLF bytes, `git_blob_sha256` additionally binds the committed representation. Only line-ending-equivalent files receive this second hash; the hygiene check accepts either recorded representation, not arbitrary normalization. This keeps the original evidence and prior Git blobs unchanged across platforms.
 

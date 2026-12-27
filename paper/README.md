@@ -1,4 +1,8 @@
-# Paper status
+# verisec · Paper status
+
+[Current study and limitations](../verisec/README.md). This is a small retrospective diagnostic. Claims of general bug-finding gains or deployment readiness would exceed the data.
+
+## Earlier assessments
 
 Pre-review drafts, figures and build reports were removed because they propagated conclusions challenged by the [current review](../reports/scientific_review_2026_09_07/REVIEW.md). There is no submission-ready manuscript.
 

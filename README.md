@@ -1,18 +1,36 @@
-# VeriSec Forge / VeriPatch-RR
+# verisec
 
 [![CI](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml)
 
+**When a program returns normally, what evidence justifies calling the result wrong?**
+
+[研究结论与审稿意见](verisec/README.md) · [English overview](verisec/ENGLISH.md) · [Reproduce offline](verisec/REPRODUCE.md) · [All results](verisec/TABLES.md) · [Frozen protocol](verisec/PROTOCOL.md)
+
+The current study tests whether language models infer executable properties and metamorphic relations from prior documentation, assertions and callers. It includes ten held-out Python projects, paired historical fixes, controls with missing or mismatched evidence, and an independent check for each reported violation.
+
+Open generation produced one syntactically usable check out of 60 full-evidence attempts. In an exploratory menu test, a 1.5B model caught five of eight silent changes and flagged four of ten repaired versions. Reversing two transformations reduced detection to two of eight. A fixed heuristic matched the original five detections and four false alarms. This small retrospective study gives no evidence of a reliable incremental gain from the language model.
+
+Run the audit with Python 3.11 or later. No GPU, downloads or package installation are required for this step.
+
+```sh
+python verisec/verify.py
+```
+
+The project is **verisec**. The repository URL and frozen historical materials retain their original identifiers for reproducibility.
+
+## Earlier research · VeriPatch-RR
+
 **Evaluating whether AI security judgments follow the code when its presentation changes.**
 
-VeriSec Forge studies language-model assessment of paired code candidates. Its central question is whether a model tracks the relevant candidate across changes in order, labels, and presentation, and what an evaluation can legitimately tell us about security reasoning.
+verisec studies language-model assessment of paired code candidates. Its central question is whether a model tracks the relevant candidate across changes in order, labels, and presentation, and what an evaluation can legitimately tell us about security reasoning.
 
 **Project scope:** evaluation design, experiment implementation and analysis, measurement and source repair, dataset preparation, and reproducibility tooling. See the [design and implementation record](docs/CONTRIBUTIONS.md).
 
-**Current status: measurement validation and source-data repair within the audited scope; a weak-supervision dataset is prepared and awaits baseline training.** The September 7 scientific review, including its subsequent updates, supersedes earlier result narratives. No transferable learned repair or deployment-ready vulnerability detector is established.
+**Status at that review: measurement validation and source-data repair within the audited scope; a weak-supervision dataset is prepared and awaits baseline training.** The September 7 scientific review, including its subsequent updates, supersedes earlier result narratives. No transferable learned repair or deployment-ready vulnerability detector is established.
 
 ## Start here
 
-- [Current research review: English summary](reports/public_review_2026_09_10/REVIEW.md)
+- [September research review in English](reports/public_review_2026_09_10/REVIEW.md)
 - [Full scientific review and update history: Chinese](reports/scientific_review_2026_09_07/REVIEW.md)
 - [Version and result status](docs/RESULT_STATUS.md)
 - [Design and implementation record](docs/CONTRIBUTIONS.md)

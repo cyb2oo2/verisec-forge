@@ -1,4 +1,8 @@
-# Task definition
+# verisec · Task definition
+
+Does a model infer a useful test oracle from a project's existing contracts? The [verisec oracle study](../verisec/README.md) pairs historical versions with their repairs and checks evidence under fixed execution budgets. [Reproduce the results](../verisec/REPRODUCE.md).
+
+## Previous formulations
 
 The measurement question is candidate identity: given two related code states A and B, which state is riskier? A valid renaming changes the answer label; a valid reversal of diff direction with identities preserved should preserve the candidate answer.
 
