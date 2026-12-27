@@ -1,0 +1,871 @@
+{
+  "python-string-utils": {
+    "distribution": "python-string-utils",
+    "version": "1.0.0",
+    "project": "daveoncode/python-string-utils",
+    "artifact": "https://files.pythonhosted.org/packages/84/09/6e87b91d3bb2daca20aa3db6c027735be59809dbf3415933b3b19654ca6f/python_string_utils-1.0.0-py3-none-any.whl",
+    "archive_sha256": "f1a88700baf99db1a9b6953f44181ad9ca56623c81e257e6009707e2e7851fa4",
+    "member": "string_utils/validation.py",
+    "file_sha256": "d625c7caffd81143c0c4fd866ee604b519f646d365993835b6bb24203df368bc",
+    "target": "is_full_string",
+    "helpers": [
+      "is_string"
+    ],
+    "lines": [
+      98,
+      113
+    ],
+    "doc_sha256": "5ffd582a796751b30d4d73fbb44d4dda6bda627962f7cb26aea3084570b19370",
+    "description": "Test for a string with non-whitespace content.",
+    "args": [
+      [
+        "Oak"
+      ],
+      [
+        "   "
+      ],
+      [
+        " Oak "
+      ]
+    ],
+    "expected": [
+      true,
+      false,
+      true
+    ]
+  },
+  "inflection": {
+    "distribution": "inflection",
+    "version": "0.6.1",
+    "project": "jpvanhal/inflection",
+    "artifact": "https://files.pythonhosted.org/packages/32/9d/e074e9f1a0acd0804e3f9666d80bf981ff80bc7d91d6d83ca47f59747880/inflection-0.6.1-py3-none-any.whl",
+    "archive_sha256": "5e42274ef4b166485d216e58972a06fd4e99bfcc6b4de24ae3ae00d7b0b033c3",
+    "member": "inflection/__init__.py",
+    "file_sha256": "c7adf8c13eaf6af2b814a103c9c851b9986ebaa0e565c0bfa9ce417d746e39ba",
+    "target": "ordinal",
+    "helpers": [],
+    "lines": [
+      210,
+      239
+    ],
+    "doc_sha256": "2c1283361254045e38e54af0253df41ac25b05381548c696223aa09654e7e80b",
+    "description": "Find the English ordinal suffix of a number.",
+    "args": [
+      [
+        21
+      ],
+      [
+        31
+      ],
+      [
+        11
+      ]
+    ],
+    "expected": [
+      "st",
+      "st",
+      "th"
+    ]
+  },
+  "number-parser": {
+    "distribution": "number-parser",
+    "version": "0.3.2",
+    "project": "scrapinghub/number-parser",
+    "artifact": "https://files.pythonhosted.org/packages/c7/33/85138cd4a8561d7f1722490612d30cbfab170fd6d38021b193072eecc1db/number_parser-0.3.2-py2.py3-none-any.whl",
+    "archive_sha256": "beb20ce4c66d8e8f34dde1512a21f7c2a2aa3b068c60e230c4388d548ef3e3ca",
+    "member": "number_parser/parser.py",
+    "file_sha256": "0b622630ea4c1990611bef8c8002c9d64b7c53287e14cbedd71ffd7dcbadcd65",
+    "target": "_strip_accents",
+    "helpers": [],
+    "lines": [
+      150,
+      152
+    ],
+    "doc_sha256": "3993789ede62b1a7d553a4bc3f3728bf756b5a5b26de30dd119e15dbe54d4f7e",
+    "description": "Strip accent marks from a word.",
+    "args": [
+      [
+        "café"
+      ],
+      [
+        "cafe"
+      ],
+      [
+        "cane"
+      ]
+    ],
+    "expected": [
+      "cafe",
+      "cafe",
+      "cane"
+    ]
+  },
+  "stringcase": {
+    "distribution": "stringcase",
+    "version": "1.2.0",
+    "project": "okunishinishi/python-stringcase",
+    "artifact": "https://files.pythonhosted.org/packages/f3/1f/1241aa3d66e8dc1612427b17885f5fcd9c9ee3079fc0d28e9a3aeeb36fa3/stringcase-1.2.0.tar.gz",
+    "archive_sha256": "48a06980661908efe8d9d34eab2b6c13aefa2163b3ced26972902e3bdfd87008",
+    "member": "stringcase-1.2.0/stringcase.py",
+    "file_sha256": "2056a07cbf392241dadf93beed105a4ae0d8d4f670ee940c571f97f16faa7274",
+    "target": "trimcase",
+    "helpers": [],
+    "lines": [
+      208,
+      218
+    ],
+    "doc_sha256": "0bbaeaffa2db7bc7eee1000ac1071cbda4a936a46b8bc20f07c3260ccc5c0ef2",
+    "description": "Remove outer whitespace.",
+    "args": [
+      [
+        " row "
+      ],
+      [
+        "rows "
+      ],
+      [
+        "row"
+      ]
+    ],
+    "expected": [
+      "row",
+      "rows",
+      "row"
+    ]
+  },
+  "case-converter": {
+    "distribution": "case-converter",
+    "version": "1.2.0",
+    "project": "chrisdoherty4/python-case-converter",
+    "artifact": "https://files.pythonhosted.org/packages/42/8e/32a7ab1ac97de46e6a0d45b1fcfe1ad7ba9a523a6fb449662ccf39b9591e/case_converter-1.2.0-py3-none-any.whl",
+    "archive_sha256": "bb5bc6b1e121c394a6de6526cd3f8be0f5c5817c40d32251cce28a2cf4a72d8c",
+    "member": "caseconverter/caseconverter.py",
+    "file_sha256": "31db705ae173c15eb8e737bff9b6ac60a6d745cc0c66800529de6f9ce991ad4d",
+    "target": "stripable_punctuation",
+    "helpers": [],
+    "lines": [
+      30,
+      35
+    ],
+    "doc_sha256": "2cbf7234c3f55de36e1047f3fd03c061f4f418998f4777f00c289095bb4d9f0a",
+    "description": "Exclude the delimiter characters from the punctuation set.",
+    "args": [
+      [
+        ",."
+      ],
+      [
+        ",.!"
+      ],
+      [
+        ".,"
+      ]
+    ],
+    "expected": [
+      "!\"#$%&'()*+-/:;<=>?@[\\]^_`{|}~",
+      "\"#$%&'()*+-/:;<=>?@[\\]^_`{|}~",
+      "!\"#$%&'()*+-/:;<=>?@[\\]^_`{|}~"
+    ]
+  },
+  "ansicolors": {
+    "distribution": "ansicolors",
+    "version": "1.1.8",
+    "project": "jonathaneunice/colors",
+    "artifact": "https://files.pythonhosted.org/packages/53/18/a56e2fe47b259bb52201093a3a9d4a32014f9d85071ad07e9d60600890ca/ansicolors-1.1.8-py2.py3-none-any.whl",
+    "archive_sha256": "00d2dde5a675579325902536738dd27e4fac1fd68f773fe36c21044eb559e187",
+    "member": "colors/colors.py",
+    "file_sha256": "54d33c7618f06f9d50deb6cd14b8407e5f978b7bddf3c34b9cb4fc05abd5a578",
+    "target": "strip_color",
+    "helpers": [],
+    "lines": [
+      121,
+      130
+    ],
+    "doc_sha256": "dd60441aa5136dc2192a81d578182d11eaa46eba479f402f035ddd55b460cf3b",
+    "description": "Remove terminal color sequences.",
+    "args": [
+      [
+        "\u001b[31mRed\u001b[0m"
+      ],
+      [
+        "Blue"
+      ],
+      [
+        "Red"
+      ]
+    ],
+    "expected": [
+      "Red",
+      "Blue",
+      "Red"
+    ]
+  },
+  "html2text": {
+    "distribution": "html2text",
+    "version": "2025.4.15",
+    "project": "Alir3z4/html2text",
+    "artifact": "https://files.pythonhosted.org/packages/1d/84/1a0f9555fd5f2b1c924ff932d99b40a0f8a6b12f6dd625e2a47f415b00ea/html2text-2025.4.15-py3-none-any.whl",
+    "archive_sha256": "00569167ffdab3d7767a4cdf589b7f57e777a5ed28d12907d8c58769ec734acc",
+    "member": "html2text/utils.py",
+    "file_sha256": "2f4909d5ad1137401ec1ed4e4787618f09e2c0a39d5b427aa0cf2172be660f9a",
+    "target": "google_list_style",
+    "helpers": [],
+    "lines": [
+      115,
+      128
+    ],
+    "doc_sha256": "5322e8639c1982f1f0c493676ffb46301053d6da0b63c5394be336655d9eab1e",
+    "description": "Distinguish unordered and ordered list styles.",
+    "args": [
+      [
+        {
+          "list-style-type": "circle"
+        }
+      ],
+      [
+        {
+          "list-style-type": "square"
+        }
+      ],
+      [
+        {
+          "list-style-type": "decimal"
+        }
+      ]
+    ],
+    "expected": [
+      "ul",
+      "ul",
+      "ol"
+    ]
+  },
+  "smartypants": {
+    "distribution": "smartypants",
+    "version": "2.0.2",
+    "project": "justinmayer/smartypants.py",
+    "artifact": "https://files.pythonhosted.org/packages/39/2c/f12558bff677defbfc64bf32441daec245df608dd2d9a12168f1d766ad75/smartypants-2.0.2-py2.py3-none-any.whl",
+    "archive_sha256": "9471578606e8ee0740065bf8771f55fec8c83313cb98c5d1c1864ddd389d0f3a",
+    "member": "smartypants.py",
+    "file_sha256": "b086e24a27a9b2104746038edc8995c77ffff34a4530cad7d74950bbd54cece9",
+    "target": "convert_dashes",
+    "helpers": [],
+    "lines": [
+      428,
+      438
+    ],
+    "doc_sha256": "35a4b584af78cfa2ba9d467362da1190a2eadfd8482654f9634599367d84ff8a",
+    "description": "Turn two consecutive hyphens into an em dash entity.",
+    "args": [
+      [
+        "a--b"
+      ],
+      [
+        "a-b"
+      ],
+      [
+        "a&#8212;b"
+      ]
+    ],
+    "expected": [
+      "a&#8212;b",
+      "a-b",
+      "a&#8212;b"
+    ]
+  },
+  "distance": {
+    "distribution": "Distance",
+    "version": "0.1.3",
+    "project": "doukremt/distance",
+    "artifact": "https://files.pythonhosted.org/packages/5c/1a/883e47df323437aefa0d0a92ccfb38895d9416bd0b56262c2e46a47767b8/Distance-0.1.3.tar.gz",
+    "archive_sha256": "60807584f5b6003f5c521aa73f39f51f631de3be5cccc5a1d67166fcbf0d4551",
+    "member": "distance/distance/_simpledists.py",
+    "file_sha256": "af372411bb887e787ebb31d2a5d92f50a333687c898fbe607f4177dd94aa7e5d",
+    "target": "hamming",
+    "helpers": [],
+    "lines": [
+      3,
+      25
+    ],
+    "doc_sha256": "e4b32a11f95d40a4bbc33bbec39fadf1b7ce32564e066455e6635928a1a2ae18",
+    "description": "Count unequal aligned symbols in equal-length sequences.",
+    "args": [
+      [
+        "ABCD",
+        "ABXD"
+      ],
+      [
+        "ABCD",
+        "XBCD"
+      ],
+      [
+        "ABCD",
+        "XXCD"
+      ]
+    ],
+    "expected": [
+      1,
+      1,
+      2
+    ]
+  },
+  "millify": {
+    "distribution": "millify",
+    "version": "0.1.1",
+    "project": "azaitsev/millify",
+    "artifact": "https://files.pythonhosted.org/packages/c9/60/f81b9440107ac22cd8fa36924e194bb258b01aaa5484b8693eba2b542300/millify-0.1.1.tar.gz",
+    "archive_sha256": "619defdc98b6d23f941b5ce4aaf4bf87a0e0f64cd0446ffa299be94486597f1a",
+    "member": "millify-0.1.1/millify/__init__.py",
+    "file_sha256": "b0cc12ec083265239b4c2f2daae1de885893fd516311fc9c55465cf8e6549c59",
+    "target": "millify",
+    "helpers": [
+      "remove_exponent"
+    ],
+    "lines": [
+      16,
+      28
+    ],
+    "doc_sha256": "7ba0ef55f45192908ec991f0f11762863946a62c194d5e304cc34faab6890835",
+    "description": "Format a number using a short magnitude suffix.",
+    "args": [
+      [
+        1000
+      ],
+      [
+        1100
+      ],
+      [
+        2000
+      ]
+    ],
+    "expected": [
+      "1k",
+      "1k",
+      "2k"
+    ]
+  },
+  "si-prefix": {
+    "distribution": "si-prefix",
+    "version": "1.3.3",
+    "project": "cfobel/si-prefix",
+    "artifact": "https://files.pythonhosted.org/packages/ae/0b/bb1f24a3b168d311278718134844d28e5bbf9a3786d9eac3550f9ff1f14d/si_prefix-1.3.3-py3-none-any.whl",
+    "archive_sha256": "c665c38a43d69eeed3e27ee4b1d301225f202024eb2577df9879fe1f272164c6",
+    "member": "si_prefix/__init__.py",
+    "file_sha256": "429a7a396385bcf3e16d279921be16e1e27d9e8e2e6cb7f3ba8d03d3c0dad980",
+    "target": "prefix",
+    "helpers": [
+      "SI_PREFIX_UNITS"
+    ],
+    "lines": [
+      121,
+      137
+    ],
+    "doc_sha256": "aed41759872f347e9ee1b1e08af9d21ee60763f52c87188b93c7f645fd592752",
+    "description": "Select an SI unit prefix from a base-ten exponent.",
+    "args": [
+      [
+        3
+      ],
+      [
+        6
+      ],
+      [
+        4
+      ]
+    ],
+    "expected": [
+      "k",
+      "M",
+      "k"
+    ]
+  },
+  "textwrap3": {
+    "distribution": "textwrap3",
+    "version": "0.9.2",
+    "project": "jonathaneunice/textwrap3",
+    "artifact": "https://files.pythonhosted.org/packages/77/9c/a53e561d496ee5866bbeea4d3a850b3b545ed854f8a21007c1e0d872e94d/textwrap3-0.9.2-py2.py3-none-any.whl",
+    "archive_sha256": "bf5f4c40faf2a9ff00a9e0791fed5da7415481054cef45bb4a3cfb1f69044ae0",
+    "member": "textwrap3.py",
+    "file_sha256": "2d84eab7d4e90ef7033c5d5e59f2b2706c63a7144727ea19a810fb306b08ef7c",
+    "target": "dedent",
+    "helpers": [
+      "_leading_whitespace_re",
+      "_whitespace_only_re"
+    ],
+    "lines": [
+      462,
+      511
+    ],
+    "doc_sha256": "f5e97295183a637227c588b902d0b4c5d7c67d466095f9c6857192507a2787e3",
+    "description": "Remove common leading whitespace across lines.",
+    "args": [
+      [
+        "  a\n  b"
+      ],
+      [
+        " a\n  b"
+      ],
+      [
+        "    a\n    b"
+      ]
+    ],
+    "expected": [
+      "a\nb",
+      "a\n b",
+      "a\nb"
+    ]
+  },
+  "requests": {
+    "distribution": "requests",
+    "version": "2.34.2",
+    "project": "psf/requests",
+    "artifact": "https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl",
+    "archive_sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+    "member": "requests/_internal_utils.py",
+    "file_sha256": "4c7d8d132c9898fc7d715e473f3ac74785ddc4ab96d2c9240f87835dc6d981ff",
+    "target": "unicode_is_ascii",
+    "helpers": [],
+    "lines": [
+      39,
+      51
+    ],
+    "doc_sha256": "d8d35ae8cc509314c95d77a008c45e929a420f7d32588a09b893062e5139ee06",
+    "description": "Check whether all characters are ASCII.",
+    "args": [
+      [
+        "moon"
+      ],
+      [
+        "møon"
+      ],
+      [
+        "Moon!"
+      ]
+    ],
+    "expected": [
+      true,
+      false,
+      true
+    ]
+  },
+  "webencodings": {
+    "distribution": "webencodings",
+    "version": "0.6.1",
+    "project": "CourtBouillon/webencodings",
+    "artifact": "https://files.pythonhosted.org/packages/77/c6/040cbc72480d789a5f40d63fb484d3106554c4dfa2d2b70ad5022057750f/webencodings-0.6.1-py3-none-any.whl",
+    "archive_sha256": "7fab6269c8bf237c657876b52058ccb182e861518d1c695c1a9aaa8c1c105d5b",
+    "member": "webencodings/__init__.py",
+    "file_sha256": "a53144a7b71688567c4395c28a878e28d2d08a680f52cecb830f8795b854bbcc",
+    "target": "ascii_lower",
+    "helpers": [],
+    "lines": [
+      38,
+      61
+    ],
+    "doc_sha256": "b119c2dd2725db739922cb11c7fab58a025cf1a8a1647036bf19c4f836c8a56d",
+    "description": "Map ASCII capitals only to their lowercase counterparts.",
+    "args": [
+      [
+        "AÉ"
+      ],
+      [
+        "aÉ"
+      ],
+      [
+        "Aé"
+      ]
+    ],
+    "expected": [
+      "aÉ",
+      "aÉ",
+      "aé"
+    ]
+  },
+  "ngram": {
+    "distribution": "ngram",
+    "version": "4.0.3",
+    "project": "gpoulter/python-ngram",
+    "artifact": "https://files.pythonhosted.org/packages/7e/ae/88af04931a13070095e15924430e6e544c29272b5ae377cb13a7c0e48063/ngram-4.0.3-py3-none-any.whl",
+    "archive_sha256": "7562c74bf4fb658d8368fb6e87116640f90502884920531a5afb6ba42105eb02",
+    "member": "ngram-4.0.3.data/scripts/csvjoin.py",
+    "file_sha256": "4210d818f2daf04aa9b22d7c2727d343e927443a2078166cd15dd8d1ac994c3c",
+    "target": "lowstrip",
+    "helpers": [],
+    "lines": [
+      16,
+      20
+    ],
+    "doc_sha256": "0fd280bbec418df0322274a9270b85d49e2442dae06b7d90a6950a21bb1dc793",
+    "description": "Lowercase and normalize whitespace.",
+    "args": [
+      [
+        "SILVER  LAKE"
+      ],
+      [
+        "Silver lake"
+      ],
+      [
+        "silver lakes"
+      ]
+    ],
+    "expected": [
+      "silver lake",
+      "silver lake",
+      "silver lakes"
+    ]
+  },
+  "flatten-json": {
+    "distribution": "flatten-json",
+    "version": "0.1.14",
+    "project": "amirziai/flatten",
+    "artifact": "https://files.pythonhosted.org/packages/63/b5/99f20a19b839e04fffab924be192681b797b40bcf83abdfa508371c6273c/flatten_json-0.1.14-py3-none-any.whl",
+    "archive_sha256": "75e455dbbb5be2431546024039cac094a8ed1dfedcf36ab1e7c9d01459fa410c",
+    "member": "flatten_json/__init__.py",
+    "file_sha256": "24a39a8a3cdc6c7161b9e636acd592e630cee2340ebb2f78c2d11f9855643687",
+    "target": "check_if_numbers_are_consecutive",
+    "helpers": [],
+    "lines": [
+      19,
+      29
+    ],
+    "doc_sha256": "198ec3ae6d5f211500248722987ccb6ee95540591724b77c63f9d3b393f8d591",
+    "description": "Check whether adjacent integers increase by one.",
+    "args": [
+      [
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      [
+        [
+          2,
+          4,
+          5
+        ]
+      ],
+      [
+        [
+          7,
+          8,
+          9
+        ]
+      ]
+    ],
+    "expected": [
+      true,
+      false,
+      true
+    ]
+  },
+  "binpacking": {
+    "distribution": "binpacking",
+    "version": "2.0.1",
+    "project": "benmaier/binpacking",
+    "artifact": "https://files.pythonhosted.org/packages/53/89/665702cce9192ef6db2dc469e4933acb3695cc20c69bbfbf00a5b18ed1f3/binpacking-2.0.1-py3-none-any.whl",
+    "archive_sha256": "f274a60486543e2def108d05e7ae81a83e045d7bf872ae830f1582629e53ebdf",
+    "member": "binpacking/utilities.py",
+    "file_sha256": "4100cf3d5bb15e11f16e2a659099b63911cbd489b4231a63e382a695ebd31f4f",
+    "target": "argmax",
+    "helpers": [],
+    "lines": [
+      133,
+      135
+    ],
+    "doc_sha256": "013c22257ad9f2bd6d9b6d39ca35c1439c45745c92c9fc1985d82d1086d2ece3",
+    "description": "Find the position of a maximum value.",
+    "args": [
+      [
+        [
+          3,
+          9,
+          4
+        ]
+      ],
+      [
+        [
+          3,
+          4,
+          9
+        ]
+      ],
+      [
+        [
+          4,
+          9,
+          3
+        ]
+      ]
+    ],
+    "expected": [
+      1,
+      2,
+      1
+    ]
+  },
+  "lat-lon-parser": {
+    "distribution": "lat-lon-parser",
+    "version": "1.3.1",
+    "project": null,
+    "artifact": "https://files.pythonhosted.org/packages/4f/61/a4fda4c2dd7f84814647ce2124edc24dd2c313f4ac0aad786064d5ab9d82/lat_lon_parser-1.3.1-py3-none-any.whl",
+    "archive_sha256": "e2abfff8a81de4b4db2c11a02867c5cd8b057a978e7b03c178abdeaa627e8ba8",
+    "member": "lat_lon_parser/lat_long.py",
+    "file_sha256": "0fbc4de6985e2041eba33cd1a881ab9adafea4e5d425f86b32e50b9ba45009dd",
+    "target": "to_dec_deg",
+    "helpers": [],
+    "lines": [
+      17,
+      38
+    ],
+    "doc_sha256": "501c5ffe3566612f2f9ba0cda6f05556729fc079b189fb2be62de0a752b0c4a6",
+    "description": "Convert degrees, minutes and seconds to decimal degrees.",
+    "args": [
+      [
+        12,
+        30,
+        0
+      ],
+      [
+        12.5,
+        0,
+        0
+      ],
+      [
+        12,
+        15,
+        0
+      ]
+    ],
+    "expected": [
+      12.5,
+      12.5,
+      12.25
+    ]
+  },
+  "aiohttp": {
+    "distribution": "aiohttp",
+    "version": "3.14.5",
+    "project": "aio-libs/aiohttp",
+    "artifact": "https://files.pythonhosted.org/packages/68/30/173960c42b05a6c59f7558e4b12a4b0d9ba376cf6aa9bde7f9e08a30ca8d/aiohttp-3.14.5-py3-none-any.whl",
+    "archive_sha256": "efc21a454892828368b11c2c780de0ff8bc991f73f6b99c6b66e56205470929b",
+    "member": "aiohttp/helpers.py",
+    "file_sha256": "587ef64942a5e4de725dc6ab95c91e39093312935bf7c0d619dc4517ba8c0448",
+    "target": "calculate_timeout_when",
+    "helpers": [],
+    "lines": [
+      617,
+      626
+    ],
+    "doc_sha256": "728d91709d549f150d0a9db206c427d89607ca8c08836261d3185ac30ea8b93d",
+    "description": "Compute a timeout deadline.",
+    "args": [
+      [
+        3.1,
+        6,
+        5
+      ],
+      [
+        3.2,
+        6,
+        5
+      ],
+      [
+        3.1,
+        6,
+        7
+      ]
+    ],
+    "expected": [
+      10,
+      10,
+      9.1
+    ]
+  },
+  "statistics": {
+    "distribution": "statistics",
+    "version": "1.0.3.5",
+    "project": null,
+    "artifact": "https://files.pythonhosted.org/packages/bb/3a/ae99a15e65636559d936dd2159d75af1619491e8cb770859fbc8aa62cef6/statistics-1.0.3.5.tar.gz",
+    "archive_sha256": "2dc379b80b07bf2ddd5488cad06b2b9531da4dd31edb04dc9ec0dc226486c138",
+    "member": "statistics-1.0.3.5/statistics/__init__.py",
+    "file_sha256": "ca7ea669d0aec78a5bf65754b387964b9b27235fe2f52352e6e3ec65f4c15761",
+    "target": "median",
+    "helpers": [],
+    "lines": [
+      299,
+      320
+    ],
+    "doc_sha256": "3af9d75a5fb20273ea7c840406c368a969fc019891c59a67700028979265e79f",
+    "description": "Find the middle of ordered numeric data.",
+    "args": [
+      [
+        [
+          1,
+          3,
+          8
+        ]
+      ],
+      [
+        [
+          1,
+          5,
+          8
+        ]
+      ],
+      [
+        [
+          8,
+          1,
+          3
+        ]
+      ]
+    ],
+    "expected": [
+      3,
+      5,
+      3
+    ]
+  },
+  "Werkzeug": {
+    "distribution": "Werkzeug",
+    "version": "3.1.9",
+    "project": "pallets/werkzeug",
+    "artifact": "https://files.pythonhosted.org/packages/a1/38/df03f564f43cec2684823f3cccae1a652ee7face1cbaa76fb223096e64d7/werkzeug-3.1.9-py3-none-any.whl",
+    "archive_sha256": "6392e50c78460ba618e5b21f08a71f59c99ce99cdc6cf6e3dd7e6ccca8754fab",
+    "member": "werkzeug/http.py",
+    "file_sha256": "8992fdab16106336238d5d4bdcefed246af9fe5d87f598e817be22585aa71a15",
+    "target": "dump_age",
+    "helpers": [],
+    "lines": [
+      1163,
+      1180
+    ],
+    "doc_sha256": "f051df426066d224769c83b96f198da4540afbf811923624eb1c8670a05ff464",
+    "description": "Format a duration in whole seconds.",
+    "args": [
+      [
+        7
+      ],
+      [
+        "7.5 sec"
+      ],
+      [
+        8
+      ]
+    ],
+    "expected": [
+      "7",
+      "7",
+      "8"
+    ]
+  },
+  "fs": {
+    "distribution": "fs",
+    "version": "2.4.16",
+    "project": "PyFilesystem/pyfilesystem2",
+    "artifact": "https://files.pythonhosted.org/packages/b9/5c/a3d95dc1ec6cdeb032d789b552ecc76effa3557ea9186e1566df6aac18df/fs-2.4.16-py2.py3-none-any.whl",
+    "archive_sha256": "660064febbccda264ae0b6bace80a8d1be9e089e0a5eb2427b7d517f9a91545c",
+    "member": "fs/filesize.py",
+    "file_sha256": "a58536eceeba75b2e1979b0fe60148719ef67180af65cf01c0530ae919dccb91",
+    "target": "traditional",
+    "helpers": [
+      "_to_str"
+    ],
+    "lines": [
+      44,
+      67
+    ],
+    "doc_sha256": "488bdb40e327c9fce52502d7282d501515a87ae975c304bb754cea0795d496af",
+    "description": "Display a byte size with traditional binary units.",
+    "args": [
+      [
+        1024
+      ],
+      [
+        2048
+      ],
+      [
+        1025
+      ]
+    ],
+    "expected": [
+      "1.0 KB",
+      "2.0 KB",
+      "1.0 KB"
+    ]
+  },
+  "datetime-truncate": {
+    "distribution": "datetime-truncate",
+    "version": "1.1.1",
+    "project": "mediapop/datetime_truncate",
+    "artifact": "https://files.pythonhosted.org/packages/e9/a9/9680cdffff239bda85f2c0fb384fa6f22741de153c4d0fd158e586baca99/datetime_truncate-1.1.1-py2.py3-none-any.whl",
+    "archive_sha256": "aa8cafd313caeb2c4614018e9096f82c98fa7dd87635148f51118aecc25965aa",
+    "member": "datetime_truncate/datetime_truncate.py",
+    "file_sha256": "ec993b8bba5c5480ad9d36a9163b65e74a65ad15dbc1bcbf0620d98238c47b47",
+    "target": "truncate",
+    "helpers": [
+      "PERIODS",
+      "ODD_PERIODS"
+    ],
+    "lines": [
+      108,
+      151
+    ],
+    "doc_sha256": "814446142310b9e18fe9e1034dea226e7eca1757f8816a1485c901adabd733a9",
+    "description": "Truncate times to the indicated granularity.",
+    "args": [
+      [
+        "2019-04-05T13:22:17",
+        "day"
+      ],
+      [
+        "2019-04-06T13:22:17",
+        "day"
+      ],
+      [
+        "2019-04-05T18:44:32",
+        "day"
+      ]
+    ],
+    "expected": [
+      "2019-04-05T00:00:00",
+      "2019-04-06T00:00:00",
+      "2019-04-05T00:00:00"
+    ]
+  },
+  "mpmath": {
+    "distribution": "mpmath",
+    "version": "1.4.1",
+    "project": "mpmath/mpmath",
+    "artifact": "https://files.pythonhosted.org/packages/13/f2/abeec3db71d221ccd3cd89d206be1fabf5a3ee7178862f5fba23a59607e0/mpmath-1.4.1-py3-none-any.whl",
+    "archive_sha256": "dc4f0ea2304480d4a9a48a94c1020571558ade522b44a6912efac63a586e140f",
+    "member": "mpmath/libmp/libintmath.py",
+    "file_sha256": "37c7cc6bad99301afc714ee26615f33943564bf5434105bf1a55ea2cbb8a9540",
+    "target": "rshift",
+    "helpers": [],
+    "lines": [
+      45,
+      50
+    ],
+    "doc_sha256": "65bb4ea339c8dbb0c21f1c7083f660b91c493fcd04e68cf5c5872ee9d6876b0e",
+    "description": "Shift a small integer to the right with floor rounding.",
+    "args": [
+      [
+        12,
+        2
+      ],
+      [
+        13,
+        2
+      ],
+      [
+        16,
+        2
+      ]
+    ],
+    "expected": [
+      3,
+      3,
+      4
+    ]
+  }
+}
