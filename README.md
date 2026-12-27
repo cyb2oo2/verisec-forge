@@ -2,11 +2,26 @@
 
 [![CI](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml)
 
+**Which rule makes this behavior wrong, and when must a model abstain?**
+
+[契约实验与审稿](verisec/contracts/README.md) · [English](verisec/contracts/ENGLISH.md) · [Tables](verisec/contracts/TABLES.md) · [Reproduce](verisec/contracts/REPRODUCE.md) · [Offline inspector](verisec/contracts/explore.html)
+
+The latest study fixes the implementation, calls and returns of 24 real Python library functions. It changes only which behavioral obligations apply, with controls for missing and conflicting evidence. The design was committed before collecting new source. No repair was used. The contracts are experimental scenarios.
+
+Three local models each passed zero of 48 matched sets across two edit orders. The 7B model selected the correct value under opposing standalone rules for 11 of 24 projects. When the task required interpreting multiple sources, it made a definitive judgment on 188 of 192 ambiguous presentations. The [confirmation split](verisec/contracts/TABLES.md) contains eight new projects and no prompt tuning.
+
+```sh
+python -B -S verisec/contracts/verify.py
+python -B -S verisec/contracts/robust.py
+```
+
+## Earlier study · Finding an oracle for a normal return
+
 **When a program returns normally, what evidence justifies calling the result wrong?**
 
 [研究结论与审稿意见](verisec/README.md) · [English overview](verisec/ENGLISH.md) · [Reproduce offline](verisec/REPRODUCE.md) · [All results](verisec/TABLES.md) · [Frozen protocol](verisec/PROTOCOL.md)
 
-The current study tests whether language models infer executable properties and metamorphic relations from prior documentation, assertions and callers. It includes ten held-out Python projects, paired historical fixes, controls with missing or mismatched evidence, and an independent check for each reported violation.
+The preceding study tests whether language models infer executable properties and metamorphic relations from prior documentation, assertions and callers. It includes ten held-out Python projects, paired historical fixes, controls with missing or mismatched evidence, and an independent check for each reported violation.
 
 Open generation produced one syntactically usable check out of 60 full-evidence attempts. In an exploratory menu test, a 1.5B model caught five of eight silent changes and flagged four of ten repaired versions. Reversing two transformations reduced detection to two of eight. A fixed heuristic matched the original five detections and four false alarms. This small retrospective study gives no evidence of a reliable incremental gain from the language model.
 

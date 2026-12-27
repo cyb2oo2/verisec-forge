@@ -1,5 +1,11 @@
 # Reproducing verisec
 
+[Contract interventions](verisec/contracts/ENGLISH.md) · [Results](verisec/contracts/TABLES.md) · [Reproduction](verisec/contracts/REPRODUCE.md)
+
+The latest study keeps the implementation and execution trace fixed. It measures whether verdicts follow applicable evidence across missing, conflicting and counterfactual specifications.
+
+## Previous test-oracle study
+
 Run `python verisec/verify.py` from the repository root. [Execution, scoring, model snapshots and source verification](verisec/REPRODUCE.md).
 
 ## Earlier studies

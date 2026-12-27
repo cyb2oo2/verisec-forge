@@ -1,5 +1,11 @@
 # verisec · Architecture
 
+[Contract interventions](../verisec/contracts/ENGLISH.md) · [Results](../verisec/contracts/TABLES.md) · [Reproduction](../verisec/contracts/REPRODUCE.md)
+
+The latest study keeps the implementation and execution trace fixed. It measures whether verdicts follow applicable evidence across missing, conflicting and counterfactual specifications.
+
+## Previous test-oracle study
+
 The [oracle experiment](../verisec/README.md) separates constraint extraction, generation, target execution, online decisions and paired scoring. Offline replay uses only the Python standard library. [Source map](../verisec/REPRODUCE.md).
 
 ## Earlier components

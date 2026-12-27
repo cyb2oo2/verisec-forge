@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>verisec · 契约对照台</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5f0;color:#172f32;font:15px/1.55 "Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1200px;padding:26px 32px;margin:auto}header,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
+header{border-bottom:1px solid #a5bcbb;padding-bottom:14px}header strong{font: bold 25px monospace}h1{font-size:clamp(24px,3vw,36px);margin:25px 0 4px;letter-spacing:-.6px}p{margin:5px 0 14px}small,.muted,label{color:#436463}small{font-size:13px}a{color:#025c57}nav{padding:10px 0;align-items:flex-end}label{flex:1;min-width:180px}
+select,button{color:#153737;cursor:pointer;background:white;font:inherit;padding:10px 13px;border:1px solid #b4c9c6;border-radius:7px}select{display:block;margin-top:5px;width:100%}
+button:hover,select:hover{border-color:#116861}#reverse{background:#1c4849;color:white}
+#tabs,.board{display:grid;gap:12px;grid-template-columns:repeat(4,minmax(0,1fr));margin:14px 0}
+#tabs button{text-align:left;border:1px solid #cedbd6;padding:12px 16px}#tabs button[aria-pressed=true]{border-color:#14756f;background:#e5f5ef;box-shadow:inset 0 -3px #14756f}
+#tabs b{display:block;font-size:18px;margin-bottom:2px}
+.board{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}article{background:white;border:1px solid #d7e0dc;padding:20px 22px;border-radius:10px}
+h2{font-size:19px;margin:0 0 9px}h3{margin:15px 0 7px;font-size:15px}
+pre{font:14px/1.65 Consolas,monospace;background:#f1f5f3;padding:12px;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:6px;margin:10px 0}
+#policy{white-space:pre-wrap;line-height:1.7;overflow-wrap:anywhere}
+mark{background:#eef1ee;color:#54615e;padding:1px 3px}mark.active{background:#fff0ca;color:#523a04}
+.good{color:#096442}.bad{color:#b53e23}#verdict{font-size:27px;margin:8px 0}
+.stat{padding:10px 0;border-bottom:1px solid #e0e6e2;display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.stat b{overflow-wrap:anywhere;text-align:right;max-width:66%}footer{margin-top:20px;color:#4f6769}
+#steps{overflow-wrap:anywhere}#steps strong{display:block;margin:15px 0 5px}
+@media(max-width:750px){main{padding:16px 13px}nav label{min-width:45%}article{padding:14px}#tabs{grid-template-columns:1fr 1fr;gap:7px}.board{grid-template-columns:100%}#reverse{width:100%}#tabs button{padding:10px}#tabs b{font-size:16px}select{font-size:14px}pre{font-size:13px}}
+</style>
+<main>
+<header><strong>verisec</strong><small>契约对照台　/　24 个项目　/　真实推理回放</small></header>
+<h1>同一个返回值，什么时候算错？</h1>
+<p class="muted">固定函数与执行结果。切换生效的条款，查看模型是否改判，能否在信息不足或冲突时说明原因。</p>
+<nav>
+<label>真实项目<select id="project"></select></label>
+<label>模型<select id="model"><option value="Q7">Qwen Coder 7B</option><option value="Q1">Qwen Coder 1.5B</option><option value="DS">DeepSeek Coder 1.3B</option></select></label>
+<label>任务<select id="arm"><option value="domain">领域规则与预期值</option><option value="Blue">主实验 · Blue 变换</option><option value="Gold">主实验 · Gold 变换</option></select></label>
+<button id="reverse">翻转显示次序</button>
+</nav>
+<div id="tabs"></div>
+<div class="board">
+<article>
+<div class="row"><h2>固定的执行记录</h2><a id="upstream" target="_blank" rel="noopener">上游发布版 ↗</a></div>
+<small id="scope"></small>
+<pre id="trace"></pre>
+<h3>当前契约</h3>
+<div id="policy"></div>
+<p id="note" class="muted"></p>
+</article>
+<article>
+<small>模型直接判断</small><h2 id="verdict"></h2>
+<div id="steps"></div>
+</article>
+</div>
+<footer>领域规则为研究者编写的对照情境，不能据此判定上游软件有缺陷。主实验输入含固定的函数体，页面仅展示执行记录与证据。结果均来自封存的本地模型分数，无需联网推理。点击上游链接时会访问 PyPI。</footer>
+</main>
+<script>
+const db=STUDY_DATA, el=id=>document.getElementById(id);
+const labels={pass:'符合契约',fail:'违反契约',missing:'证据不足',conflict:'证据冲突',eq:'输出相同',ne:'输出不同',off:'不适用'};
+const codes=['pass','fail','missing','conflict'];
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const tab=(name,value,correct)=>'<div class="stat"><span>'+esc(name)+'</span><b class="'+(correct===undefined?'':correct?'good':'bad')+'">'+esc(value)+'</b></div>';
+const group=x=>x.group==='main'?'主评测':'确认组';
+for(const n of Object.keys(db)) el("project").add(new Option(n+" · "+group(db[n]),n));
+el("project").value="Werkzeug";
+let rev=0,idx=1;
+function display(){
+ const k=el('project').value, m=el('model').value, arm=el('arm').value, item=db[k], domain=arm==='domain';
+ let arr=item.arms[arm].slice(rev*4,rev*4+4), data=arr[idx], d=data.models[m];
+ el('reverse').textContent=(rev?'恢复':'交换')+(domain?'来源顺序':'变换顺序');
+ el('tabs').replaceChildren();
+ arr.forEach((r,i)=>{
+  let a=r.models[m],p=domain?a.verdict:a.answers.direct;
+  const b=document.createElement("button");
+  b.setAttribute('aria-pressed',String(i===idx));
+  b.innerHTML='<b>'+labels[codes[i]]+'</b><span class="'+(p===codes[i]?'good':'bad')+'">模型判为'+labels[p]+'</span>';
+  b.onclick=()=>{idx=i;display()};el('tabs').append(b)
+ });
+ el('trace').textContent=data.panel;
+ el('scope').textContent=group(item)+' · '+item.desc;
+ el('upstream').href=item.url;
+ el('policy').innerHTML=esc(data.text).replace(/\b(Active|LIVE)\b/g,'<mark class="active">$1</mark>').replace(/\b(Retired|OLD)\b/g,'<mark>$1</mark>');
+ el('note').textContent=domain?'只采用 Active 条款。两方权限相同，过期条款无效。':'仅分析 '+arm+' 变换。只看标有 LIVE 的作用范围，另一种变换上的约束无效。';
+ const answer=domain?d.verdict:d.answers.direct, t=codes[idx];
+ el('verdict').textContent=labels[answer]+' · '+(answer===t?'正确':'错误');
+ el('verdict').className=answer===t?'good':'bad';
+ let text=tab('正确判断',labels[t]);
+ if(domain){
+  const val=x=>x==='pass'?item.y:x==='fail'?item.alt:labels[x];
+  text+='<strong>隐藏实际返回值后的独立选择</strong>';
+  text+=tab('正确预期',val(t))+tab('模型选择',val(d.value),d.value===t);
+  text+='<p class="muted">这次模型只看到同一份契约、输入、两个候选值和两种拒判理由。预期值是独立作答的结果。</p>';
+ }else{
+  text+='<strong>单独读取事实和两条义务</strong>';
+  text+=tab('实际输出关系',labels[d.actual])+tab('模型读取',labels[d.observed],d.actual===d.observed);
+  for(const s of ['North','South']){
+   text+=tab(s+' 应读为',labels[d.obligations[s]])+tab(s+' 模型读取',labels[d.selected[s]],d.selected[s]===d.obligations[s])
+  }
+  text+=tab('按所读证据组合',labels[d.answers.compose],d.answers.compose===t);
+  if(d.answers.simple)text+=tab('只给一条明确规则',labels[d.answers.simple],d.answers.simple===t)
+ }
+ let correct=item.arms[arm].filter((r,i)=>{let x=r.models[m];return (domain?x.verdict:x.answers.direct)===codes[i%4]}).length;
+ text+=tab('两种顺序合计',correct+' / 8',correct===8);
+ el('steps').innerHTML=text;
+}
+for(const id of ['project','model','arm'])el(id).onchange=display;
+el('reverse').onclick=()=>{rev=1-rev;display()};display();
+</script></html>

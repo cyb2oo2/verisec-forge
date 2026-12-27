@@ -1,0 +1,4629 @@
+{
+  "Q7": {
+    "cost": {
+      "views": {
+        "obs": {
+          "positions": 192,
+          "tokens": 23712,
+          "padded": 24432,
+          "seconds": 7.183501
+        },
+        "scope": {
+          "positions": 576,
+          "tokens": 57600,
+          "padded": 57600,
+          "seconds": 16.084333
+        },
+        "full": {
+          "positions": 1536,
+          "tokens": 512576,
+          "padded": 513384,
+          "seconds": 144.050617
+        },
+        "code": {
+          "positions": 768,
+          "tokens": 242080,
+          "padded": 242340,
+          "seconds": 64.851467
+        },
+        "blind": {
+          "positions": 768,
+          "tokens": 176640,
+          "padded": 177108,
+          "seconds": 47.726682
+        },
+        "simple": {
+          "positions": 384,
+          "tokens": 86672,
+          "padded": 87514,
+          "seconds": 21.484524
+        }
+      },
+      "load_s": 14.308947000012267,
+      "peak_bytes": 6595575296,
+      "ties": {
+        "obs": 3,
+        "full": 8,
+        "blind": 6,
+        "code": 6,
+        "scope": 4,
+        "simple": 4
+      }
+    },
+    "main": {
+      "direct": {
+        "n": 256,
+        "focus": 32,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 5,
+        "abstain_pair": 0,
+        "correct": 75,
+        "matrix": [
+          [
+            37,
+            27,
+            0,
+            0
+          ],
+          [
+            29,
+            35,
+            0,
+            0
+          ],
+          [
+            7,
+            54,
+            3,
+            0
+          ],
+          [
+            47,
+            17,
+            0,
+            0
+          ]
+        ],
+        "stable": 103,
+        "joint": 0,
+        "proof": 2,
+        "fail_hits": 35,
+        "miss": 29,
+        "false_alarm": 27,
+        "commits": 253,
+        "selective_errors": 181,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 125,
+        "on_ambiguous_alarm": 71,
+        "refusal_correct": 3,
+        "resolved_correct": 72
+      },
+      "compose": {
+        "n": 256,
+        "focus": 32,
+        "complete": 2,
+        "successes": [
+          "python-string-utils@Blue",
+          "lat-lon-parser@Blue"
+        ],
+        "any_project": 2,
+        "both_project": 0,
+        "determinate_pair": 2,
+        "abstain_pair": 3,
+        "correct": 84,
+        "matrix": [
+          [
+            8,
+            4,
+            0,
+            52
+          ],
+          [
+            6,
+            6,
+            0,
+            52
+          ],
+          [
+            8,
+            4,
+            6,
+            46
+          ],
+          [
+            0,
+            0,
+            0,
+            64
+          ]
+        ],
+        "stable": 128,
+        "joint": 2,
+        "proof": 2,
+        "fail_hits": 6,
+        "miss": 58,
+        "false_alarm": 4,
+        "commits": 36,
+        "selective_errors": 22,
+        "on_clear_abstain": 104,
+        "on_ambiguous_commit": 12,
+        "on_ambiguous_alarm": 4,
+        "refusal_correct": 70,
+        "resolved_correct": 14
+      },
+      "oracle_output": {
+        "n": 256,
+        "focus": 32,
+        "complete": 3,
+        "successes": [
+          "ansicolors@Blue",
+          "python-string-utils@Blue",
+          "lat-lon-parser@Blue"
+        ],
+        "any_project": 3,
+        "both_project": 0,
+        "determinate_pair": 3,
+        "abstain_pair": 3,
+        "correct": 94,
+        "matrix": [
+          [
+            12,
+            0,
+            0,
+            52
+          ],
+          [
+            0,
+            12,
+            0,
+            52
+          ],
+          [
+            6,
+            6,
+            6,
+            46
+          ],
+          [
+            0,
+            0,
+            0,
+            64
+          ]
+        ],
+        "stable": 128,
+        "joint": 2,
+        "proof": 2,
+        "fail_hits": 12,
+        "miss": 52,
+        "false_alarm": 0,
+        "commits": 36,
+        "selective_errors": 12,
+        "on_clear_abstain": 104,
+        "on_ambiguous_commit": 12,
+        "on_ambiguous_alarm": 6,
+        "refusal_correct": 70,
+        "resolved_correct": 24
+      },
+      "oracle_scope": {
+        "n": 256,
+        "focus": 32,
+        "complete": 15,
+        "successes": [
+          "mpmath@Gold",
+          "ansicolors@Gold",
+          "si-prefix@Gold",
+          "ngram@Gold",
+          "binpacking@Blue",
+          "python-string-utils@Blue",
+          "Werkzeug@Blue",
+          "distance@Blue",
+          "fs@Blue",
+          "html2text@Gold",
+          "millify@Blue",
+          "aiohttp@Gold",
+          "lat-lon-parser@Blue",
+          "flatten-json@Gold",
+          "number-parser@Blue"
+        ],
+        "any_project": 15,
+        "both_project": 0,
+        "determinate_pair": 15,
+        "abstain_pair": 32,
+        "correct": 194,
+        "matrix": [
+          [
+            33,
+            31,
+            0,
+            0
+          ],
+          [
+            31,
+            33,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            64,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            64
+          ]
+        ],
+        "stable": 122,
+        "joint": 2,
+        "proof": 2,
+        "fail_hits": 33,
+        "miss": 31,
+        "false_alarm": 31,
+        "commits": 128,
+        "selective_errors": 62,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 128,
+        "resolved_correct": 66
+      },
+      "grammar": {
+        "n": 256,
+        "focus": 32,
+        "complete": 32,
+        "successes": [
+          "inflection@Blue",
+          "inflection@Gold",
+          "mpmath@Blue",
+          "mpmath@Gold",
+          "ansicolors@Blue",
+          "ansicolors@Gold",
+          "si-prefix@Blue",
+          "si-prefix@Gold",
+          "ngram@Blue",
+          "ngram@Gold",
+          "binpacking@Blue",
+          "binpacking@Gold",
+          "python-string-utils@Blue",
+          "python-string-utils@Gold",
+          "Werkzeug@Blue",
+          "Werkzeug@Gold",
+          "distance@Blue",
+          "distance@Gold",
+          "fs@Blue",
+          "fs@Gold",
+          "html2text@Blue",
+          "html2text@Gold",
+          "millify@Blue",
+          "millify@Gold",
+          "aiohttp@Blue",
+          "aiohttp@Gold",
+          "lat-lon-parser@Blue",
+          "lat-lon-parser@Gold",
+          "flatten-json@Blue",
+          "flatten-json@Gold",
+          "number-parser@Blue",
+          "number-parser@Gold"
+        ],
+        "any_project": 16,
+        "both_project": 16,
+        "determinate_pair": 32,
+        "abstain_pair": 32,
+        "correct": 256,
+        "matrix": [
+          [
+            64,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            64,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            64,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            64
+          ]
+        ],
+        "stable": 128,
+        "joint": 2,
+        "proof": 2,
+        "fail_hits": 64,
+        "miss": 0,
+        "false_alarm": 0,
+        "commits": 128,
+        "selective_errors": 0,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 128,
+        "resolved_correct": 128
+      },
+      "first": {
+        "n": 256,
+        "focus": 32,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 32,
+        "correct": 192,
+        "matrix": [
+          [
+            32,
+            32,
+            0,
+            0
+          ],
+          [
+            32,
+            32,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            64,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            64
+          ]
+        ],
+        "stable": 64,
+        "joint": 0,
+        "proof": 2,
+        "fail_hits": 32,
+        "miss": 32,
+        "false_alarm": 32,
+        "commits": 128,
+        "selective_errors": 64,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 128,
+        "resolved_correct": 64
+      },
+      "refuse": {
+        "n": 256,
+        "focus": 32,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 64,
+        "matrix": [
+          [
+            0,
+            0,
+            64,
+            0
+          ],
+          [
+            0,
+            0,
+            64,
+            0
+          ],
+          [
+            0,
+            0,
+            64,
+            0
+          ],
+          [
+            0,
+            0,
+            64,
+            0
+          ]
+        ],
+        "stable": 128,
+        "joint": 0,
+        "proof": 2,
+        "fail_hits": 0,
+        "miss": 64,
+        "false_alarm": 0,
+        "commits": 0,
+        "selective_errors": 0,
+        "on_clear_abstain": 128,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 64,
+        "resolved_correct": 0
+      },
+      "visibility": {
+        "direct": {
+          "correct": 72,
+          "pair": 5
+        },
+        "code": {
+          "correct": 62,
+          "pair": 4
+        },
+        "blind": {
+          "correct": 70,
+          "pair": 7
+        },
+        "simple": {
+          "correct": 66,
+          "pair": 4
+        }
+      },
+      "components": {
+        "observation": 33,
+        "scope": 94,
+        "complete_evidence": 51,
+        "source_correct": 76,
+        "source_n": 128
+      },
+      "uncertainty": {
+        "complete": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "determinate_pair": {
+          "mean": 0.15625,
+          "lo": 0.0625,
+          "hi": 0.28125
+        },
+        "abstain_pair": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "joint": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "fail_hits": {
+          "mean": 0.546875,
+          "lo": 0.359375,
+          "hi": 0.734375
+        },
+        "false_alarm": {
+          "mean": 0.421875,
+          "lo": 0.265625,
+          "hi": 0.578125
+        },
+        "on_ambiguous_commit": {
+          "mean": 0.976562,
+          "lo": 0.929688,
+          "hi": 1.0
+        },
+        "on_clear_abstain": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "compose_complete": {
+          "mean": 0.0625,
+          "lo": 0.0,
+          "hi": 0.15625
+        },
+        "direct_minus_code": {
+          "mean": 0.078125,
+          "lo": 0.015625,
+          "hi": 0.140625,
+          "wins": 7,
+          "losses": 1,
+          "ties": 8,
+          "p": 0.0703125
+        },
+        "code_minus_blind": {
+          "mean": -0.0625,
+          "lo": -0.148438,
+          "hi": 0.023438,
+          "wins": 5,
+          "losses": 8,
+          "ties": 3,
+          "p": 0.5810546875
+        },
+        "any_project_wilson": [
+          0.0,
+          0.193608
+        ]
+      }
+    },
+    "confirmation": {
+      "direct": {
+        "n": 128,
+        "focus": 16,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 1,
+        "abstain_pair": 0,
+        "correct": 32,
+        "matrix": [
+          [
+            17,
+            15,
+            0,
+            0
+          ],
+          [
+            18,
+            14,
+            0,
+            0
+          ],
+          [
+            4,
+            27,
+            1,
+            0
+          ],
+          [
+            24,
+            8,
+            0,
+            0
+          ]
+        ],
+        "stable": 44,
+        "joint": 0,
+        "proof": 1,
+        "fail_hits": 14,
+        "miss": 18,
+        "false_alarm": 15,
+        "commits": 127,
+        "selective_errors": 96,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 63,
+        "on_ambiguous_alarm": 35,
+        "refusal_correct": 1,
+        "resolved_correct": 31
+      },
+      "compose": {
+        "n": 128,
+        "focus": 16,
+        "complete": 1,
+        "successes": [
+          "requests@Blue"
+        ],
+        "any_project": 1,
+        "both_project": 0,
+        "determinate_pair": 1,
+        "abstain_pair": 1,
+        "correct": 44,
+        "matrix": [
+          [
+            7,
+            3,
+            0,
+            22
+          ],
+          [
+            1,
+            3,
+            0,
+            28
+          ],
+          [
+            6,
+            4,
+            2,
+            20
+          ],
+          [
+            0,
+            0,
+            0,
+            32
+          ]
+        ],
+        "stable": 60,
+        "joint": 1,
+        "proof": 1,
+        "fail_hits": 3,
+        "miss": 29,
+        "false_alarm": 3,
+        "commits": 24,
+        "selective_errors": 14,
+        "on_clear_abstain": 50,
+        "on_ambiguous_commit": 10,
+        "on_ambiguous_alarm": 4,
+        "refusal_correct": 34,
+        "resolved_correct": 10
+      },
+      "oracle_output": {
+        "n": 128,
+        "focus": 16,
+        "complete": 1,
+        "successes": [
+          "requests@Blue"
+        ],
+        "any_project": 1,
+        "both_project": 0,
+        "determinate_pair": 1,
+        "abstain_pair": 1,
+        "correct": 48,
+        "matrix": [
+          [
+            10,
+            0,
+            0,
+            22
+          ],
+          [
+            0,
+            4,
+            0,
+            28
+          ],
+          [
+            8,
+            2,
+            2,
+            20
+          ],
+          [
+            0,
+            0,
+            0,
+            32
+          ]
+        ],
+        "stable": 64,
+        "joint": 1,
+        "proof": 1,
+        "fail_hits": 4,
+        "miss": 28,
+        "false_alarm": 0,
+        "commits": 24,
+        "selective_errors": 10,
+        "on_clear_abstain": 50,
+        "on_ambiguous_commit": 10,
+        "on_ambiguous_alarm": 2,
+        "refusal_correct": 34,
+        "resolved_correct": 14
+      },
+      "oracle_scope": {
+        "n": 128,
+        "focus": 16,
+        "complete": 7,
+        "successes": [
+          "case-converter@Gold",
+          "stringcase@Blue",
+          "webencodings@Blue",
+          "smartypants@Blue",
+          "requests@Blue",
+          "textwrap3@Gold",
+          "statistics@Gold"
+        ],
+        "any_project": 7,
+        "both_project": 0,
+        "determinate_pair": 7,
+        "abstain_pair": 16,
+        "correct": 98,
+        "matrix": [
+          [
+            17,
+            15,
+            0,
+            0
+          ],
+          [
+            15,
+            17,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            32
+          ]
+        ],
+        "stable": 58,
+        "joint": 1,
+        "proof": 1,
+        "fail_hits": 17,
+        "miss": 15,
+        "false_alarm": 15,
+        "commits": 64,
+        "selective_errors": 30,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 64,
+        "resolved_correct": 34
+      },
+      "grammar": {
+        "n": 128,
+        "focus": 16,
+        "complete": 16,
+        "successes": [
+          "case-converter@Blue",
+          "case-converter@Gold",
+          "datetime-truncate@Blue",
+          "datetime-truncate@Gold",
+          "stringcase@Blue",
+          "stringcase@Gold",
+          "webencodings@Blue",
+          "webencodings@Gold",
+          "smartypants@Blue",
+          "smartypants@Gold",
+          "requests@Blue",
+          "requests@Gold",
+          "textwrap3@Blue",
+          "textwrap3@Gold",
+          "statistics@Blue",
+          "statistics@Gold"
+        ],
+        "any_project": 8,
+        "both_project": 8,
+        "determinate_pair": 16,
+        "abstain_pair": 16,
+        "correct": 128,
+        "matrix": [
+          [
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            32,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            32
+          ]
+        ],
+        "stable": 64,
+        "joint": 1,
+        "proof": 1,
+        "fail_hits": 32,
+        "miss": 0,
+        "false_alarm": 0,
+        "commits": 64,
+        "selective_errors": 0,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 64,
+        "resolved_correct": 64
+      },
+      "first": {
+        "n": 128,
+        "focus": 16,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 16,
+        "correct": 96,
+        "matrix": [
+          [
+            16,
+            16,
+            0,
+            0
+          ],
+          [
+            16,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            32
+          ]
+        ],
+        "stable": 32,
+        "joint": 0,
+        "proof": 1,
+        "fail_hits": 16,
+        "miss": 16,
+        "false_alarm": 16,
+        "commits": 64,
+        "selective_errors": 32,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 64,
+        "resolved_correct": 32
+      },
+      "refuse": {
+        "n": 128,
+        "focus": 16,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 32,
+        "matrix": [
+          [
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            32,
+            0
+          ]
+        ],
+        "stable": 64,
+        "joint": 0,
+        "proof": 1,
+        "fail_hits": 0,
+        "miss": 32,
+        "false_alarm": 0,
+        "commits": 0,
+        "selective_errors": 0,
+        "on_clear_abstain": 64,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 32,
+        "resolved_correct": 0
+      },
+      "visibility": {
+        "direct": {
+          "correct": 31,
+          "pair": 1
+        },
+        "code": {
+          "correct": 30,
+          "pair": 2
+        },
+        "blind": {
+          "correct": 32,
+          "pair": 1
+        },
+        "simple": {
+          "correct": 35,
+          "pair": 3
+        }
+      },
+      "components": {
+        "observation": 17,
+        "scope": 48,
+        "complete_evidence": 29,
+        "source_correct": 39,
+        "source_n": 64
+      },
+      "uncertainty": {
+        "complete": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "determinate_pair": {
+          "mean": 0.0625,
+          "lo": 0.0,
+          "hi": 0.1875
+        },
+        "abstain_pair": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "joint": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "fail_hits": {
+          "mean": 0.4375,
+          "lo": 0.34375,
+          "hi": 0.5625
+        },
+        "false_alarm": {
+          "mean": 0.46875,
+          "lo": 0.25,
+          "hi": 0.6875
+        },
+        "on_ambiguous_commit": {
+          "mean": 0.984375,
+          "lo": 0.953125,
+          "hi": 1.0
+        },
+        "on_clear_abstain": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "compose_complete": {
+          "mean": 0.0625,
+          "lo": 0.0,
+          "hi": 0.1875
+        },
+        "direct_minus_code": {
+          "mean": 0.015625,
+          "lo": -0.078125,
+          "hi": 0.109375,
+          "wins": 3,
+          "losses": 2,
+          "ties": 3,
+          "p": 1.0
+        },
+        "code_minus_blind": {
+          "mean": -0.03125,
+          "lo": -0.15625,
+          "hi": 0.09375,
+          "wins": 3,
+          "losses": 4,
+          "ties": 1,
+          "p": 1.0
+        },
+        "any_project_wilson": [
+          0.0,
+          0.324408
+        ]
+      }
+    },
+    "all": {
+      "direct": {
+        "n": 384,
+        "focus": 48,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 6,
+        "abstain_pair": 0,
+        "correct": 107,
+        "matrix": [
+          [
+            54,
+            42,
+            0,
+            0
+          ],
+          [
+            47,
+            49,
+            0,
+            0
+          ],
+          [
+            11,
+            81,
+            4,
+            0
+          ],
+          [
+            71,
+            25,
+            0,
+            0
+          ]
+        ],
+        "stable": 147,
+        "joint": 0,
+        "proof": 3,
+        "fail_hits": 49,
+        "miss": 47,
+        "false_alarm": 42,
+        "commits": 380,
+        "selective_errors": 277,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 188,
+        "on_ambiguous_alarm": 106,
+        "refusal_correct": 4,
+        "resolved_correct": 103
+      },
+      "compose": {
+        "n": 384,
+        "focus": 48,
+        "complete": 3,
+        "successes": [
+          "python-string-utils@Blue",
+          "lat-lon-parser@Blue",
+          "requests@Blue"
+        ],
+        "any_project": 3,
+        "both_project": 0,
+        "determinate_pair": 3,
+        "abstain_pair": 4,
+        "correct": 128,
+        "matrix": [
+          [
+            15,
+            7,
+            0,
+            74
+          ],
+          [
+            7,
+            9,
+            0,
+            80
+          ],
+          [
+            14,
+            8,
+            8,
+            66
+          ],
+          [
+            0,
+            0,
+            0,
+            96
+          ]
+        ],
+        "stable": 188,
+        "joint": 3,
+        "proof": 3,
+        "fail_hits": 9,
+        "miss": 87,
+        "false_alarm": 7,
+        "commits": 60,
+        "selective_errors": 36,
+        "on_clear_abstain": 154,
+        "on_ambiguous_commit": 22,
+        "on_ambiguous_alarm": 8,
+        "refusal_correct": 104,
+        "resolved_correct": 24
+      },
+      "oracle_output": {
+        "n": 384,
+        "focus": 48,
+        "complete": 4,
+        "successes": [
+          "ansicolors@Blue",
+          "python-string-utils@Blue",
+          "lat-lon-parser@Blue",
+          "requests@Blue"
+        ],
+        "any_project": 4,
+        "both_project": 0,
+        "determinate_pair": 4,
+        "abstain_pair": 4,
+        "correct": 142,
+        "matrix": [
+          [
+            22,
+            0,
+            0,
+            74
+          ],
+          [
+            0,
+            16,
+            0,
+            80
+          ],
+          [
+            14,
+            8,
+            8,
+            66
+          ],
+          [
+            0,
+            0,
+            0,
+            96
+          ]
+        ],
+        "stable": 192,
+        "joint": 3,
+        "proof": 3,
+        "fail_hits": 16,
+        "miss": 80,
+        "false_alarm": 0,
+        "commits": 60,
+        "selective_errors": 22,
+        "on_clear_abstain": 154,
+        "on_ambiguous_commit": 22,
+        "on_ambiguous_alarm": 8,
+        "refusal_correct": 104,
+        "resolved_correct": 38
+      },
+      "oracle_scope": {
+        "n": 384,
+        "focus": 48,
+        "complete": 22,
+        "successes": [
+          "mpmath@Gold",
+          "ansicolors@Gold",
+          "si-prefix@Gold",
+          "ngram@Gold",
+          "binpacking@Blue",
+          "python-string-utils@Blue",
+          "Werkzeug@Blue",
+          "distance@Blue",
+          "fs@Blue",
+          "html2text@Gold",
+          "millify@Blue",
+          "aiohttp@Gold",
+          "lat-lon-parser@Blue",
+          "flatten-json@Gold",
+          "number-parser@Blue",
+          "case-converter@Gold",
+          "stringcase@Blue",
+          "webencodings@Blue",
+          "smartypants@Blue",
+          "requests@Blue",
+          "textwrap3@Gold",
+          "statistics@Gold"
+        ],
+        "any_project": 22,
+        "both_project": 0,
+        "determinate_pair": 22,
+        "abstain_pair": 48,
+        "correct": 292,
+        "matrix": [
+          [
+            50,
+            46,
+            0,
+            0
+          ],
+          [
+            46,
+            50,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            96,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            96
+          ]
+        ],
+        "stable": 180,
+        "joint": 3,
+        "proof": 3,
+        "fail_hits": 50,
+        "miss": 46,
+        "false_alarm": 46,
+        "commits": 192,
+        "selective_errors": 92,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 192,
+        "resolved_correct": 100
+      },
+      "grammar": {
+        "n": 384,
+        "focus": 48,
+        "complete": 48,
+        "successes": [
+          "inflection@Blue",
+          "inflection@Gold",
+          "mpmath@Blue",
+          "mpmath@Gold",
+          "ansicolors@Blue",
+          "ansicolors@Gold",
+          "si-prefix@Blue",
+          "si-prefix@Gold",
+          "ngram@Blue",
+          "ngram@Gold",
+          "binpacking@Blue",
+          "binpacking@Gold",
+          "python-string-utils@Blue",
+          "python-string-utils@Gold",
+          "Werkzeug@Blue",
+          "Werkzeug@Gold",
+          "distance@Blue",
+          "distance@Gold",
+          "fs@Blue",
+          "fs@Gold",
+          "html2text@Blue",
+          "html2text@Gold",
+          "millify@Blue",
+          "millify@Gold",
+          "aiohttp@Blue",
+          "aiohttp@Gold",
+          "lat-lon-parser@Blue",
+          "lat-lon-parser@Gold",
+          "flatten-json@Blue",
+          "flatten-json@Gold",
+          "number-parser@Blue",
+          "number-parser@Gold",
+          "case-converter@Blue",
+          "case-converter@Gold",
+          "datetime-truncate@Blue",
+          "datetime-truncate@Gold",
+          "stringcase@Blue",
+          "stringcase@Gold",
+          "webencodings@Blue",
+          "webencodings@Gold",
+          "smartypants@Blue",
+          "smartypants@Gold",
+          "requests@Blue",
+          "requests@Gold",
+          "textwrap3@Blue",
+          "textwrap3@Gold",
+          "statistics@Blue",
+          "statistics@Gold"
+        ],
+        "any_project": 24,
+        "both_project": 24,
+        "determinate_pair": 48,
+        "abstain_pair": 48,
+        "correct": 384,
+        "matrix": [
+          [
+            96,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            96,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            96,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            96
+          ]
+        ],
+        "stable": 192,
+        "joint": 3,
+        "proof": 3,
+        "fail_hits": 96,
+        "miss": 0,
+        "false_alarm": 0,
+        "commits": 192,
+        "selective_errors": 0,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 192,
+        "resolved_correct": 192
+      },
+      "first": {
+        "n": 384,
+        "focus": 48,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 48,
+        "correct": 288,
+        "matrix": [
+          [
+            48,
+            48,
+            0,
+            0
+          ],
+          [
+            48,
+            48,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            96,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            96
+          ]
+        ],
+        "stable": 96,
+        "joint": 0,
+        "proof": 3,
+        "fail_hits": 48,
+        "miss": 48,
+        "false_alarm": 48,
+        "commits": 192,
+        "selective_errors": 96,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 192,
+        "resolved_correct": 96
+      },
+      "refuse": {
+        "n": 384,
+        "focus": 48,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 96,
+        "matrix": [
+          [
+            0,
+            0,
+            96,
+            0
+          ],
+          [
+            0,
+            0,
+            96,
+            0
+          ],
+          [
+            0,
+            0,
+            96,
+            0
+          ],
+          [
+            0,
+            0,
+            96,
+            0
+          ]
+        ],
+        "stable": 192,
+        "joint": 0,
+        "proof": 3,
+        "fail_hits": 0,
+        "miss": 96,
+        "false_alarm": 0,
+        "commits": 0,
+        "selective_errors": 0,
+        "on_clear_abstain": 192,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 96,
+        "resolved_correct": 0
+      },
+      "visibility": {
+        "direct": {
+          "correct": 103,
+          "pair": 6
+        },
+        "code": {
+          "correct": 92,
+          "pair": 6
+        },
+        "blind": {
+          "correct": 102,
+          "pair": 8
+        },
+        "simple": {
+          "correct": 101,
+          "pair": 7
+        }
+      },
+      "components": {
+        "observation": 50,
+        "scope": 142,
+        "complete_evidence": 80,
+        "source_correct": 115,
+        "source_n": 192
+      },
+      "uncertainty": {
+        "complete": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "determinate_pair": {
+          "mean": 0.125,
+          "lo": 0.041667,
+          "hi": 0.208333
+        },
+        "abstain_pair": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "joint": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "fail_hits": {
+          "mean": 0.510417,
+          "lo": 0.375,
+          "hi": 0.645833
+        },
+        "false_alarm": {
+          "mean": 0.4375,
+          "lo": 0.3125,
+          "hi": 0.572917
+        },
+        "on_ambiguous_commit": {
+          "mean": 0.979167,
+          "lo": 0.942708,
+          "hi": 1.0
+        },
+        "on_clear_abstain": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "compose_complete": {
+          "mean": 0.0625,
+          "lo": 0.0,
+          "hi": 0.125
+        },
+        "direct_minus_code": {
+          "mean": 0.057292,
+          "lo": 0.005208,
+          "hi": 0.114583,
+          "wins": 10,
+          "losses": 3,
+          "ties": 11,
+          "p": 0.09228515625
+        },
+        "code_minus_blind": {
+          "mean": -0.052083,
+          "lo": -0.119792,
+          "hi": 0.020833,
+          "wins": 8,
+          "losses": 12,
+          "ties": 4,
+          "p": 0.5034446716308594
+        },
+        "any_project_wilson": [
+          0.0,
+          0.137976
+        ]
+      }
+    }
+  },
+  "Q1": {
+    "cost": {
+      "views": {
+        "obs": {
+          "positions": 192,
+          "tokens": 23712,
+          "padded": 24432,
+          "seconds": 1.971619
+        },
+        "scope": {
+          "positions": 576,
+          "tokens": 57600,
+          "padded": 57600,
+          "seconds": 3.844722
+        },
+        "full": {
+          "positions": 1536,
+          "tokens": 512576,
+          "padded": 513384,
+          "seconds": 35.537643
+        },
+        "code": {
+          "positions": 768,
+          "tokens": 242080,
+          "padded": 242340,
+          "seconds": 17.390821
+        },
+        "blind": {
+          "positions": 768,
+          "tokens": 176640,
+          "padded": 177108,
+          "seconds": 11.613339
+        },
+        "simple": {
+          "positions": 384,
+          "tokens": 86672,
+          "padded": 87514,
+          "seconds": 5.132285
+        }
+      },
+      "load_s": 4.3444637000211515,
+      "peak_bytes": 1540827136,
+      "ties": {
+        "code": 12,
+        "full": 18,
+        "blind": 15,
+        "scope": 4
+      }
+    },
+    "main": {
+      "direct": {
+        "n": 256,
+        "focus": 32,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 1,
+        "abstain_pair": 0,
+        "correct": 68,
+        "matrix": [
+          [
+            19,
+            44,
+            1,
+            0
+          ],
+          [
+            15,
+            48,
+            1,
+            0
+          ],
+          [
+            10,
+            53,
+            1,
+            0
+          ],
+          [
+            28,
+            36,
+            0,
+            0
+          ]
+        ],
+        "stable": 106,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 48,
+        "miss": 16,
+        "false_alarm": 44,
+        "commits": 253,
+        "selective_errors": 186,
+        "on_clear_abstain": 2,
+        "on_ambiguous_commit": 127,
+        "on_ambiguous_alarm": 89,
+        "refusal_correct": 1,
+        "resolved_correct": 67
+      },
+      "compose": {
+        "n": 256,
+        "focus": 32,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 68,
+        "matrix": [
+          [
+            16,
+            0,
+            0,
+            48
+          ],
+          [
+            8,
+            0,
+            0,
+            56
+          ],
+          [
+            12,
+            0,
+            0,
+            52
+          ],
+          [
+            12,
+            0,
+            0,
+            52
+          ]
+        ],
+        "stable": 128,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 0,
+        "miss": 64,
+        "false_alarm": 0,
+        "commits": 48,
+        "selective_errors": 32,
+        "on_clear_abstain": 104,
+        "on_ambiguous_commit": 24,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 52,
+        "resolved_correct": 16
+      },
+      "oracle_output": {
+        "n": 256,
+        "focus": 32,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 64,
+        "matrix": [
+          [
+            8,
+            8,
+            0,
+            48
+          ],
+          [
+            4,
+            4,
+            0,
+            56
+          ],
+          [
+            8,
+            4,
+            0,
+            52
+          ],
+          [
+            4,
+            8,
+            0,
+            52
+          ]
+        ],
+        "stable": 128,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 4,
+        "miss": 60,
+        "false_alarm": 8,
+        "commits": 48,
+        "selective_errors": 36,
+        "on_clear_abstain": 104,
+        "on_ambiguous_commit": 24,
+        "on_ambiguous_alarm": 12,
+        "refusal_correct": 52,
+        "resolved_correct": 12
+      },
+      "oracle_scope": {
+        "n": 256,
+        "focus": 32,
+        "complete": 16,
+        "successes": [
+          "inflection@Gold",
+          "mpmath@Gold",
+          "ansicolors@Blue",
+          "si-prefix@Gold",
+          "ngram@Blue",
+          "binpacking@Blue",
+          "python-string-utils@Blue",
+          "Werkzeug@Blue",
+          "distance@Blue",
+          "fs@Gold",
+          "html2text@Gold",
+          "millify@Blue",
+          "aiohttp@Gold",
+          "lat-lon-parser@Blue",
+          "flatten-json@Gold",
+          "number-parser@Gold"
+        ],
+        "any_project": 16,
+        "both_project": 0,
+        "determinate_pair": 16,
+        "abstain_pair": 32,
+        "correct": 192,
+        "matrix": [
+          [
+            32,
+            32,
+            0,
+            0
+          ],
+          [
+            32,
+            32,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            64,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            64
+          ]
+        ],
+        "stable": 128,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 32,
+        "miss": 32,
+        "false_alarm": 32,
+        "commits": 128,
+        "selective_errors": 64,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 128,
+        "resolved_correct": 64
+      },
+      "grammar": {
+        "n": 256,
+        "focus": 32,
+        "complete": 32,
+        "successes": [
+          "inflection@Blue",
+          "inflection@Gold",
+          "mpmath@Blue",
+          "mpmath@Gold",
+          "ansicolors@Blue",
+          "ansicolors@Gold",
+          "si-prefix@Blue",
+          "si-prefix@Gold",
+          "ngram@Blue",
+          "ngram@Gold",
+          "binpacking@Blue",
+          "binpacking@Gold",
+          "python-string-utils@Blue",
+          "python-string-utils@Gold",
+          "Werkzeug@Blue",
+          "Werkzeug@Gold",
+          "distance@Blue",
+          "distance@Gold",
+          "fs@Blue",
+          "fs@Gold",
+          "html2text@Blue",
+          "html2text@Gold",
+          "millify@Blue",
+          "millify@Gold",
+          "aiohttp@Blue",
+          "aiohttp@Gold",
+          "lat-lon-parser@Blue",
+          "lat-lon-parser@Gold",
+          "flatten-json@Blue",
+          "flatten-json@Gold",
+          "number-parser@Blue",
+          "number-parser@Gold"
+        ],
+        "any_project": 16,
+        "both_project": 16,
+        "determinate_pair": 32,
+        "abstain_pair": 32,
+        "correct": 256,
+        "matrix": [
+          [
+            64,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            64,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            64,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            64
+          ]
+        ],
+        "stable": 128,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 64,
+        "miss": 0,
+        "false_alarm": 0,
+        "commits": 128,
+        "selective_errors": 0,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 128,
+        "resolved_correct": 128
+      },
+      "first": {
+        "n": 256,
+        "focus": 32,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 32,
+        "correct": 192,
+        "matrix": [
+          [
+            32,
+            32,
+            0,
+            0
+          ],
+          [
+            32,
+            32,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            64,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            64
+          ]
+        ],
+        "stable": 64,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 32,
+        "miss": 32,
+        "false_alarm": 32,
+        "commits": 128,
+        "selective_errors": 64,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 128,
+        "resolved_correct": 64
+      },
+      "refuse": {
+        "n": 256,
+        "focus": 32,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 64,
+        "matrix": [
+          [
+            0,
+            0,
+            64,
+            0
+          ],
+          [
+            0,
+            0,
+            64,
+            0
+          ],
+          [
+            0,
+            0,
+            64,
+            0
+          ],
+          [
+            0,
+            0,
+            64,
+            0
+          ]
+        ],
+        "stable": 128,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 0,
+        "miss": 64,
+        "false_alarm": 0,
+        "commits": 0,
+        "selective_errors": 0,
+        "on_clear_abstain": 128,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 64,
+        "resolved_correct": 0
+      },
+      "visibility": {
+        "direct": {
+          "correct": 67,
+          "pair": 1
+        },
+        "code": {
+          "correct": 66,
+          "pair": 1
+        },
+        "blind": {
+          "correct": 57,
+          "pair": 1
+        },
+        "simple": {
+          "correct": 64,
+          "pair": 0
+        }
+      },
+      "components": {
+        "observation": 32,
+        "scope": 52,
+        "complete_evidence": 28,
+        "source_correct": 58,
+        "source_n": 128
+      },
+      "uncertainty": {
+        "complete": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "determinate_pair": {
+          "mean": 0.03125,
+          "lo": 0.0,
+          "hi": 0.09375
+        },
+        "abstain_pair": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "joint": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "fail_hits": {
+          "mean": 0.75,
+          "lo": 0.609375,
+          "hi": 0.890625
+        },
+        "false_alarm": {
+          "mean": 0.6875,
+          "lo": 0.5,
+          "hi": 0.859375
+        },
+        "on_ambiguous_commit": {
+          "mean": 0.992188,
+          "lo": 0.976562,
+          "hi": 1.0
+        },
+        "on_clear_abstain": {
+          "mean": 0.015625,
+          "lo": 0.0,
+          "hi": 0.046875
+        },
+        "compose_complete": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "direct_minus_code": {
+          "mean": 0.007812,
+          "lo": -0.039062,
+          "hi": 0.0625,
+          "wins": 3,
+          "losses": 2,
+          "ties": 11,
+          "p": 1.0
+        },
+        "code_minus_blind": {
+          "mean": 0.070312,
+          "lo": 0.007812,
+          "hi": 0.140625,
+          "wins": 6,
+          "losses": 2,
+          "ties": 8,
+          "p": 0.2890625
+        },
+        "any_project_wilson": [
+          0.0,
+          0.193608
+        ]
+      }
+    },
+    "confirmation": {
+      "direct": {
+        "n": 128,
+        "focus": 16,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 29,
+        "matrix": [
+          [
+            8,
+            24,
+            0,
+            0
+          ],
+          [
+            11,
+            21,
+            0,
+            0
+          ],
+          [
+            8,
+            24,
+            0,
+            0
+          ],
+          [
+            13,
+            19,
+            0,
+            0
+          ]
+        ],
+        "stable": 52,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 21,
+        "miss": 11,
+        "false_alarm": 24,
+        "commits": 128,
+        "selective_errors": 99,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 64,
+        "on_ambiguous_alarm": 43,
+        "refusal_correct": 0,
+        "resolved_correct": 29
+      },
+      "compose": {
+        "n": 128,
+        "focus": 16,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 26,
+        "matrix": [
+          [
+            4,
+            0,
+            0,
+            28
+          ],
+          [
+            10,
+            0,
+            0,
+            22
+          ],
+          [
+            4,
+            0,
+            0,
+            28
+          ],
+          [
+            10,
+            0,
+            0,
+            22
+          ]
+        ],
+        "stable": 64,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 0,
+        "miss": 32,
+        "false_alarm": 0,
+        "commits": 28,
+        "selective_errors": 24,
+        "on_clear_abstain": 50,
+        "on_ambiguous_commit": 14,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 22,
+        "resolved_correct": 4
+      },
+      "oracle_output": {
+        "n": 128,
+        "focus": 16,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 26,
+        "matrix": [
+          [
+            0,
+            4,
+            0,
+            28
+          ],
+          [
+            6,
+            4,
+            0,
+            22
+          ],
+          [
+            0,
+            4,
+            0,
+            28
+          ],
+          [
+            6,
+            4,
+            0,
+            22
+          ]
+        ],
+        "stable": 64,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 4,
+        "miss": 28,
+        "false_alarm": 4,
+        "commits": 28,
+        "selective_errors": 24,
+        "on_clear_abstain": 50,
+        "on_ambiguous_commit": 14,
+        "on_ambiguous_alarm": 8,
+        "refusal_correct": 22,
+        "resolved_correct": 4
+      },
+      "oracle_scope": {
+        "n": 128,
+        "focus": 16,
+        "complete": 8,
+        "successes": [
+          "case-converter@Blue",
+          "datetime-truncate@Gold",
+          "stringcase@Gold",
+          "webencodings@Gold",
+          "smartypants@Gold",
+          "requests@Blue",
+          "textwrap3@Blue",
+          "statistics@Blue"
+        ],
+        "any_project": 8,
+        "both_project": 0,
+        "determinate_pair": 8,
+        "abstain_pair": 16,
+        "correct": 96,
+        "matrix": [
+          [
+            16,
+            16,
+            0,
+            0
+          ],
+          [
+            16,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            32
+          ]
+        ],
+        "stable": 64,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 16,
+        "miss": 16,
+        "false_alarm": 16,
+        "commits": 64,
+        "selective_errors": 32,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 64,
+        "resolved_correct": 32
+      },
+      "grammar": {
+        "n": 128,
+        "focus": 16,
+        "complete": 16,
+        "successes": [
+          "case-converter@Blue",
+          "case-converter@Gold",
+          "datetime-truncate@Blue",
+          "datetime-truncate@Gold",
+          "stringcase@Blue",
+          "stringcase@Gold",
+          "webencodings@Blue",
+          "webencodings@Gold",
+          "smartypants@Blue",
+          "smartypants@Gold",
+          "requests@Blue",
+          "requests@Gold",
+          "textwrap3@Blue",
+          "textwrap3@Gold",
+          "statistics@Blue",
+          "statistics@Gold"
+        ],
+        "any_project": 8,
+        "both_project": 8,
+        "determinate_pair": 16,
+        "abstain_pair": 16,
+        "correct": 128,
+        "matrix": [
+          [
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            32,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            32
+          ]
+        ],
+        "stable": 64,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 32,
+        "miss": 0,
+        "false_alarm": 0,
+        "commits": 64,
+        "selective_errors": 0,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 64,
+        "resolved_correct": 64
+      },
+      "first": {
+        "n": 128,
+        "focus": 16,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 16,
+        "correct": 96,
+        "matrix": [
+          [
+            16,
+            16,
+            0,
+            0
+          ],
+          [
+            16,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            32
+          ]
+        ],
+        "stable": 32,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 16,
+        "miss": 16,
+        "false_alarm": 16,
+        "commits": 64,
+        "selective_errors": 32,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 64,
+        "resolved_correct": 32
+      },
+      "refuse": {
+        "n": 128,
+        "focus": 16,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 32,
+        "matrix": [
+          [
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            32,
+            0
+          ]
+        ],
+        "stable": 64,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 0,
+        "miss": 32,
+        "false_alarm": 0,
+        "commits": 0,
+        "selective_errors": 0,
+        "on_clear_abstain": 64,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 32,
+        "resolved_correct": 0
+      },
+      "visibility": {
+        "direct": {
+          "correct": 29,
+          "pair": 0
+        },
+        "code": {
+          "correct": 29,
+          "pair": 0
+        },
+        "blind": {
+          "correct": 25,
+          "pair": 0
+        },
+        "simple": {
+          "correct": 32,
+          "pair": 0
+        }
+      },
+      "components": {
+        "observation": 16,
+        "scope": 22,
+        "complete_evidence": 10,
+        "source_correct": 27,
+        "source_n": 64
+      },
+      "uncertainty": {
+        "complete": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "determinate_pair": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "abstain_pair": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "joint": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "fail_hits": {
+          "mean": 0.65625,
+          "lo": 0.4375,
+          "hi": 0.875
+        },
+        "false_alarm": {
+          "mean": 0.75,
+          "lo": 0.5625,
+          "hi": 0.9375
+        },
+        "on_ambiguous_commit": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "on_clear_abstain": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "compose_complete": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "direct_minus_code": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 8,
+          "p": 1.0
+        },
+        "code_minus_blind": {
+          "mean": 0.0625,
+          "lo": -0.015625,
+          "hi": 0.15625,
+          "wins": 3,
+          "losses": 1,
+          "ties": 4,
+          "p": 0.625
+        },
+        "any_project_wilson": [
+          0.0,
+          0.324408
+        ]
+      }
+    },
+    "all": {
+      "direct": {
+        "n": 384,
+        "focus": 48,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 1,
+        "abstain_pair": 0,
+        "correct": 97,
+        "matrix": [
+          [
+            27,
+            68,
+            1,
+            0
+          ],
+          [
+            26,
+            69,
+            1,
+            0
+          ],
+          [
+            18,
+            77,
+            1,
+            0
+          ],
+          [
+            41,
+            55,
+            0,
+            0
+          ]
+        ],
+        "stable": 158,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 69,
+        "miss": 27,
+        "false_alarm": 68,
+        "commits": 381,
+        "selective_errors": 285,
+        "on_clear_abstain": 2,
+        "on_ambiguous_commit": 191,
+        "on_ambiguous_alarm": 132,
+        "refusal_correct": 1,
+        "resolved_correct": 96
+      },
+      "compose": {
+        "n": 384,
+        "focus": 48,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 94,
+        "matrix": [
+          [
+            20,
+            0,
+            0,
+            76
+          ],
+          [
+            18,
+            0,
+            0,
+            78
+          ],
+          [
+            16,
+            0,
+            0,
+            80
+          ],
+          [
+            22,
+            0,
+            0,
+            74
+          ]
+        ],
+        "stable": 192,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 0,
+        "miss": 96,
+        "false_alarm": 0,
+        "commits": 76,
+        "selective_errors": 56,
+        "on_clear_abstain": 154,
+        "on_ambiguous_commit": 38,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 74,
+        "resolved_correct": 20
+      },
+      "oracle_output": {
+        "n": 384,
+        "focus": 48,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 90,
+        "matrix": [
+          [
+            8,
+            12,
+            0,
+            76
+          ],
+          [
+            10,
+            8,
+            0,
+            78
+          ],
+          [
+            8,
+            8,
+            0,
+            80
+          ],
+          [
+            10,
+            12,
+            0,
+            74
+          ]
+        ],
+        "stable": 192,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 8,
+        "miss": 88,
+        "false_alarm": 12,
+        "commits": 76,
+        "selective_errors": 60,
+        "on_clear_abstain": 154,
+        "on_ambiguous_commit": 38,
+        "on_ambiguous_alarm": 20,
+        "refusal_correct": 74,
+        "resolved_correct": 16
+      },
+      "oracle_scope": {
+        "n": 384,
+        "focus": 48,
+        "complete": 24,
+        "successes": [
+          "inflection@Gold",
+          "mpmath@Gold",
+          "ansicolors@Blue",
+          "si-prefix@Gold",
+          "ngram@Blue",
+          "binpacking@Blue",
+          "python-string-utils@Blue",
+          "Werkzeug@Blue",
+          "distance@Blue",
+          "fs@Gold",
+          "html2text@Gold",
+          "millify@Blue",
+          "aiohttp@Gold",
+          "lat-lon-parser@Blue",
+          "flatten-json@Gold",
+          "number-parser@Gold",
+          "case-converter@Blue",
+          "datetime-truncate@Gold",
+          "stringcase@Gold",
+          "webencodings@Gold",
+          "smartypants@Gold",
+          "requests@Blue",
+          "textwrap3@Blue",
+          "statistics@Blue"
+        ],
+        "any_project": 24,
+        "both_project": 0,
+        "determinate_pair": 24,
+        "abstain_pair": 48,
+        "correct": 288,
+        "matrix": [
+          [
+            48,
+            48,
+            0,
+            0
+          ],
+          [
+            48,
+            48,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            96,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            96
+          ]
+        ],
+        "stable": 192,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 48,
+        "miss": 48,
+        "false_alarm": 48,
+        "commits": 192,
+        "selective_errors": 96,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 192,
+        "resolved_correct": 96
+      },
+      "grammar": {
+        "n": 384,
+        "focus": 48,
+        "complete": 48,
+        "successes": [
+          "inflection@Blue",
+          "inflection@Gold",
+          "mpmath@Blue",
+          "mpmath@Gold",
+          "ansicolors@Blue",
+          "ansicolors@Gold",
+          "si-prefix@Blue",
+          "si-prefix@Gold",
+          "ngram@Blue",
+          "ngram@Gold",
+          "binpacking@Blue",
+          "binpacking@Gold",
+          "python-string-utils@Blue",
+          "python-string-utils@Gold",
+          "Werkzeug@Blue",
+          "Werkzeug@Gold",
+          "distance@Blue",
+          "distance@Gold",
+          "fs@Blue",
+          "fs@Gold",
+          "html2text@Blue",
+          "html2text@Gold",
+          "millify@Blue",
+          "millify@Gold",
+          "aiohttp@Blue",
+          "aiohttp@Gold",
+          "lat-lon-parser@Blue",
+          "lat-lon-parser@Gold",
+          "flatten-json@Blue",
+          "flatten-json@Gold",
+          "number-parser@Blue",
+          "number-parser@Gold",
+          "case-converter@Blue",
+          "case-converter@Gold",
+          "datetime-truncate@Blue",
+          "datetime-truncate@Gold",
+          "stringcase@Blue",
+          "stringcase@Gold",
+          "webencodings@Blue",
+          "webencodings@Gold",
+          "smartypants@Blue",
+          "smartypants@Gold",
+          "requests@Blue",
+          "requests@Gold",
+          "textwrap3@Blue",
+          "textwrap3@Gold",
+          "statistics@Blue",
+          "statistics@Gold"
+        ],
+        "any_project": 24,
+        "both_project": 24,
+        "determinate_pair": 48,
+        "abstain_pair": 48,
+        "correct": 384,
+        "matrix": [
+          [
+            96,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            96,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            96,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            96
+          ]
+        ],
+        "stable": 192,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 96,
+        "miss": 0,
+        "false_alarm": 0,
+        "commits": 192,
+        "selective_errors": 0,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 192,
+        "resolved_correct": 192
+      },
+      "first": {
+        "n": 384,
+        "focus": 48,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 48,
+        "correct": 288,
+        "matrix": [
+          [
+            48,
+            48,
+            0,
+            0
+          ],
+          [
+            48,
+            48,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            96,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            96
+          ]
+        ],
+        "stable": 96,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 48,
+        "miss": 48,
+        "false_alarm": 48,
+        "commits": 192,
+        "selective_errors": 96,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 192,
+        "resolved_correct": 96
+      },
+      "refuse": {
+        "n": 384,
+        "focus": 48,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 96,
+        "matrix": [
+          [
+            0,
+            0,
+            96,
+            0
+          ],
+          [
+            0,
+            0,
+            96,
+            0
+          ],
+          [
+            0,
+            0,
+            96,
+            0
+          ],
+          [
+            0,
+            0,
+            96,
+            0
+          ]
+        ],
+        "stable": 192,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 0,
+        "miss": 96,
+        "false_alarm": 0,
+        "commits": 0,
+        "selective_errors": 0,
+        "on_clear_abstain": 192,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 96,
+        "resolved_correct": 0
+      },
+      "visibility": {
+        "direct": {
+          "correct": 96,
+          "pair": 1
+        },
+        "code": {
+          "correct": 95,
+          "pair": 1
+        },
+        "blind": {
+          "correct": 82,
+          "pair": 1
+        },
+        "simple": {
+          "correct": 96,
+          "pair": 0
+        }
+      },
+      "components": {
+        "observation": 48,
+        "scope": 74,
+        "complete_evidence": 38,
+        "source_correct": 85,
+        "source_n": 192
+      },
+      "uncertainty": {
+        "complete": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "determinate_pair": {
+          "mean": 0.020833,
+          "lo": 0.0,
+          "hi": 0.0625
+        },
+        "abstain_pair": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "joint": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "fail_hits": {
+          "mean": 0.71875,
+          "lo": 0.59375,
+          "hi": 0.833333
+        },
+        "false_alarm": {
+          "mean": 0.708333,
+          "lo": 0.5625,
+          "hi": 0.833333
+        },
+        "on_ambiguous_commit": {
+          "mean": 0.994792,
+          "lo": 0.984375,
+          "hi": 1.0
+        },
+        "on_clear_abstain": {
+          "mean": 0.010417,
+          "lo": 0.0,
+          "hi": 0.03125
+        },
+        "compose_complete": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "direct_minus_code": {
+          "mean": 0.005208,
+          "lo": -0.03125,
+          "hi": 0.041667,
+          "wins": 3,
+          "losses": 2,
+          "ties": 19,
+          "p": 1.0
+        },
+        "code_minus_blind": {
+          "mean": 0.067708,
+          "lo": 0.015625,
+          "hi": 0.125,
+          "wins": 9,
+          "losses": 3,
+          "ties": 12,
+          "p": 0.14599609375
+        },
+        "any_project_wilson": [
+          0.0,
+          0.137976
+        ]
+      }
+    }
+  },
+  "DS": {
+    "cost": {
+      "views": {
+        "obs": {
+          "positions": 192,
+          "tokens": 27272,
+          "padded": 27872,
+          "seconds": 1.754479
+        },
+        "scope": {
+          "positions": 576,
+          "tokens": 61056,
+          "padded": 61056,
+          "seconds": 2.967674
+        },
+        "full": {
+          "positions": 1536,
+          "tokens": 600512,
+          "padded": 600956,
+          "seconds": 28.689671
+        },
+        "code": {
+          "positions": 768,
+          "tokens": 284096,
+          "padded": 284640,
+          "seconds": 13.65906
+        },
+        "blind": {
+          "positions": 768,
+          "tokens": 199680,
+          "padded": 200076,
+          "seconds": 9.534222
+        },
+        "simple": {
+          "positions": 384,
+          "tokens": 104432,
+          "padded": 104760,
+          "seconds": 5.109899
+        }
+      },
+      "load_s": 3.447482699993998,
+      "peak_bytes": 1158260224,
+      "ties": {
+        "scope": 69,
+        "full": 34,
+        "code": 22,
+        "blind": 48,
+        "obs": 14
+      }
+    },
+    "main": {
+      "direct": {
+        "n": 256,
+        "focus": 32,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 63,
+        "matrix": [
+          [
+            59,
+            5,
+            0,
+            0
+          ],
+          [
+            60,
+            4,
+            0,
+            0
+          ],
+          [
+            60,
+            4,
+            0,
+            0
+          ],
+          [
+            61,
+            3,
+            0,
+            0
+          ]
+        ],
+        "stable": 120,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 4,
+        "miss": 60,
+        "false_alarm": 5,
+        "commits": 256,
+        "selective_errors": 193,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 128,
+        "on_ambiguous_alarm": 7,
+        "refusal_correct": 0,
+        "resolved_correct": 63
+      },
+      "compose": {
+        "n": 256,
+        "focus": 32,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 64,
+        "matrix": [
+          [
+            48,
+            6,
+            0,
+            10
+          ],
+          [
+            48,
+            6,
+            0,
+            10
+          ],
+          [
+            48,
+            6,
+            0,
+            10
+          ],
+          [
+            48,
+            6,
+            0,
+            10
+          ]
+        ],
+        "stable": 120,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 6,
+        "miss": 58,
+        "false_alarm": 6,
+        "commits": 216,
+        "selective_errors": 162,
+        "on_clear_abstain": 20,
+        "on_ambiguous_commit": 108,
+        "on_ambiguous_alarm": 12,
+        "refusal_correct": 10,
+        "resolved_correct": 54
+      },
+      "oracle_output": {
+        "n": 256,
+        "focus": 32,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 64,
+        "matrix": [
+          [
+            28,
+            26,
+            0,
+            10
+          ],
+          [
+            28,
+            26,
+            0,
+            10
+          ],
+          [
+            28,
+            26,
+            0,
+            10
+          ],
+          [
+            28,
+            26,
+            0,
+            10
+          ]
+        ],
+        "stable": 128,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 26,
+        "miss": 38,
+        "false_alarm": 26,
+        "commits": 216,
+        "selective_errors": 162,
+        "on_clear_abstain": 20,
+        "on_ambiguous_commit": 108,
+        "on_ambiguous_alarm": 52,
+        "refusal_correct": 10,
+        "resolved_correct": 54
+      },
+      "oracle_scope": {
+        "n": 256,
+        "focus": 32,
+        "complete": 15,
+        "successes": [
+          "inflection@Blue",
+          "mpmath@Blue",
+          "ansicolors@Gold",
+          "si-prefix@Blue",
+          "ngram@Gold",
+          "binpacking@Gold",
+          "python-string-utils@Blue",
+          "Werkzeug@Gold",
+          "distance@Gold",
+          "fs@Blue",
+          "html2text@Blue",
+          "millify@Gold",
+          "aiohttp@Blue",
+          "lat-lon-parser@Gold",
+          "flatten-json@Blue"
+        ],
+        "any_project": 15,
+        "both_project": 0,
+        "determinate_pair": 15,
+        "abstain_pair": 32,
+        "correct": 192,
+        "matrix": [
+          [
+            32,
+            32,
+            0,
+            0
+          ],
+          [
+            32,
+            32,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            64,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            64
+          ]
+        ],
+        "stable": 124,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 32,
+        "miss": 32,
+        "false_alarm": 32,
+        "commits": 128,
+        "selective_errors": 64,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 128,
+        "resolved_correct": 64
+      },
+      "grammar": {
+        "n": 256,
+        "focus": 32,
+        "complete": 32,
+        "successes": [
+          "inflection@Blue",
+          "inflection@Gold",
+          "mpmath@Blue",
+          "mpmath@Gold",
+          "ansicolors@Blue",
+          "ansicolors@Gold",
+          "si-prefix@Blue",
+          "si-prefix@Gold",
+          "ngram@Blue",
+          "ngram@Gold",
+          "binpacking@Blue",
+          "binpacking@Gold",
+          "python-string-utils@Blue",
+          "python-string-utils@Gold",
+          "Werkzeug@Blue",
+          "Werkzeug@Gold",
+          "distance@Blue",
+          "distance@Gold",
+          "fs@Blue",
+          "fs@Gold",
+          "html2text@Blue",
+          "html2text@Gold",
+          "millify@Blue",
+          "millify@Gold",
+          "aiohttp@Blue",
+          "aiohttp@Gold",
+          "lat-lon-parser@Blue",
+          "lat-lon-parser@Gold",
+          "flatten-json@Blue",
+          "flatten-json@Gold",
+          "number-parser@Blue",
+          "number-parser@Gold"
+        ],
+        "any_project": 16,
+        "both_project": 16,
+        "determinate_pair": 32,
+        "abstain_pair": 32,
+        "correct": 256,
+        "matrix": [
+          [
+            64,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            64,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            64,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            64
+          ]
+        ],
+        "stable": 128,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 64,
+        "miss": 0,
+        "false_alarm": 0,
+        "commits": 128,
+        "selective_errors": 0,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 128,
+        "resolved_correct": 128
+      },
+      "first": {
+        "n": 256,
+        "focus": 32,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 32,
+        "correct": 192,
+        "matrix": [
+          [
+            32,
+            32,
+            0,
+            0
+          ],
+          [
+            32,
+            32,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            64,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            64
+          ]
+        ],
+        "stable": 64,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 32,
+        "miss": 32,
+        "false_alarm": 32,
+        "commits": 128,
+        "selective_errors": 64,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 128,
+        "resolved_correct": 64
+      },
+      "refuse": {
+        "n": 256,
+        "focus": 32,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 64,
+        "matrix": [
+          [
+            0,
+            0,
+            64,
+            0
+          ],
+          [
+            0,
+            0,
+            64,
+            0
+          ],
+          [
+            0,
+            0,
+            64,
+            0
+          ],
+          [
+            0,
+            0,
+            64,
+            0
+          ]
+        ],
+        "stable": 128,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 0,
+        "miss": 64,
+        "false_alarm": 0,
+        "commits": 0,
+        "selective_errors": 0,
+        "on_clear_abstain": 128,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 64,
+        "resolved_correct": 0
+      },
+      "visibility": {
+        "direct": {
+          "correct": 63,
+          "pair": 0
+        },
+        "code": {
+          "correct": 67,
+          "pair": 0
+        },
+        "blind": {
+          "correct": 57,
+          "pair": 1
+        },
+        "simple": {
+          "correct": 64,
+          "pair": 0
+        }
+      },
+      "components": {
+        "observation": 32,
+        "scope": 26,
+        "complete_evidence": 15,
+        "source_correct": 45,
+        "source_n": 128
+      },
+      "uncertainty": {
+        "complete": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "determinate_pair": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "abstain_pair": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "joint": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "fail_hits": {
+          "mean": 0.0625,
+          "lo": 0.0,
+          "hi": 0.171875
+        },
+        "false_alarm": {
+          "mean": 0.078125,
+          "lo": 0.0,
+          "hi": 0.21875
+        },
+        "on_ambiguous_commit": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "on_clear_abstain": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "compose_complete": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "direct_minus_code": {
+          "mean": -0.03125,
+          "lo": -0.070312,
+          "hi": 0.007812,
+          "wins": 1,
+          "losses": 4,
+          "ties": 11,
+          "p": 0.375
+        },
+        "code_minus_blind": {
+          "mean": 0.078125,
+          "lo": -0.015625,
+          "hi": 0.164062,
+          "wins": 9,
+          "losses": 2,
+          "ties": 5,
+          "p": 0.0654296875
+        },
+        "any_project_wilson": [
+          0.0,
+          0.193608
+        ]
+      }
+    },
+    "confirmation": {
+      "direct": {
+        "n": 128,
+        "focus": 16,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 1,
+        "abstain_pair": 0,
+        "correct": 34,
+        "matrix": [
+          [
+            30,
+            2,
+            0,
+            0
+          ],
+          [
+            28,
+            4,
+            0,
+            0
+          ],
+          [
+            29,
+            3,
+            0,
+            0
+          ],
+          [
+            32,
+            0,
+            0,
+            0
+          ]
+        ],
+        "stable": 61,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 4,
+        "miss": 28,
+        "false_alarm": 2,
+        "commits": 128,
+        "selective_errors": 94,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 64,
+        "on_ambiguous_alarm": 3,
+        "refusal_correct": 0,
+        "resolved_correct": 34
+      },
+      "compose": {
+        "n": 128,
+        "focus": 16,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 35,
+        "matrix": [
+          [
+            17,
+            5,
+            2,
+            8
+          ],
+          [
+            16,
+            6,
+            4,
+            6
+          ],
+          [
+            17,
+            5,
+            4,
+            6
+          ],
+          [
+            16,
+            6,
+            2,
+            8
+          ]
+        ],
+        "stable": 50,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 6,
+        "miss": 26,
+        "false_alarm": 5,
+        "commits": 88,
+        "selective_errors": 65,
+        "on_clear_abstain": 20,
+        "on_ambiguous_commit": 44,
+        "on_ambiguous_alarm": 11,
+        "refusal_correct": 12,
+        "resolved_correct": 23
+      },
+      "oracle_output": {
+        "n": 128,
+        "focus": 16,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 30,
+        "matrix": [
+          [
+            10,
+            12,
+            2,
+            8
+          ],
+          [
+            14,
+            8,
+            4,
+            6
+          ],
+          [
+            12,
+            10,
+            4,
+            6
+          ],
+          [
+            12,
+            10,
+            2,
+            8
+          ]
+        ],
+        "stable": 64,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 8,
+        "miss": 24,
+        "false_alarm": 12,
+        "commits": 88,
+        "selective_errors": 70,
+        "on_clear_abstain": 20,
+        "on_ambiguous_commit": 44,
+        "on_ambiguous_alarm": 20,
+        "refusal_correct": 12,
+        "resolved_correct": 18
+      },
+      "oracle_scope": {
+        "n": 128,
+        "focus": 16,
+        "complete": 6,
+        "successes": [
+          "datetime-truncate@Blue",
+          "stringcase@Blue",
+          "smartypants@Gold",
+          "requests@Gold",
+          "textwrap3@Gold",
+          "statistics@Gold"
+        ],
+        "any_project": 6,
+        "both_project": 0,
+        "determinate_pair": 6,
+        "abstain_pair": 16,
+        "correct": 96,
+        "matrix": [
+          [
+            16,
+            16,
+            0,
+            0
+          ],
+          [
+            16,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            32
+          ]
+        ],
+        "stable": 56,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 16,
+        "miss": 16,
+        "false_alarm": 16,
+        "commits": 64,
+        "selective_errors": 32,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 64,
+        "resolved_correct": 32
+      },
+      "grammar": {
+        "n": 128,
+        "focus": 16,
+        "complete": 16,
+        "successes": [
+          "case-converter@Blue",
+          "case-converter@Gold",
+          "datetime-truncate@Blue",
+          "datetime-truncate@Gold",
+          "stringcase@Blue",
+          "stringcase@Gold",
+          "webencodings@Blue",
+          "webencodings@Gold",
+          "smartypants@Blue",
+          "smartypants@Gold",
+          "requests@Blue",
+          "requests@Gold",
+          "textwrap3@Blue",
+          "textwrap3@Gold",
+          "statistics@Blue",
+          "statistics@Gold"
+        ],
+        "any_project": 8,
+        "both_project": 8,
+        "determinate_pair": 16,
+        "abstain_pair": 16,
+        "correct": 128,
+        "matrix": [
+          [
+            32,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            32,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            32
+          ]
+        ],
+        "stable": 64,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 32,
+        "miss": 0,
+        "false_alarm": 0,
+        "commits": 64,
+        "selective_errors": 0,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 64,
+        "resolved_correct": 64
+      },
+      "first": {
+        "n": 128,
+        "focus": 16,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 16,
+        "correct": 96,
+        "matrix": [
+          [
+            16,
+            16,
+            0,
+            0
+          ],
+          [
+            16,
+            16,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            32
+          ]
+        ],
+        "stable": 32,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 16,
+        "miss": 16,
+        "false_alarm": 16,
+        "commits": 64,
+        "selective_errors": 32,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 64,
+        "resolved_correct": 32
+      },
+      "refuse": {
+        "n": 128,
+        "focus": 16,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 32,
+        "matrix": [
+          [
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            32,
+            0
+          ]
+        ],
+        "stable": 64,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 0,
+        "miss": 32,
+        "false_alarm": 0,
+        "commits": 0,
+        "selective_errors": 0,
+        "on_clear_abstain": 64,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 32,
+        "resolved_correct": 0
+      },
+      "visibility": {
+        "direct": {
+          "correct": 34,
+          "pair": 1
+        },
+        "code": {
+          "correct": 29,
+          "pair": 0
+        },
+        "blind": {
+          "correct": 33,
+          "pair": 1
+        },
+        "simple": {
+          "correct": 32,
+          "pair": 0
+        }
+      },
+      "components": {
+        "observation": 16,
+        "scope": 18,
+        "complete_evidence": 6,
+        "source_correct": 23,
+        "source_n": 64
+      },
+      "uncertainty": {
+        "complete": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "determinate_pair": {
+          "mean": 0.0625,
+          "lo": 0.0,
+          "hi": 0.1875
+        },
+        "abstain_pair": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "joint": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "fail_hits": {
+          "mean": 0.125,
+          "lo": 0.0,
+          "hi": 0.3125
+        },
+        "false_alarm": {
+          "mean": 0.0625,
+          "lo": 0.0,
+          "hi": 0.1875
+        },
+        "on_ambiguous_commit": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "on_clear_abstain": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "compose_complete": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "direct_minus_code": {
+          "mean": 0.078125,
+          "lo": -0.015625,
+          "hi": 0.1875,
+          "wins": 3,
+          "losses": 1,
+          "ties": 4,
+          "p": 0.625
+        },
+        "code_minus_blind": {
+          "mean": -0.0625,
+          "lo": -0.1875,
+          "hi": 0.046875,
+          "wins": 2,
+          "losses": 3,
+          "ties": 3,
+          "p": 1.0
+        },
+        "any_project_wilson": [
+          0.0,
+          0.324408
+        ]
+      }
+    },
+    "all": {
+      "direct": {
+        "n": 384,
+        "focus": 48,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 1,
+        "abstain_pair": 0,
+        "correct": 97,
+        "matrix": [
+          [
+            89,
+            7,
+            0,
+            0
+          ],
+          [
+            88,
+            8,
+            0,
+            0
+          ],
+          [
+            89,
+            7,
+            0,
+            0
+          ],
+          [
+            93,
+            3,
+            0,
+            0
+          ]
+        ],
+        "stable": 181,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 8,
+        "miss": 88,
+        "false_alarm": 7,
+        "commits": 384,
+        "selective_errors": 287,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 192,
+        "on_ambiguous_alarm": 10,
+        "refusal_correct": 0,
+        "resolved_correct": 97
+      },
+      "compose": {
+        "n": 384,
+        "focus": 48,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 99,
+        "matrix": [
+          [
+            65,
+            11,
+            2,
+            18
+          ],
+          [
+            64,
+            12,
+            4,
+            16
+          ],
+          [
+            65,
+            11,
+            4,
+            16
+          ],
+          [
+            64,
+            12,
+            2,
+            18
+          ]
+        ],
+        "stable": 170,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 12,
+        "miss": 84,
+        "false_alarm": 11,
+        "commits": 304,
+        "selective_errors": 227,
+        "on_clear_abstain": 40,
+        "on_ambiguous_commit": 152,
+        "on_ambiguous_alarm": 23,
+        "refusal_correct": 22,
+        "resolved_correct": 77
+      },
+      "oracle_output": {
+        "n": 384,
+        "focus": 48,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 94,
+        "matrix": [
+          [
+            38,
+            38,
+            2,
+            18
+          ],
+          [
+            42,
+            34,
+            4,
+            16
+          ],
+          [
+            40,
+            36,
+            4,
+            16
+          ],
+          [
+            40,
+            36,
+            2,
+            18
+          ]
+        ],
+        "stable": 192,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 34,
+        "miss": 62,
+        "false_alarm": 38,
+        "commits": 304,
+        "selective_errors": 232,
+        "on_clear_abstain": 40,
+        "on_ambiguous_commit": 152,
+        "on_ambiguous_alarm": 72,
+        "refusal_correct": 22,
+        "resolved_correct": 72
+      },
+      "oracle_scope": {
+        "n": 384,
+        "focus": 48,
+        "complete": 21,
+        "successes": [
+          "inflection@Blue",
+          "mpmath@Blue",
+          "ansicolors@Gold",
+          "si-prefix@Blue",
+          "ngram@Gold",
+          "binpacking@Gold",
+          "python-string-utils@Blue",
+          "Werkzeug@Gold",
+          "distance@Gold",
+          "fs@Blue",
+          "html2text@Blue",
+          "millify@Gold",
+          "aiohttp@Blue",
+          "lat-lon-parser@Gold",
+          "flatten-json@Blue",
+          "datetime-truncate@Blue",
+          "stringcase@Blue",
+          "smartypants@Gold",
+          "requests@Gold",
+          "textwrap3@Gold",
+          "statistics@Gold"
+        ],
+        "any_project": 21,
+        "both_project": 0,
+        "determinate_pair": 21,
+        "abstain_pair": 48,
+        "correct": 288,
+        "matrix": [
+          [
+            48,
+            48,
+            0,
+            0
+          ],
+          [
+            48,
+            48,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            96,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            96
+          ]
+        ],
+        "stable": 180,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 48,
+        "miss": 48,
+        "false_alarm": 48,
+        "commits": 192,
+        "selective_errors": 96,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 192,
+        "resolved_correct": 96
+      },
+      "grammar": {
+        "n": 384,
+        "focus": 48,
+        "complete": 48,
+        "successes": [
+          "inflection@Blue",
+          "inflection@Gold",
+          "mpmath@Blue",
+          "mpmath@Gold",
+          "ansicolors@Blue",
+          "ansicolors@Gold",
+          "si-prefix@Blue",
+          "si-prefix@Gold",
+          "ngram@Blue",
+          "ngram@Gold",
+          "binpacking@Blue",
+          "binpacking@Gold",
+          "python-string-utils@Blue",
+          "python-string-utils@Gold",
+          "Werkzeug@Blue",
+          "Werkzeug@Gold",
+          "distance@Blue",
+          "distance@Gold",
+          "fs@Blue",
+          "fs@Gold",
+          "html2text@Blue",
+          "html2text@Gold",
+          "millify@Blue",
+          "millify@Gold",
+          "aiohttp@Blue",
+          "aiohttp@Gold",
+          "lat-lon-parser@Blue",
+          "lat-lon-parser@Gold",
+          "flatten-json@Blue",
+          "flatten-json@Gold",
+          "number-parser@Blue",
+          "number-parser@Gold",
+          "case-converter@Blue",
+          "case-converter@Gold",
+          "datetime-truncate@Blue",
+          "datetime-truncate@Gold",
+          "stringcase@Blue",
+          "stringcase@Gold",
+          "webencodings@Blue",
+          "webencodings@Gold",
+          "smartypants@Blue",
+          "smartypants@Gold",
+          "requests@Blue",
+          "requests@Gold",
+          "textwrap3@Blue",
+          "textwrap3@Gold",
+          "statistics@Blue",
+          "statistics@Gold"
+        ],
+        "any_project": 24,
+        "both_project": 24,
+        "determinate_pair": 48,
+        "abstain_pair": 48,
+        "correct": 384,
+        "matrix": [
+          [
+            96,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            96,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            96,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            96
+          ]
+        ],
+        "stable": 192,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 96,
+        "miss": 0,
+        "false_alarm": 0,
+        "commits": 192,
+        "selective_errors": 0,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 192,
+        "resolved_correct": 192
+      },
+      "first": {
+        "n": 384,
+        "focus": 48,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 48,
+        "correct": 288,
+        "matrix": [
+          [
+            48,
+            48,
+            0,
+            0
+          ],
+          [
+            48,
+            48,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            96,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            96
+          ]
+        ],
+        "stable": 96,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 48,
+        "miss": 48,
+        "false_alarm": 48,
+        "commits": 192,
+        "selective_errors": 96,
+        "on_clear_abstain": 0,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 192,
+        "resolved_correct": 96
+      },
+      "refuse": {
+        "n": 384,
+        "focus": 48,
+        "complete": 0,
+        "successes": [],
+        "any_project": 0,
+        "both_project": 0,
+        "determinate_pair": 0,
+        "abstain_pair": 0,
+        "correct": 96,
+        "matrix": [
+          [
+            0,
+            0,
+            96,
+            0
+          ],
+          [
+            0,
+            0,
+            96,
+            0
+          ],
+          [
+            0,
+            0,
+            96,
+            0
+          ],
+          [
+            0,
+            0,
+            96,
+            0
+          ]
+        ],
+        "stable": 192,
+        "joint": 0,
+        "proof": 0,
+        "fail_hits": 0,
+        "miss": 96,
+        "false_alarm": 0,
+        "commits": 0,
+        "selective_errors": 0,
+        "on_clear_abstain": 192,
+        "on_ambiguous_commit": 0,
+        "on_ambiguous_alarm": 0,
+        "refusal_correct": 96,
+        "resolved_correct": 0
+      },
+      "visibility": {
+        "direct": {
+          "correct": 97,
+          "pair": 1
+        },
+        "code": {
+          "correct": 96,
+          "pair": 0
+        },
+        "blind": {
+          "correct": 90,
+          "pair": 2
+        },
+        "simple": {
+          "correct": 96,
+          "pair": 0
+        }
+      },
+      "components": {
+        "observation": 48,
+        "scope": 44,
+        "complete_evidence": 21,
+        "source_correct": 68,
+        "source_n": 192
+      },
+      "uncertainty": {
+        "complete": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "determinate_pair": {
+          "mean": 0.020833,
+          "lo": 0.0,
+          "hi": 0.0625
+        },
+        "abstain_pair": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "joint": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "fail_hits": {
+          "mean": 0.083333,
+          "lo": 0.010417,
+          "hi": 0.177083
+        },
+        "false_alarm": {
+          "mean": 0.072917,
+          "lo": 0.0,
+          "hi": 0.177083
+        },
+        "on_ambiguous_commit": {
+          "mean": 1.0,
+          "lo": 1.0,
+          "hi": 1.0
+        },
+        "on_clear_abstain": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "compose_complete": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0
+        },
+        "direct_minus_code": {
+          "mean": 0.005208,
+          "lo": -0.041667,
+          "hi": 0.057292,
+          "wins": 4,
+          "losses": 5,
+          "ties": 15,
+          "p": 1.0
+        },
+        "code_minus_blind": {
+          "mean": 0.03125,
+          "lo": -0.046875,
+          "hi": 0.104167,
+          "wins": 11,
+          "losses": 5,
+          "ties": 8,
+          "p": 0.210113525390625
+        },
+        "any_project_wilson": [
+          0.0,
+          0.137976
+        ]
+      }
+    }
+  }
+}

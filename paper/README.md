@@ -1,6 +1,12 @@
 # verisec · Paper status
 
-[Current study and limitations](../verisec/README.md). This is a small retrospective diagnostic. Claims of general bug-finding gains or deployment readiness would exceed the data.
+[Contract interventions](../verisec/contracts/ENGLISH.md) · [Results](../verisec/contracts/TABLES.md) · [Reproduction](../verisec/contracts/REPRODUCE.md)
+
+The latest study keeps the implementation and execution trace fixed. It measures whether verdicts follow applicable evidence across missing, conflicting and counterfactual specifications.
+
+## Previous test-oracle study
+
+[Previous study and limitations](../verisec/README.md). This is a small retrospective diagnostic. Claims of general bug-finding gains or deployment readiness would exceed the data.
 
 ## Earlier assessments
 

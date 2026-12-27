@@ -1,5 +1,11 @@
 # verisec · Task definition
 
+[Contract interventions](../verisec/contracts/ENGLISH.md) · [Results](../verisec/contracts/TABLES.md) · [Reproduction](../verisec/contracts/REPRODUCE.md)
+
+The latest study keeps the implementation and execution trace fixed. It measures whether verdicts follow applicable evidence across missing, conflicting and counterfactual specifications.
+
+## Previous test-oracle study
+
 Does a model infer a useful test oracle from a project's existing contracts? The [verisec oracle study](../verisec/README.md) pairs historical versions with their repairs and checks evidence under fixed execution budgets. [Reproduce the results](../verisec/REPRODUCE.md).
 
 ## Previous formulations
