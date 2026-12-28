@@ -1,0 +1,164 @@
+{
+  "color-convert": {
+    "tier": "weak",
+    "claim": "HCG conversion returns three channels. These materials do not specify the hue computation in this sector.",
+    "needs": [
+      [
+        "test/basic.js@10"
+      ]
+    ]
+  },
+  "color-string": {
+    "tier": "inferred",
+    "claim": "Treat a numeric alpha as a literal channel, including zero. Requires extending fractional examples to the endpoint and interpreting transparency as zero.",
+    "needs": [
+      [
+        "test/basic.js@3",
+        "README.md@2"
+      ],
+      [
+        "test/basic.js@2"
+      ]
+    ]
+  },
+  "d3-array": {
+    "tier": "weak",
+    "claim": "A count is an integer between zero and input length. Treatment of numeric-looking strings versus non-numeric text is underdetermined by these count examples.",
+    "needs": [
+      [
+        "README.md@69",
+        "test/count-test.js@1",
+        "test/count-test.js@2"
+      ]
+    ]
+  },
+  "d3-format": {
+    "tier": "direct",
+    "claim": "The exponent formatter may trim insignificant zeros but must preserve this two-significant-digit value. The exponent is significant.",
+    "needs": [
+      [
+        "README.md@23",
+        "test/format-trim-test.js@4"
+      ],
+      [
+        "README.md@25",
+        "test/format-trim-test.js@5"
+      ]
+    ]
+  },
+  "dedent": {
+    "tier": "weak",
+    "claim": "Result is text. Handling of a literal backslash-x escape is not specified by tagged interpolation or the newline example.",
+    "needs": [
+      [
+        "src/dedent.test.ts@46",
+        "README.md@25"
+      ]
+    ]
+  },
+  "to-no-case": {
+    "tier": "direct",
+    "claim": "The junk test explicitly calls for removing casing while preserving characters. The example differs only in input case.",
+    "needs": [
+      [
+        "test/index.js@14",
+        "Readme.md@4"
+      ]
+    ]
+  },
+  "slugify": {
+    "tier": "direct",
+    "claim": "Replace each single space by the supplied literal string. The typed option accepts a string, including an empty string. Assumes defaults apply only when omitted.",
+    "needs": [
+      [
+        "README.md@4",
+        "slugify.js@7",
+        "test/slugify.js@8"
+      ],
+      [
+        "slugify.d.ts@3"
+      ]
+    ]
+  },
+  "decamelize": {
+    "tier": "direct",
+    "claim": "An ordinary camel-case split uses the provided separator string. Treat it literally, including dollar signs.",
+    "needs": [
+      [
+        "readme.md@1",
+        "readme.md@4",
+        "package.json@1",
+        "index.d.ts@7",
+        "test.js@5"
+      ],
+      [
+        "readme.md@9",
+        "index.d.ts@1",
+        "readme.md@8",
+        "index.d.ts@3"
+      ]
+    ]
+  },
+  "humanize-string": {
+    "tier": "weak",
+    "claim": "Result is text. The Unicode pairs are one-to-one. They do not settle full versus single-code-point capitalization for sharp s.",
+    "needs": [
+      [
+        "test.js@12",
+        "readme.md@1"
+      ]
+    ]
+  },
+  "indent-string": {
+    "tier": "direct",
+    "claim": "The CRLF example defines one separator. Including empty lines adds no new line in this string. Preserve the line separator and indent both nonempty lines.",
+    "needs": [
+      [
+        "test.js@16"
+      ],
+      [
+        "test.js@18",
+        "readme.md@10",
+        "index.d.ts@2"
+      ]
+    ]
+  },
+  "pretty-ms": {
+    "tier": "direct",
+    "claim": "Colon output has a minutes field and two second digits with zero decimal places. This syntax alone does not specify rounding.",
+    "needs": [
+      [
+        "readme.md@22",
+        "index.d.ts@11",
+        "test.js@41"
+      ],
+      [
+        "test.js@42",
+        "test.js@43"
+      ]
+    ]
+  },
+  "ms": {
+    "tier": "inferred",
+    "claim": "Assume an hour has a fixed millisecond scale for all signed decimal quantities. Extrapolating from examples is an additional premise.",
+    "needs": [
+      [
+        "tests.js@13",
+        "readme.md@4"
+      ],
+      [
+        "readme.md@3",
+        "tests.js@11"
+      ]
+    ]
+  },
+  "bytes.js": {
+    "tier": "weak",
+    "claim": "The type is an integer or null. The accepted radix of strings with no byte suffix is unspecified.",
+    "needs": [
+      [
+        "Readme.md@10"
+      ]
+    ]
+  }
+}
