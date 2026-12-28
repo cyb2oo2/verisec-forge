@@ -1,0 +1,282 @@
+{
+  "darker/D": {
+    "support": "na",
+    "reason": "invalid"
+  },
+  "darker/T": {
+    "support": "na",
+    "reason": "invalid"
+  },
+  "darker/C": {
+    "support": "no",
+    "reason": "References unbound inputs or nonexistent fields."
+  },
+  "fuzzyfinder/D": {
+    "support": "no",
+    "reason": "Expression produces a tuple under this grammar, not a Boolean assertion."
+  },
+  "fuzzyfinder/M": {
+    "support": "no",
+    "reason": "No such universal bound or fixed format in this span."
+  },
+  "fuzzyfinder/T": {
+    "support": "partial",
+    "reason": "Examples fit a subset interpretation but this test does not establish it universally."
+  },
+  "srt/D": {
+    "support": "no",
+    "reason": "No such universal bound or fixed format in this span."
+  },
+  "srt/T": {
+    "support": "no",
+    "reason": "No such universal bound or fixed format in this span."
+  },
+  "srt/C": {
+    "support": "na",
+    "reason": "invalid"
+  },
+  "vpip/D": {
+    "support": "na",
+    "reason": "invalid"
+  },
+  "vpip/T": {
+    "support": "na",
+    "reason": "invalid"
+  },
+  "vpip/C": {
+    "support": "na",
+    "reason": "invalid"
+  },
+  "falcon/D": {
+    "support": "no",
+    "reason": "No such universal bound or fixed format in this span."
+  },
+  "falcon/T": {
+    "support": "no",
+    "reason": "No such universal bound or fixed format in this span."
+  },
+  "pypistats/D": {
+    "support": "yes",
+    "reason": "A date in yyyy-mm-dd has a month from 1 to 12."
+  },
+  "pypistats/T": {
+    "support": "partial",
+    "reason": "One July endpoint illustrates this. The general calendar contract is in D."
+  },
+  "pypistats/C": {
+    "support": "no",
+    "reason": "Projection or comparison is not supported for this return type."
+  },
+  "eliottree/D": {
+    "support": "no",
+    "reason": "No such universal bound or fixed format in this span."
+  },
+  "eliottree/T": {
+    "support": "partial",
+    "reason": "A few formatting fixtures give strings, with no general statement across scalars."
+  },
+  "eliottree/C": {
+    "support": "na",
+    "reason": "invalid"
+  },
+  "magma/T": {
+    "support": "na",
+    "reason": "invalid"
+  },
+  "magma/C": {
+    "support": "na",
+    "reason": "invalid"
+  },
+  "babel/D": {
+    "support": "yes",
+    "reason": "A time of day in HH:MM:SS has all three ranges."
+  },
+  "babel/T": {
+    "support": "yes",
+    "reason": "Fixtures use datetime.time values whose fields have exactly these bounds."
+  },
+  "reana-client/D": {
+    "support": "no",
+    "reason": "References unbound inputs or nonexistent fields."
+  },
+  "reana-client/T": {
+    "support": "no",
+    "reason": "No such universal bound or fixed format in this span."
+  },
+  "reana-client/C": {
+    "support": "na",
+    "reason": "invalid"
+  },
+  "pelita/D": {
+    "support": "no",
+    "reason": "No such universal bound or fixed format in this span."
+  },
+  "pelita/T": {
+    "support": "no",
+    "reason": "No such universal bound or fixed format in this span."
+  },
+  "pelita/C": {
+    "support": "na",
+    "reason": "invalid"
+  },
+  "rac_aspace/D": {
+    "support": "na",
+    "reason": "invalid"
+  },
+  "rac_aspace/T": {
+    "support": "na",
+    "reason": "invalid"
+  },
+  "holoviews/D": {
+    "support": "partial",
+    "reason": "Boolean interpretation plausible on scalars, no restriction on array results."
+  },
+  "holoviews/C": {
+    "support": "no",
+    "reason": "No such universal bound or fixed format in this span."
+  },
+  "nbgrader/D": {
+    "support": "yes",
+    "reason": "A timestamp represented by the stated datetime adapter has a valid hour."
+  },
+  "nbgrader/T": {
+    "support": "no",
+    "reason": "No such universal bound or fixed format in this span."
+  },
+  "nbgrader/C": {
+    "support": "partial",
+    "reason": "The destination field suggests a date but does not establish representation."
+  },
+  "ruterstop/D": {
+    "support": "yes",
+    "reason": "The doc explicitly guarantees a six-character string, hence also at most six."
+  },
+  "ruterstop/T": {
+    "support": "no",
+    "reason": "No such universal bound or fixed format in this span."
+  },
+  "ruterstop/C": {
+    "support": "no",
+    "reason": "No such universal bound or fixed format in this span."
+  },
+  "telegram.ongabot/D": {
+    "support": "no",
+    "reason": "References unbound inputs or nonexistent fields."
+  },
+  "telegram.ongabot/T": {
+    "support": "na",
+    "reason": "invalid"
+  },
+  "telegram.ongabot/C": {
+    "support": "no",
+    "reason": "References unbound inputs or nonexistent fields."
+  },
+  "asv/D": {
+    "support": "no",
+    "reason": "No such universal bound or fixed format in this span."
+  },
+  "asv/T": {
+    "support": "na",
+    "reason": "invalid"
+  },
+  "asv/C": {
+    "support": "no",
+    "reason": "No such universal bound or fixed format in this span."
+  },
+  "simulators/D": {
+    "support": "no",
+    "reason": "Clock-only restriction ignores valid multi-day durations in historical evidence."
+  },
+  "simulators/T": {
+    "support": "no",
+    "reason": "Clock-only restriction ignores valid multi-day durations in historical evidence."
+  },
+  "simulators/C": {
+    "support": "no",
+    "reason": "Clock-only restriction ignores valid multi-day durations in historical evidence."
+  },
+  "conformity/D": {
+    "support": "na",
+    "reason": "invalid"
+  },
+  "conformity/C": {
+    "support": "no",
+    "reason": "Caller-specific literal keys cannot be required universally."
+  },
+  "frictionless-py/D": {
+    "support": "na",
+    "reason": "invalid"
+  },
+  "frictionless-py/C": {
+    "support": "no",
+    "reason": "Expression produces a tuple under this grammar, not a Boolean assertion."
+  },
+  "func_adl/D": {
+    "support": "no",
+    "reason": "Expression produces a tuple under this grammar, not a Boolean assertion."
+  },
+  "func_adl/C": {
+    "support": "no",
+    "reason": "Projection or comparison is not supported for this return type."
+  },
+  "python-json-config/D": {
+    "support": "no",
+    "reason": "No such universal bound or fixed format in this span."
+  },
+  "python-json-config/T": {
+    "support": "na",
+    "reason": "invalid"
+  },
+  "locust/D": {
+    "support": "na",
+    "reason": "invalid"
+  },
+  "locust/C": {
+    "support": "no",
+    "reason": "No such universal bound or fixed format in this span."
+  },
+  "mf2py/D": {
+    "support": "no",
+    "reason": "No such universal bound or fixed format in this span."
+  },
+  "mf2py/C": {
+    "support": "no",
+    "reason": "Projection or comparison is not supported for this return type."
+  },
+  "striprtf/D": {
+    "support": "na",
+    "reason": "invalid"
+  },
+  "striprtf/M": {
+    "support": "na",
+    "reason": "invalid"
+  },
+  "striprtf/T": {
+    "support": "no",
+    "reason": "No such universal bound or fixed format in this span."
+  },
+  "numbers-2-rus/M": {
+    "support": "no",
+    "reason": "No such universal bound or fixed format in this span."
+  },
+  "numbers-2-rus/T": {
+    "support": "no",
+    "reason": "Projection or comparison is not supported for this return type."
+  },
+  "numbers-2-rus/C": {
+    "support": "no",
+    "reason": "Projection or comparison is not supported for this return type."
+  },
+  "cyrillic-transliteration/D": {
+    "support": "no",
+    "reason": "No such universal bound or fixed format in this span."
+  },
+  "cyrillic-transliteration/M": {
+    "support": "no",
+    "reason": "No such universal bound or fixed format in this span."
+  },
+  "cyrillic-transliteration/T": {
+    "support": "no",
+    "reason": "An alphabet conversion does not imply length preservation for digraphs."
+  }
+}
