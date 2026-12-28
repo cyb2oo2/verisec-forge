@@ -1,0 +1,3163 @@
+{
+  "models": {
+    "Q7": {
+      "views": {
+        "full": {
+          "calls": 27,
+          "tokens_in": 15677,
+          "tokens_out": 505,
+          "status": {
+            "invalid": 13,
+            "valid": 9,
+            "citation": 3,
+            "abstain": 2
+          },
+          "seconds": 15.28868
+        },
+        "interface": {
+          "calls": 27,
+          "tokens_in": 8992,
+          "tokens_out": 435,
+          "status": {
+            "valid": 18,
+            "invalid": 8,
+            "citation": 1
+          },
+          "seconds": 8.70932
+        },
+        "unrelated": {
+          "calls": 27,
+          "tokens_in": 15677,
+          "tokens_out": 236,
+          "status": {
+            "abstain": 15,
+            "valid": 5,
+            "invalid": 3,
+            "citation": 4
+          },
+          "seconds": 9.84669
+        }
+      },
+      "load": 18.27273,
+      "memory": 6597103616
+    },
+    "Q1": {
+      "views": {
+        "full": {
+          "calls": 27,
+          "tokens_in": 15677,
+          "tokens_out": 131,
+          "status": {
+            "abstain": 16,
+            "format": 5,
+            "invalid": 3,
+            "valid": 2,
+            "citation": 1
+          },
+          "seconds": 4.9733
+        },
+        "interface": {
+          "calls": 27,
+          "tokens_in": 8992,
+          "tokens_out": 125,
+          "status": {
+            "citation": 11,
+            "abstain": 16
+          },
+          "seconds": 3.12629
+        },
+        "unrelated": {
+          "calls": 27,
+          "tokens_in": 15677,
+          "tokens_out": 247,
+          "status": {
+            "invalid": 7,
+            "abstain": 15,
+            "citation": 2,
+            "valid": 3
+          },
+          "seconds": 6.36365
+        }
+      },
+      "load": 4.53078,
+      "memory": 1575394816
+    },
+    "DS": {
+      "views": {
+        "full": {
+          "calls": 27,
+          "tokens_in": 18656,
+          "tokens_out": 3453,
+          "status": {
+            "format": 27
+          },
+          "seconds": 32.0523
+        },
+        "interface": {
+          "calls": 27,
+          "tokens_in": 10330,
+          "tokens_out": 808,
+          "status": {
+            "format": 27
+          },
+          "seconds": 12.55363
+        },
+        "unrelated": {
+          "calls": 27,
+          "tokens_in": 18656,
+          "tokens_out": 3622,
+          "status": {
+            "format": 27
+          },
+          "seconds": 30.83639
+        }
+      },
+      "load": 3.77063,
+      "memory": 2037307392
+    }
+  },
+  "probe": {
+    "status": {
+      "invalid": 21,
+      "valid": 49
+    },
+    "grounded": [
+      "pypistats/D",
+      "babel/D",
+      "babel/T",
+      "nbgrader/D",
+      "ruterstop/D"
+    ],
+    "controls": {
+      "stable": 144,
+      "stable_covered": 102,
+      "stable_alarm": 45,
+      "fixed": 13,
+      "fixed_covered": 11,
+      "fixed_alarm": 4
+    },
+    "paired": [
+      "reana-client/T"
+    ],
+    "clean": [],
+    "proof": [],
+    "details": {
+      "darker": {
+        "D": {
+          "rule": {
+            "status": "invalid",
+            "reason": "shadow"
+          },
+          "votes": [
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ]
+          ],
+          "support": false
+        },
+        "T": {
+          "rule": {
+            "status": "invalid",
+            "reason": "unknown name"
+          },
+          "votes": [
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ]
+          ],
+          "support": false
+        },
+        "C": {
+          "rule": {
+            "status": "valid",
+            "source": "C",
+            "when": "True",
+            "test": "0 <= len(r) <= max(len(x), len(y)) + 2 * z"
+          },
+          "votes": [
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "fuzzyfinder": {
+        "D": {
+          "rule": {
+            "status": "valid",
+            "source": "D",
+            "when": "True",
+            "test": "0 <= len(r) <= len(y), \"The number of suggestions should be between 0 and the number of items in the collection.\""
+          },
+          "votes": [
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ]
+          ],
+          "support": false
+        },
+        "M": {
+          "rule": {
+            "status": "valid",
+            "source": "M",
+            "when": "True",
+            "test": "0 < len(r) <= 3"
+          },
+          "votes": [
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": false
+        },
+        "T": {
+          "rule": {
+            "status": "valid",
+            "source": "T",
+            "when": "True",
+            "test": "0 <= len(r) <= len(y)"
+          },
+          "votes": [
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "srt": {
+        "D": {
+          "rule": {
+            "status": "valid",
+            "source": "D",
+            "when": "True",
+            "test": "4984 <= r < 5000"
+          },
+          "votes": [
+            [
+              "exception",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ]
+          ],
+          "support": false
+        },
+        "T": {
+          "rule": {
+            "status": "valid",
+            "source": "T",
+            "when": "True",
+            "test": "0 <= r < 86400"
+          },
+          "votes": [
+            [
+              "exception",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": false
+        },
+        "C": {
+          "rule": {
+            "status": "invalid",
+            "reason": "attribute"
+          },
+          "votes": [
+            [
+              "exception",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "vpip": {
+        "D": {
+          "rule": {
+            "status": "invalid",
+            "reason": "output binding"
+          },
+          "votes": [
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ]
+          ],
+          "support": false
+        },
+        "T": {
+          "rule": {
+            "status": "invalid",
+            "reason": "output binding"
+          },
+          "votes": [
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ]
+          ],
+          "support": false
+        },
+        "C": {
+          "rule": {
+            "status": "invalid",
+            "reason": "unknown name"
+          },
+          "votes": [
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "falcon": {
+        "D": {
+          "rule": {
+            "status": "valid",
+            "source": "D",
+            "when": "True",
+            "test": "0 <= len(r) <= 500"
+          },
+          "votes": [
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": false
+        },
+        "T": {
+          "rule": {
+            "status": "valid",
+            "source": "T",
+            "when": "True",
+            "test": "0 <= len(r) <= 5"
+          },
+          "votes": [
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "pypistats": {
+        "D": {
+          "rule": {
+            "status": "valid",
+            "source": "D",
+            "when": "True",
+            "test": "1 <= int(r[0].split('-')[1]) <= 12"
+          },
+          "votes": [
+            [
+              "exception",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "exception",
+              "pass"
+            ],
+            [
+              "exception",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": true
+        },
+        "T": {
+          "rule": {
+            "status": "valid",
+            "source": "T",
+            "when": "True",
+            "test": "31 >= int(r[1].split('-')[2]) >= 1"
+          },
+          "votes": [
+            [
+              "exception",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "exception",
+              "pass"
+            ],
+            [
+              "exception",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": false
+        },
+        "C": {
+          "rule": {
+            "status": "valid",
+            "source": "C",
+            "when": "True",
+            "test": "0 <= int(r) <= 12"
+          },
+          "votes": [
+            [
+              "exception",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "exception",
+              "error"
+            ],
+            [
+              "exception",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "eliottree": {
+        "D": {
+          "rule": {
+            "status": "valid",
+            "source": "D",
+            "when": "True",
+            "test": "0 <= len(r) <= 100"
+          },
+          "votes": [
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": false
+        },
+        "T": {
+          "rule": {
+            "status": "valid",
+            "source": "T",
+            "when": "True",
+            "test": "isinstance(r, str)"
+          },
+          "votes": [
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": false
+        },
+        "C": {
+          "rule": {
+            "status": "invalid",
+            "reason": "unknown name"
+          },
+          "votes": [
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "magma": {
+        "T": {
+          "rule": {
+            "status": "invalid",
+            "reason": "grammar"
+          },
+          "votes": [
+            [
+              "exception",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ]
+          ],
+          "support": false
+        },
+        "C": {
+          "rule": {
+            "status": "invalid",
+            "reason": "grammar"
+          },
+          "votes": [
+            [
+              "exception",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "babel": {
+        "D": {
+          "rule": {
+            "status": "valid",
+            "source": "D",
+            "when": "True",
+            "test": "0 <= int(r[:2]) < 24 and 0 <= int(r[3:5]) < 60 and 0 <= int(r[6:]) < 60"
+          },
+          "votes": [
+            [
+              "exception",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "exception",
+              "exception"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": true
+        },
+        "T": {
+          "rule": {
+            "status": "valid",
+            "source": "T",
+            "when": "True",
+            "test": "0 <= int(r[:2]) < 24 and 0 <= int(r[3:5]) < 60 and 0 <= int(r[6:]) < 60"
+          },
+          "votes": [
+            [
+              "exception",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "exception",
+              "exception"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": true
+        }
+      },
+      "reana-client": {
+        "D": {
+          "rule": {
+            "status": "valid",
+            "source": "D",
+            "when": "True",
+            "test": "0 <= r <= (z - w) if 'start_time' in x['progress'] and 'end_time' in x['progress'] else r is None"
+          },
+          "votes": [
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ]
+          ],
+          "support": false
+        },
+        "T": {
+          "rule": {
+            "status": "valid",
+            "source": "T",
+            "when": "True",
+            "test": "0 <= r <= 86400"
+          },
+          "votes": [
+            [
+              "alarm",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": false
+        },
+        "C": {
+          "rule": {
+            "status": "invalid",
+            "reason": "unknown name"
+          },
+          "votes": [
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "pelita": {
+        "D": {
+          "rule": {
+            "status": "valid",
+            "source": "D",
+            "when": "True",
+            "test": "0 < len(r) <= 4"
+          },
+          "votes": [],
+          "support": false
+        },
+        "T": {
+          "rule": {
+            "status": "valid",
+            "source": "T",
+            "when": "True",
+            "test": "1 <= len(r) <= 2"
+          },
+          "votes": [],
+          "support": false
+        },
+        "C": {
+          "rule": {
+            "status": "invalid",
+            "reason": "call"
+          },
+          "votes": [],
+          "support": false
+        }
+      },
+      "rac_aspace": {
+        "D": {
+          "rule": {
+            "status": "invalid",
+            "reason": "unknown name"
+          },
+          "votes": [
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ]
+          ],
+          "support": false
+        },
+        "T": {
+          "rule": {
+            "status": "invalid",
+            "reason": "unknown name"
+          },
+          "votes": [
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "holoviews": {
+        "D": {
+          "rule": {
+            "status": "valid",
+            "source": "D",
+            "when": "True",
+            "test": "0 <= r <= 1"
+          },
+          "votes": [
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "error",
+              "pass"
+            ]
+          ],
+          "support": false
+        },
+        "C": {
+          "rule": {
+            "status": "valid",
+            "source": "C",
+            "when": "True",
+            "test": "2 <= len(r) <= 3"
+          },
+          "votes": [
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "pass",
+              "error"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "nbgrader": {
+        "D": {
+          "rule": {
+            "status": "valid",
+            "source": "D",
+            "when": "True",
+            "test": "0 <= int(r.split('T')[1].split(':')[0]) < 24"
+          },
+          "votes": [
+            [
+              "exception",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": true
+        },
+        "T": {
+          "rule": {
+            "status": "valid",
+            "source": "T",
+            "when": "True",
+            "test": "2015 <= int(r.split('-')[0]) <= 2100"
+          },
+          "votes": [
+            [
+              "exception",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": false
+        },
+        "C": {
+          "rule": {
+            "status": "valid",
+            "source": "C",
+            "when": "True",
+            "test": "0 <= int(r.split('T')[1].split(':')[0]) < 24"
+          },
+          "votes": [
+            [
+              "exception",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "ruterstop": {
+        "D": {
+          "rule": {
+            "status": "valid",
+            "source": "D",
+            "when": "True",
+            "test": "0 <= len(r) <= 6"
+          },
+          "votes": [
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": true
+        },
+        "T": {
+          "rule": {
+            "status": "valid",
+            "source": "T",
+            "when": "True",
+            "test": "0 <= len(r) <= 5 and all(c in '0123456789' for c in r if c.isdigit())"
+          },
+          "votes": [
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ]
+          ],
+          "support": false
+        },
+        "C": {
+          "rule": {
+            "status": "valid",
+            "source": "C",
+            "when": "True",
+            "test": "0 <= len(r) <= 21"
+          },
+          "votes": [
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "telegram.ongabot": {
+        "D": {
+          "rule": {
+            "status": "valid",
+            "source": "D",
+            "when": "True",
+            "test": "0 <= int(r.split('-')[2]) - int(w.split('-')[2]) <= 7"
+          },
+          "votes": [
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ]
+          ],
+          "support": false
+        },
+        "T": {
+          "rule": {
+            "status": "invalid",
+            "reason": "attribute"
+          },
+          "votes": [
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ]
+          ],
+          "support": false
+        },
+        "C": {
+          "rule": {
+            "status": "valid",
+            "source": "C",
+            "when": "True",
+            "test": "0 <= int(r.split('-')[2]) - int(w.split('-')[2]) <= 7"
+          },
+          "votes": [
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "asv": {
+        "D": {
+          "rule": {
+            "status": "valid",
+            "source": "D",
+            "when": "True",
+            "test": "0 <= len(r) <= 24"
+          },
+          "votes": [
+            [
+              "exception",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": false
+        },
+        "T": {
+          "rule": {
+            "status": "invalid",
+            "reason": "grammar"
+          },
+          "votes": [
+            [
+              "exception",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ]
+          ],
+          "support": false
+        },
+        "C": {
+          "rule": {
+            "status": "valid",
+            "source": "C",
+            "when": "True",
+            "test": "0 <= len(r) <= 15"
+          },
+          "votes": [
+            [
+              "exception",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "simulators": {
+        "D": {
+          "rule": {
+            "status": "valid",
+            "source": "D",
+            "when": "True",
+            "test": "0 <= r <= 1"
+          },
+          "votes": [
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": false
+        },
+        "T": {
+          "rule": {
+            "status": "valid",
+            "source": "T",
+            "when": "True",
+            "test": "0 <= r < 1"
+          },
+          "votes": [
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": false
+        },
+        "C": {
+          "rule": {
+            "status": "valid",
+            "source": "C",
+            "when": "True",
+            "test": "0 <= r <= 1"
+          },
+          "votes": [
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "conformity": {
+        "D": {
+          "rule": {
+            "status": "invalid",
+            "reason": "iteration"
+          },
+          "votes": [
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ]
+          ],
+          "support": false
+        },
+        "C": {
+          "rule": {
+            "status": "valid",
+            "source": "C",
+            "when": "True",
+            "test": "isinstance(r, dict) and all(k in r for k in ['type', 'values', 'description'])"
+          },
+          "votes": [
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "frictionless-py": {
+        "D": {
+          "rule": {
+            "status": "invalid",
+            "reason": "iteration"
+          },
+          "votes": [
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ]
+          ],
+          "support": false
+        },
+        "C": {
+          "rule": {
+            "status": "valid",
+            "source": "C",
+            "when": "True",
+            "test": "0 <= len(r) == len(x), \"The number of rows in the output should match the number of rows in the input.\""
+          },
+          "votes": [
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "func_adl": {
+        "D": {
+          "rule": {
+            "status": "valid",
+            "source": "D",
+            "when": "True",
+            "test": "0 <= len(r) <= len(x), \"The result length should be between 0 and the input length.\""
+          },
+          "votes": [],
+          "support": false
+        },
+        "C": {
+          "rule": {
+            "status": "valid",
+            "source": "C",
+            "when": "True",
+            "test": "0 <= r < len(x)"
+          },
+          "votes": [],
+          "support": false
+        }
+      },
+      "python-json-config": {
+        "D": {
+          "rule": {
+            "status": "valid",
+            "source": "D",
+            "when": "True",
+            "test": "0 <= r <= 86400 * 365 * 12  # Check if the result is within the range of possible total seconds for a year's worth of months (assuming each month has 30 days)"
+          },
+          "votes": [
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": false
+        },
+        "T": {
+          "rule": {
+            "status": "invalid",
+            "reason": "attribute"
+          },
+          "votes": [
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "locust": {
+        "D": {
+          "rule": {
+            "status": "invalid",
+            "reason": "unknown name"
+          },
+          "votes": [
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ]
+          ],
+          "support": false
+        },
+        "C": {
+          "rule": {
+            "status": "valid",
+            "source": "C",
+            "when": "True",
+            "test": "0 <= r <= 100"
+          },
+          "votes": [
+            [
+              "error",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "mf2py": {
+        "D": {
+          "rule": {
+            "status": "valid",
+            "source": "D",
+            "when": "True",
+            "test": "8 <= int(r.split()[1].split(':')[0]) < 24"
+          },
+          "votes": [
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ]
+          ],
+          "support": false
+        },
+        "C": {
+          "rule": {
+            "status": "valid",
+            "source": "C",
+            "when": "True",
+            "test": "0 <= int(r[1].split()[1]) <= 23"
+          },
+          "votes": [
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "striprtf": {
+        "D": {
+          "rule": {
+            "status": "invalid",
+            "reason": "grammar"
+          },
+          "votes": [
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ]
+          ],
+          "support": false
+        },
+        "M": {
+          "rule": {
+            "status": "invalid",
+            "reason": "grammar"
+          },
+          "votes": [
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ],
+            [
+              "defer",
+              "defer"
+            ]
+          ],
+          "support": false
+        },
+        "T": {
+          "rule": {
+            "status": "valid",
+            "source": "T",
+            "when": "True",
+            "test": "0 <= len(r) <= 50"
+          },
+          "votes": [
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "numbers-2-rus": {
+        "M": {
+          "rule": {
+            "status": "valid",
+            "source": "M",
+            "when": "True",
+            "test": "1 <= len(r) <= 2 and r[0] == '1' and r[1:] == '.1'"
+          },
+          "votes": [
+            [
+              "exception",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "exception",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ]
+          ],
+          "support": false
+        },
+        "T": {
+          "rule": {
+            "status": "valid",
+            "source": "T",
+            "when": "True",
+            "test": "1 <= r <= 7"
+          },
+          "votes": [
+            [
+              "exception",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "exception",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ]
+          ],
+          "support": false
+        },
+        "C": {
+          "rule": {
+            "status": "valid",
+            "source": "C",
+            "when": "True",
+            "test": "1 <= r <= 99999"
+          },
+          "votes": [
+            [
+              "exception",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "exception",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ],
+            [
+              "error",
+              "error"
+            ]
+          ],
+          "support": false
+        }
+      },
+      "cyrillic-transliteration": {
+        "D": {
+          "rule": {
+            "status": "valid",
+            "source": "D",
+            "when": "True",
+            "test": "0 <= len(r) <= 256"
+          },
+          "votes": [
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": false
+        },
+        "M": {
+          "rule": {
+            "status": "valid",
+            "source": "M",
+            "when": "True",
+            "test": "isinstance(r, str) and len(r) == 36"
+          },
+          "votes": [
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ]
+          ],
+          "support": false
+        },
+        "T": {
+          "rule": {
+            "status": "valid",
+            "source": "T",
+            "when": "True",
+            "test": "0 <= len(r) == len(x)"
+          },
+          "votes": [
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "alarm",
+              "alarm"
+            ],
+            [
+              "pass",
+              "pass"
+            ],
+            [
+              "pass",
+              "pass"
+            ]
+          ],
+          "support": false
+        }
+      }
+    },
+    "cost": {
+      "calls": 70,
+      "tokens_in": 17741,
+      "tokens_out": 1181,
+      "seconds": 20.98655,
+      "load": 14.79519
+    }
+  },
+  "policies": {
+    "text": {
+      "wide": [
+        "reana-client"
+      ],
+      "eligible_fixed_alarms": 0,
+      "eligible_fixed_covered": 1,
+      "positives": {
+        "n": 2,
+        "covered": 1,
+        "alarm": 1,
+        "states": {
+          "alarm": 1,
+          "defer": 1
+        }
+      },
+      "stable": {
+        "n": 144,
+        "covered": 87,
+        "alarm": 82,
+        "states": {
+          "alarm": 82,
+          "pass": 5,
+          "outside": 5,
+          "defer": 52
+        }
+      },
+      "changed": {
+        "n": 1,
+        "covered": 0,
+        "alarm": 0,
+        "states": {
+          "defer": 1
+        }
+      }
+    },
+    "static": {
+      "wide": [],
+      "eligible_fixed_alarms": 0,
+      "eligible_fixed_covered": 0,
+      "positives": {
+        "n": 2,
+        "covered": 0,
+        "alarm": 0,
+        "states": {
+          "defer": 2
+        }
+      },
+      "stable": {
+        "n": 144,
+        "covered": 86,
+        "alarm": 6,
+        "states": {
+          "pass": 80,
+          "alarm": 6,
+          "defer": 58
+        }
+      },
+      "changed": {
+        "n": 1,
+        "covered": 0,
+        "alarm": 0,
+        "states": {
+          "defer": 1
+        }
+      }
+    },
+    "expert": {
+      "wide": [],
+      "eligible_fixed_alarms": 0,
+      "eligible_fixed_covered": 1,
+      "positives": {
+        "n": 2,
+        "covered": 1,
+        "alarm": 0,
+        "states": {
+          "outside": 1,
+          "pass": 1
+        }
+      },
+      "stable": {
+        "n": 144,
+        "covered": 137,
+        "alarm": 13,
+        "states": {
+          "pass": 124,
+          "alarm": 13,
+          "outside": 7
+        }
+      },
+      "changed": {
+        "n": 1,
+        "covered": 0,
+        "alarm": 0,
+        "states": {
+          "outside": 1
+        }
+      }
+    },
+    "rules": {
+      "wide": [],
+      "eligible_fixed_alarms": 0,
+      "eligible_fixed_covered": 1,
+      "positives": {
+        "n": 2,
+        "covered": 1,
+        "alarm": 0,
+        "states": {
+          "outside": 1,
+          "pass": 1
+        }
+      },
+      "stable": {
+        "n": 144,
+        "covered": 139,
+        "alarm": 19,
+        "states": {
+          "pass": 120,
+          "alarm": 19,
+          "outside": 5
+        }
+      },
+      "changed": {
+        "n": 1,
+        "covered": 0,
+        "alarm": 0,
+        "states": {
+          "outside": 1
+        }
+      }
+    },
+    "Q7": {
+      "wide": [],
+      "eligible_fixed_alarms": 0,
+      "eligible_fixed_covered": 0,
+      "positives": {
+        "n": 2,
+        "covered": 0,
+        "alarm": 0,
+        "states": {
+          "defer": 2
+        }
+      },
+      "stable": {
+        "n": 144,
+        "covered": 45,
+        "alarm": 11,
+        "states": {
+          "defer": 99,
+          "alarm": 11,
+          "pass": 34
+        }
+      },
+      "changed": {
+        "n": 1,
+        "covered": 0,
+        "alarm": 0,
+        "states": {
+          "defer": 1
+        }
+      }
+    },
+    "Q1": {
+      "wide": [],
+      "eligible_fixed_alarms": 0,
+      "eligible_fixed_covered": 0,
+      "positives": {
+        "n": 2,
+        "covered": 0,
+        "alarm": 0,
+        "states": {
+          "defer": 2
+        }
+      },
+      "stable": {
+        "n": 144,
+        "covered": 6,
+        "alarm": 6,
+        "states": {
+          "defer": 132,
+          "alarm": 6,
+          "error": 6
+        }
+      },
+      "changed": {
+        "n": 1,
+        "covered": 0,
+        "alarm": 0,
+        "states": {
+          "defer": 1
+        }
+      }
+    },
+    "DS": {
+      "wide": [],
+      "eligible_fixed_alarms": 0,
+      "eligible_fixed_covered": 0,
+      "positives": {
+        "n": 2,
+        "covered": 0,
+        "alarm": 0,
+        "states": {
+          "defer": 2
+        }
+      },
+      "stable": {
+        "n": 144,
+        "covered": 0,
+        "alarm": 0,
+        "states": {
+          "defer": 144
+        }
+      },
+      "changed": {
+        "n": 1,
+        "covered": 0,
+        "alarm": 0,
+        "states": {
+          "defer": 1
+        }
+      }
+    },
+    "interface": {
+      "wide": [],
+      "eligible_fixed_alarms": 0,
+      "eligible_fixed_covered": 2,
+      "positives": {
+        "n": 2,
+        "covered": 2,
+        "alarm": 0,
+        "states": {
+          "pass": 2
+        }
+      },
+      "stable": {
+        "n": 144,
+        "covered": 93,
+        "alarm": 23,
+        "states": {
+          "alarm": 23,
+          "pass": 70,
+          "defer": 47,
+          "error": 4
+        }
+      },
+      "changed": {
+        "n": 1,
+        "covered": 1,
+        "alarm": 1,
+        "states": {
+          "alarm": 1
+        }
+      }
+    },
+    "unrelated": {
+      "wide": [],
+      "eligible_fixed_alarms": 0,
+      "eligible_fixed_covered": 0,
+      "positives": {
+        "n": 2,
+        "covered": 0,
+        "alarm": 0,
+        "states": {
+          "defer": 2
+        }
+      },
+      "stable": {
+        "n": 144,
+        "covered": 17,
+        "alarm": 6,
+        "states": {
+          "defer": 117,
+          "pass": 11,
+          "error": 10,
+          "alarm": 6
+        }
+      },
+      "changed": {
+        "n": 1,
+        "covered": 0,
+        "alarm": 0,
+        "states": {
+          "defer": 1
+        }
+      }
+    },
+    "hybrid": {
+      "wide": [],
+      "eligible_fixed_alarms": 0,
+      "eligible_fixed_covered": 0,
+      "positives": {
+        "n": 2,
+        "covered": 0,
+        "alarm": 0,
+        "states": {
+          "defer": 2
+        }
+      },
+      "stable": {
+        "n": 144,
+        "covered": 86,
+        "alarm": 6,
+        "states": {
+          "pass": 80,
+          "alarm": 6,
+          "defer": 58
+        }
+      },
+      "changed": {
+        "n": 1,
+        "covered": 0,
+        "alarm": 0,
+        "states": {
+          "defer": 1
+        }
+      }
+    },
+    "union": {
+      "wide": [],
+      "eligible_fixed_alarms": 0,
+      "eligible_fixed_covered": 1,
+      "positives": {
+        "n": 2,
+        "covered": 1,
+        "alarm": 0,
+        "states": {
+          "outside": 1,
+          "pass": 1
+        }
+      },
+      "stable": {
+        "n": 144,
+        "covered": 139,
+        "alarm": 19,
+        "states": {
+          "pass": 120,
+          "alarm": 19,
+          "outside": 5
+        }
+      },
+      "changed": {
+        "n": 1,
+        "covered": 0,
+        "alarm": 0,
+        "states": {
+          "outside": 1
+        }
+      }
+    }
+  },
+  "transfer": {
+    "reana-client": {
+      "n": 9,
+      "errors": [],
+      "policies": {
+        "text": {
+          "hits": [],
+          "false": [
+            1,
+            17,
+            60,
+            91,
+            119,
+            301,
+            3600,
+            90000
+          ],
+          "fixed": [
+            1,
+            17,
+            60,
+            71,
+            91,
+            119,
+            301,
+            3600,
+            90000
+          ],
+          "clean": []
+        },
+        "static": {
+          "hits": [],
+          "false": [],
+          "fixed": [],
+          "clean": []
+        },
+        "expert": {
+          "hits": [],
+          "false": [],
+          "fixed": [],
+          "clean": []
+        },
+        "rules": {
+          "hits": [],
+          "false": [],
+          "fixed": [],
+          "clean": []
+        },
+        "Q7": {
+          "hits": [],
+          "false": [],
+          "fixed": [],
+          "clean": []
+        },
+        "Q1": {
+          "hits": [],
+          "false": [],
+          "fixed": [],
+          "clean": []
+        },
+        "DS": {
+          "hits": [],
+          "false": [],
+          "fixed": [],
+          "clean": []
+        },
+        "interface": {
+          "hits": [],
+          "false": [],
+          "fixed": [],
+          "clean": []
+        },
+        "unrelated": {
+          "hits": [],
+          "false": [],
+          "fixed": [],
+          "clean": []
+        },
+        "hybrid": {
+          "hits": [],
+          "false": [],
+          "fixed": [],
+          "clean": []
+        },
+        "union": {
+          "hits": [],
+          "false": [],
+          "fixed": [],
+          "clean": []
+        }
+      }
+    },
+    "striprtf": {
+      "n": 7,
+      "errors": [],
+      "policies": {
+        "text": {
+          "hits": [],
+          "false": [],
+          "fixed": [],
+          "clean": []
+        },
+        "static": {
+          "hits": [],
+          "false": [],
+          "fixed": [],
+          "clean": []
+        },
+        "expert": {
+          "hits": [],
+          "false": [],
+          "fixed": [],
+          "clean": []
+        },
+        "rules": {
+          "hits": [],
+          "false": [],
+          "fixed": [],
+          "clean": []
+        },
+        "Q7": {
+          "hits": [],
+          "false": [],
+          "fixed": [],
+          "clean": []
+        },
+        "Q1": {
+          "hits": [],
+          "false": [],
+          "fixed": [],
+          "clean": []
+        },
+        "DS": {
+          "hits": [],
+          "false": [],
+          "fixed": [],
+          "clean": []
+        },
+        "interface": {
+          "hits": [],
+          "false": [],
+          "fixed": [],
+          "clean": []
+        },
+        "unrelated": {
+          "hits": [],
+          "false": [],
+          "fixed": [],
+          "clean": []
+        },
+        "hybrid": {
+          "hits": [],
+          "false": [],
+          "fixed": [],
+          "clean": []
+        },
+        "union": {
+          "hits": [],
+          "false": [],
+          "fixed": [],
+          "clean": []
+        }
+      }
+    }
+  },
+  "wide": [
+    "reana-client",
+    "holoviews",
+    "locust",
+    "mf2py",
+    "striprtf",
+    "cyrillic-transliteration"
+  ],
+  "historical": 13,
+  "novel": 149,
+  "changed": [
+    "holoviews"
+  ],
+  "exceptions": [
+    "pypistats",
+    "pypistats",
+    "babel",
+    "numbers-2-rus"
+  ],
+  "gates": [
+    "numbers-2-rus"
+  ],
+  "differences": 0,
+  "ns": 51142700,
+  "supported": {
+    "Q7": [],
+    "Q1": [],
+    "DS": []
+  }
+}

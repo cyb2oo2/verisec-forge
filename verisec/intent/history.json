@@ -1,0 +1,118 @@
+{
+  "reana-client": {
+    "test": "tests/test_utils.py",
+    "query": "(?i)run_stopped_at",
+    "files": 55,
+    "test_blob": "b2b4f86619e9f75214c8d4f01d795ac9fd12548c87616f1420cd0546b56f309b",
+    "matches": {},
+    "prompt_matches": [],
+    "before": {
+      "regression": "fail",
+      "prior": {
+        "tests/test_utils.py::test_duration_pending_workflow": "pass",
+        "tests/test_utils.py::test_duration_finished_workflow": "pass",
+        "tests/test_utils.py::test_duration_running_workflow": "pass"
+      }
+    },
+    "after": {
+      "regression": "pass",
+      "prior": {
+        "tests/test_utils.py::test_duration_pending_workflow": "pass",
+        "tests/test_utils.py::test_duration_finished_workflow": "pass",
+        "tests/test_utils.py::test_duration_running_workflow": "pass"
+      }
+    }
+  },
+  "striprtf": {
+    "test": "tests/test_issue_53.py",
+    "query": "(?i)fcharset134|cp936|gb2312",
+    "files": 97,
+    "test_blob": "324a570529924c2dcc0502684cd3510b97eba5d063f312d840af955976299b10",
+    "matches": {
+      "tests/rtf/issue_11.rtf": 5,
+      "tests/rtf/issue_28.rtf": 1,
+      "tests/rtf/issue_29_bad.rtf": 2
+    },
+    "prompt_matches": [],
+    "before": {
+      "regression": "fail",
+      "prior": {
+        "tests/test_ansicpg1250.py::TestUnicodePolish::test_polish": "pass",
+        "tests/test_bytes.py::TestBytes::test_empty": "pass",
+        "tests/test_calcium_score.py::TestSimple::test_full_table": "pass",
+        "tests/test_encoding.py::TestEncoding::test_empty": "pass",
+        "tests/test_french.py::TestSimple::test_empty": "pass",
+        "tests/test_from_strings.py::TestFromString::test_from_simple_string": "pass",
+        "tests/test_from_strings.py::TestFromString::test_with_special_chars_and_encoding_parameter": "pass",
+        "tests/test_hello.py::TestHello::test_empty": "pass",
+        "tests/test_hyperlink_replacement.py::TestSimple::test_extract_hyperlink": "pass",
+        "tests/test_hyperlinks.py::TestHyperlinks::test_hyperlinks": "pass",
+        "tests/test_hyperlinks.py::TestHyperlinks::test_mac_textedit": "pass",
+        "tests/test_hyperlinks.py::TestHyperlinks::test_user_sample": "pass",
+        "tests/test_issue_11.py::TestUnicodeSimplifiedChinese::test_simplified_chinese": "pass",
+        "tests/test_issue_15.py::TestUnicodeJapanese::test_empty": "pass",
+        "tests/test_issue_20.py::UnknownEncoding::test_empty": "pass",
+        "tests/test_issue_28.py::TestUnicodeJapanese::test_empty": "pass",
+        "tests/test_issue_29.py::TestCyrillic::test_bad": "pass",
+        "tests/test_issue_29.py::TestCyrillic::test_good": "pass",
+        "tests/test_issue_37.py::Encoding::test_encoding": "pass",
+        "tests/test_issue_38.py::Table::test_table_file": "pass",
+        "tests/test_issue_38.py::Table::test_table_string": "pass",
+        "tests/test_issue_46.py::Table::test_error_handling_ignore": "pass",
+        "tests/test_issue_46.py::Table::test_error_handling_replace": "pass",
+        "tests/test_line_breaks_google_docs.py::TestSimple::test_extract_simple_table": "pass",
+        "tests/test_line_breaks_textedit_mac.py::TestSimple::test_extract_simple_table": "pass",
+        "tests/test_nbsp.py::TestTXRTF32::test_nbsp": "pass",
+        "tests/test_nbsp.py::TestTXRTF32::test_specialchars": "pass",
+        "tests/test_nested_table.py::TestSimple::test_full_table": "pass",
+        "tests/test_nutridoc.py::TestSimple::test_empty": "pass",
+        "tests/test_sample_3.py::TestSimple::test_sample": "pass",
+        "tests/test_simple.py::TestSimple::test_empty": "pass",
+        "tests/test_simple.py::TestSimple::test_table": "pass",
+        "tests/test_speiseplan.py::TestSpeiseplan::test_speiseplan": "pass",
+        "tests/test_tx_rtf32.py::TestTXRTF32::test_empty": "pass",
+        "tests/test_unicode.py::TestUnicode::test_empty": "pass"
+      }
+    },
+    "after": {
+      "regression": "pass",
+      "prior": {
+        "tests/test_ansicpg1250.py::TestUnicodePolish::test_polish": "pass",
+        "tests/test_bytes.py::TestBytes::test_empty": "pass",
+        "tests/test_calcium_score.py::TestSimple::test_full_table": "pass",
+        "tests/test_encoding.py::TestEncoding::test_empty": "pass",
+        "tests/test_french.py::TestSimple::test_empty": "pass",
+        "tests/test_from_strings.py::TestFromString::test_from_simple_string": "pass",
+        "tests/test_from_strings.py::TestFromString::test_with_special_chars_and_encoding_parameter": "TypeError: decode() argument 'encoding' must be str, not None",
+        "tests/test_hello.py::TestHello::test_empty": "pass",
+        "tests/test_hyperlink_replacement.py::TestSimple::test_extract_hyperlink": "pass",
+        "tests/test_hyperlinks.py::TestHyperlinks::test_hyperlinks": "pass",
+        "tests/test_hyperlinks.py::TestHyperlinks::test_mac_textedit": "pass",
+        "tests/test_hyperlinks.py::TestHyperlinks::test_user_sample": "pass",
+        "tests/test_issue_11.py::TestUnicodeSimplifiedChinese::test_simplified_chinese": "pass",
+        "tests/test_issue_15.py::TestUnicodeJapanese::test_empty": "pass",
+        "tests/test_issue_20.py::UnknownEncoding::test_empty": "pass",
+        "tests/test_issue_28.py::TestUnicodeJapanese::test_empty": "pass",
+        "tests/test_issue_29.py::TestCyrillic::test_bad": "pass",
+        "tests/test_issue_29.py::TestCyrillic::test_good": "pass",
+        "tests/test_issue_37.py::Encoding::test_encoding": "pass",
+        "tests/test_issue_38.py::Table::test_table_file": "pass",
+        "tests/test_issue_38.py::Table::test_table_string": "pass",
+        "tests/test_issue_46.py::Table::test_error_handling_ignore": "pass",
+        "tests/test_issue_46.py::Table::test_error_handling_replace": "pass",
+        "tests/test_line_breaks_google_docs.py::TestSimple::test_extract_simple_table": "pass",
+        "tests/test_line_breaks_textedit_mac.py::TestSimple::test_extract_simple_table": "pass",
+        "tests/test_nbsp.py::TestTXRTF32::test_nbsp": "pass",
+        "tests/test_nbsp.py::TestTXRTF32::test_specialchars": "pass",
+        "tests/test_nested_table.py::TestSimple::test_full_table": "pass",
+        "tests/test_nutridoc.py::TestSimple::test_empty": "pass",
+        "tests/test_sample_3.py::TestSimple::test_sample": "pass",
+        "tests/test_simple.py::TestSimple::test_empty": "pass",
+        "tests/test_simple.py::TestSimple::test_table": "pass",
+        "tests/test_speiseplan.py::TestSpeiseplan::test_speiseplan": "pass",
+        "tests/test_tx_rtf32.py::TestTXRTF32::test_empty": "pass",
+        "tests/test_unicode.py::TestUnicode::test_empty": "pass"
+      }
+    }
+  }
+}
