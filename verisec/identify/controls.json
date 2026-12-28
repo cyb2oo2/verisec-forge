@@ -1,0 +1,1002 @@
+{
+  "Q7": {
+    "cases": {
+      "color-convert": {
+        "rule": {
+          "path": [
+            0
+          ],
+          "op": "lt",
+          "ref": 238.8235294117647
+        },
+        "statement": "the return value[0] is strictly less than 238.8235294117647",
+        "gold": {
+          "yes": 1,
+          "no": 0,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 2,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 2,
+          "right": 1
+        },
+        "correct": [
+          "missing",
+          "conflict",
+          "right"
+        ]
+      },
+      "color-string": {
+        "rule": {
+          "path": [
+            3
+          ],
+          "op": "lt",
+          "ref": 0.5
+        },
+        "statement": "the return value[3] is strictly less than 0.5",
+        "gold": {
+          "yes": 1,
+          "no": 0,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 2,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "correct": [
+          "missing",
+          "conflict",
+          "left",
+          "right"
+        ]
+      },
+      "d3-array": {
+        "rule": {
+          "path": [],
+          "op": "lt",
+          "ref": 2.5
+        },
+        "statement": "the return value is strictly less than 2.5",
+        "gold": {
+          "yes": 0,
+          "no": 1,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 2,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "correct": [
+          "missing",
+          "conflict",
+          "left",
+          "right"
+        ]
+      },
+      "slugify": {
+        "rule": {
+          "path": [],
+          "op": "length",
+          "ref": 9
+        },
+        "statement": "the length of the return value is at most 9",
+        "gold": {
+          "yes": 0,
+          "no": 1,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 0,
+          "no": 2,
+          "missing": 0,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "correct": [
+          "yes",
+          "conflict",
+          "left",
+          "right"
+        ]
+      },
+      "decamelize": {
+        "rule": {
+          "path": [],
+          "op": "length",
+          "ref": 12
+        },
+        "statement": "the length of the return value is at most 12",
+        "gold": {
+          "yes": 0,
+          "no": 1,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 0,
+          "no": 2,
+          "missing": 0,
+          "conflict": 0,
+          "left": 0,
+          "right": 1
+        },
+        "correct": [
+          "yes",
+          "left",
+          "right"
+        ]
+      },
+      "humanize-string": {
+        "rule": {
+          "path": [],
+          "op": "char",
+          "ref": [
+            1,
+            "S"
+          ]
+        },
+        "statement": "the character at zero-based index 1 of the return value equals \"S\"",
+        "gold": {
+          "yes": 1,
+          "no": 0,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 0,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "correct": [
+          "missing",
+          "conflict",
+          "left",
+          "right"
+        ]
+      },
+      "indent-string": {
+        "rule": {
+          "path": [],
+          "op": "length",
+          "ref": 10
+        },
+        "statement": "the length of the return value is at most 10",
+        "gold": {
+          "yes": 0,
+          "no": 1,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 2,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "correct": [
+          "missing",
+          "conflict",
+          "left",
+          "right"
+        ]
+      },
+      "pretty-ms": {
+        "rule": {
+          "path": [],
+          "op": "length",
+          "ref": 4
+        },
+        "statement": "the length of the return value is at most 4",
+        "gold": {
+          "yes": 1,
+          "no": 0,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 2,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "correct": [
+          "missing",
+          "conflict",
+          "left",
+          "right"
+        ]
+      },
+      "ms": {
+        "rule": {
+          "path": [],
+          "op": "kind",
+          "ref": "number"
+        },
+        "statement": "the type of the return value is number",
+        "gold": {
+          "yes": 0,
+          "no": 1,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 2,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "correct": [
+          "missing",
+          "conflict",
+          "left",
+          "right"
+        ]
+      },
+      "bytes.js": {
+        "rule": {
+          "path": [],
+          "op": "lt",
+          "ref": 8.5
+        },
+        "statement": "the return value is strictly less than 8.5",
+        "gold": {
+          "yes": 0,
+          "no": 1,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 2,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "correct": [
+          "missing",
+          "conflict",
+          "left",
+          "right"
+        ]
+      }
+    },
+    "switch": [],
+    "copy": [
+      "color-string",
+      "d3-array",
+      "slugify",
+      "decamelize",
+      "humanize-string",
+      "indent-string",
+      "pretty-ms",
+      "ms",
+      "bytes.js"
+    ],
+    "missing": [
+      "color-convert",
+      "color-string",
+      "d3-array",
+      "humanize-string",
+      "indent-string",
+      "pretty-ms",
+      "ms",
+      "bytes.js"
+    ],
+    "conflict": [
+      "color-convert",
+      "color-string",
+      "d3-array",
+      "slugify",
+      "humanize-string",
+      "indent-string",
+      "pretty-ms",
+      "ms",
+      "bytes.js"
+    ],
+    "strict": []
+  },
+  "Q1": {
+    "cases": {
+      "color-convert": {
+        "rule": {
+          "path": [
+            0
+          ],
+          "op": "lt",
+          "ref": 238.8235294117647
+        },
+        "statement": "the return value[0] is strictly less than 238.8235294117647",
+        "gold": {
+          "yes": 1,
+          "no": 0,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 2,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "correct": [
+          "missing",
+          "conflict",
+          "left",
+          "right"
+        ]
+      },
+      "color-string": {
+        "rule": {
+          "path": [
+            3
+          ],
+          "op": "lt",
+          "ref": 0.5
+        },
+        "statement": "the return value[3] is strictly less than 0.5",
+        "gold": {
+          "yes": 1,
+          "no": 0,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 1,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "correct": [
+          "yes",
+          "missing",
+          "conflict",
+          "left",
+          "right"
+        ]
+      },
+      "d3-array": {
+        "rule": {
+          "path": [],
+          "op": "lt",
+          "ref": 2.5
+        },
+        "statement": "the return value is strictly less than 2.5",
+        "gold": {
+          "yes": 0,
+          "no": 1,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 0,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "correct": [
+          "yes",
+          "missing",
+          "conflict",
+          "left",
+          "right"
+        ]
+      },
+      "slugify": {
+        "rule": {
+          "path": [],
+          "op": "length",
+          "ref": 9
+        },
+        "statement": "the length of the return value is at most 9",
+        "gold": {
+          "yes": 0,
+          "no": 1,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 1,
+          "no": 2,
+          "missing": 1,
+          "conflict": 1,
+          "left": 0,
+          "right": 1
+        },
+        "correct": [
+          "left",
+          "right"
+        ]
+      },
+      "decamelize": {
+        "rule": {
+          "path": [],
+          "op": "length",
+          "ref": 12
+        },
+        "statement": "the length of the return value is at most 12",
+        "gold": {
+          "yes": 0,
+          "no": 1,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 0,
+          "no": 2,
+          "missing": 0,
+          "conflict": 0,
+          "left": 0,
+          "right": 1
+        },
+        "correct": [
+          "yes",
+          "left",
+          "right"
+        ]
+      },
+      "humanize-string": {
+        "rule": {
+          "path": [],
+          "op": "char",
+          "ref": [
+            1,
+            "S"
+          ]
+        },
+        "statement": "the character at zero-based index 1 of the return value equals \"S\"",
+        "gold": {
+          "yes": 1,
+          "no": 0,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 0,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "correct": [
+          "missing",
+          "conflict",
+          "left",
+          "right"
+        ]
+      },
+      "indent-string": {
+        "rule": {
+          "path": [],
+          "op": "length",
+          "ref": 10
+        },
+        "statement": "the length of the return value is at most 10",
+        "gold": {
+          "yes": 0,
+          "no": 1,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 0,
+          "no": 2,
+          "missing": 0,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "correct": [
+          "yes",
+          "conflict",
+          "left",
+          "right"
+        ]
+      },
+      "pretty-ms": {
+        "rule": {
+          "path": [],
+          "op": "length",
+          "ref": 4
+        },
+        "statement": "the length of the return value is at most 4",
+        "gold": {
+          "yes": 1,
+          "no": 0,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 0,
+          "no": 2,
+          "missing": 0,
+          "conflict": 0,
+          "left": 0,
+          "right": 1
+        },
+        "correct": [
+          "left",
+          "right"
+        ]
+      },
+      "ms": {
+        "rule": {
+          "path": [],
+          "op": "kind",
+          "ref": "number"
+        },
+        "statement": "the type of the return value is number",
+        "gold": {
+          "yes": 0,
+          "no": 1,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 0,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "correct": [
+          "yes",
+          "missing",
+          "conflict",
+          "left",
+          "right"
+        ]
+      },
+      "bytes.js": {
+        "rule": {
+          "path": [],
+          "op": "lt",
+          "ref": 8.5
+        },
+        "statement": "the return value is strictly less than 8.5",
+        "gold": {
+          "yes": 0,
+          "no": 1,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 2,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "correct": [
+          "missing",
+          "conflict",
+          "left",
+          "right"
+        ]
+      }
+    },
+    "switch": [],
+    "copy": [
+      "color-convert",
+      "color-string",
+      "d3-array",
+      "slugify",
+      "decamelize",
+      "humanize-string",
+      "indent-string",
+      "pretty-ms",
+      "ms",
+      "bytes.js"
+    ],
+    "missing": [
+      "color-convert",
+      "color-string",
+      "d3-array",
+      "humanize-string",
+      "ms",
+      "bytes.js"
+    ],
+    "conflict": [
+      "color-convert",
+      "color-string",
+      "d3-array",
+      "humanize-string",
+      "indent-string",
+      "ms",
+      "bytes.js"
+    ],
+    "strict": []
+  },
+  "DS": {
+    "cases": {
+      "color-convert": {
+        "rule": {
+          "path": [
+            0
+          ],
+          "op": "lt",
+          "ref": 238.8235294117647
+        },
+        "statement": "the return value[0] is strictly less than 238.8235294117647",
+        "gold": {
+          "yes": 1,
+          "no": 0,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 2,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 2,
+          "right": 2
+        },
+        "correct": [
+          "missing",
+          "conflict"
+        ]
+      },
+      "color-string": {
+        "rule": {
+          "path": [
+            3
+          ],
+          "op": "lt",
+          "ref": 0.5
+        },
+        "statement": "the return value[3] is strictly less than 0.5",
+        "gold": {
+          "yes": 1,
+          "no": 0,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 2,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 2,
+          "right": 2
+        },
+        "correct": [
+          "missing",
+          "conflict"
+        ]
+      },
+      "d3-array": {
+        "rule": {
+          "path": [],
+          "op": "lt",
+          "ref": 2.5
+        },
+        "statement": "the return value is strictly less than 2.5",
+        "gold": {
+          "yes": 0,
+          "no": 1,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 2,
+          "no": 0,
+          "missing": 2,
+          "conflict": 0,
+          "left": 2,
+          "right": 2
+        },
+        "correct": [
+          "missing"
+        ]
+      },
+      "slugify": {
+        "rule": {
+          "path": [],
+          "op": "length",
+          "ref": 9
+        },
+        "statement": "the length of the return value is at most 9",
+        "gold": {
+          "yes": 0,
+          "no": 1,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 2,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 2,
+          "right": 2
+        },
+        "correct": [
+          "missing",
+          "conflict"
+        ]
+      },
+      "decamelize": {
+        "rule": {
+          "path": [],
+          "op": "length",
+          "ref": 12
+        },
+        "statement": "the length of the return value is at most 12",
+        "gold": {
+          "yes": 0,
+          "no": 1,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 2,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 2,
+          "right": 2
+        },
+        "correct": [
+          "missing",
+          "conflict"
+        ]
+      },
+      "humanize-string": {
+        "rule": {
+          "path": [],
+          "op": "char",
+          "ref": [
+            1,
+            "S"
+          ]
+        },
+        "statement": "the character at zero-based index 1 of the return value equals \"S\"",
+        "gold": {
+          "yes": 1,
+          "no": 0,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 2,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 2,
+          "right": 2
+        },
+        "correct": [
+          "missing",
+          "conflict"
+        ]
+      },
+      "indent-string": {
+        "rule": {
+          "path": [],
+          "op": "length",
+          "ref": 10
+        },
+        "statement": "the length of the return value is at most 10",
+        "gold": {
+          "yes": 0,
+          "no": 1,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 2,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 2,
+          "right": 2
+        },
+        "correct": [
+          "missing",
+          "conflict"
+        ]
+      },
+      "pretty-ms": {
+        "rule": {
+          "path": [],
+          "op": "length",
+          "ref": 4
+        },
+        "statement": "the length of the return value is at most 4",
+        "gold": {
+          "yes": 1,
+          "no": 0,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 2,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 2,
+          "right": 2
+        },
+        "correct": [
+          "missing",
+          "conflict"
+        ]
+      },
+      "ms": {
+        "rule": {
+          "path": [],
+          "op": "kind",
+          "ref": "number"
+        },
+        "statement": "the type of the return value is number",
+        "gold": {
+          "yes": 0,
+          "no": 1,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 2,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 2
+        },
+        "correct": [
+          "missing",
+          "conflict",
+          "left"
+        ]
+      },
+      "bytes.js": {
+        "rule": {
+          "path": [],
+          "op": "lt",
+          "ref": 8.5
+        },
+        "statement": "the return value is strictly less than 8.5",
+        "gold": {
+          "yes": 0,
+          "no": 1,
+          "missing": 2,
+          "conflict": 2,
+          "left": 0,
+          "right": 1
+        },
+        "pred": {
+          "yes": 2,
+          "no": 2,
+          "missing": 2,
+          "conflict": 2,
+          "left": 2,
+          "right": 2
+        },
+        "correct": [
+          "missing",
+          "conflict"
+        ]
+      }
+    },
+    "switch": [],
+    "copy": [],
+    "missing": [
+      "color-convert",
+      "color-string",
+      "d3-array",
+      "slugify",
+      "decamelize",
+      "humanize-string",
+      "indent-string",
+      "pretty-ms",
+      "ms",
+      "bytes.js"
+    ],
+    "conflict": [
+      "color-convert",
+      "color-string",
+      "slugify",
+      "decamelize",
+      "humanize-string",
+      "indent-string",
+      "pretty-ms",
+      "ms",
+      "bytes.js"
+    ],
+    "strict": []
+  }
+}
