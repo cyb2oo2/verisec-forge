@@ -1,0 +1,9 @@
+# Screening review
+
+No change to the project list after this boundary. Of 84 repositories in the convenience frame, 78 Git fetches succeeded. A machine scan found 326 input candidates across 47 repositories with an ordinary literal check and a single changed source file. It used change size, filenames, title flags and syntactic features of later tests. A change need not be a defect. The candidate index keeps only input expressions, source coordinates and a commitment to the actual assertion. Old checks and documents were available. Future values and patches were withheld from the annotator.
+
+Selected 13 projects under 8 owners. Ten main and three confirmation under three separate owners. Prefer small changes, observable deterministic behavior, manageable direct test files and limited dependencies. This is purposive selection, not a random draw. Excluded overlapping input examples such as the pre-existing 1001 binary bytes, 1h30, Infinity string, empty title and an exact-width line break. Excluded stateful/harness-heavy interfaces and some libraries with no direct old call. No claim that all remaining candidates are ineligible. JS names are checked against previously used projects, not a pretraining corpus.
+
+For format use the old ~e formatter from the lexical scope of the inserted test. If the future test binds a different format, disqualify it. For all projects verify the actual later test and confirm execution before granting credit. Do not impute an answer when the driver cannot reproduce that test. Use the same query to measure decisions even when a change is a specification clarification, reporting sensitivity separately.
+
+Review 5/10. Source-level project isolation and explicit attrition are useful. Inputs are localized by later tests. Convenience selection and related library authors limit external validity.
