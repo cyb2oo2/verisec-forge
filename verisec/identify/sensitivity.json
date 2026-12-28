@@ -1,0 +1,313 @@
+{
+  "trials": {
+    "color-convert/0": {
+      "lengths": [
+        25,
+        22
+      ],
+      "guess": 0,
+      "outcome": "match"
+    },
+    "color-convert/1": {
+      "lengths": [
+        9,
+        9
+      ],
+      "guess": 2,
+      "outcome": "abstain"
+    },
+    "color-convert/2": {
+      "lengths": [
+        2,
+        2
+      ],
+      "guess": 2,
+      "outcome": "abstain"
+    },
+    "color-convert/3": {
+      "lengths": [
+        2,
+        2
+      ],
+      "guess": 2,
+      "outcome": "abstain"
+    },
+    "color-convert/4": {
+      "lengths": [
+        2,
+        2
+      ],
+      "guess": 2,
+      "outcome": "abstain"
+    },
+    "decamelize/0": {
+      "lengths": [
+        12,
+        5
+      ],
+      "guess": 0,
+      "outcome": "match"
+    },
+    "decamelize/1": {
+      "lengths": [
+        2,
+        2
+      ],
+      "guess": 2,
+      "outcome": "abstain"
+    },
+    "decamelize/2": {
+      "lengths": [
+        2,
+        1
+      ],
+      "guess": 0,
+      "outcome": "match"
+    },
+    "decamelize/3": {
+      "lengths": [
+        2,
+        2
+      ],
+      "guess": 2,
+      "outcome": "abstain"
+    },
+    "decamelize/4": {
+      "lengths": [
+        1,
+        1
+      ],
+      "guess": 2,
+      "outcome": "abstain"
+    },
+    "indent-string/0": {
+      "lengths": [
+        10,
+        5
+      ],
+      "guess": 0,
+      "outcome": "match"
+    },
+    "indent-string/1": {
+      "lengths": [
+        2,
+        3
+      ],
+      "guess": 1,
+      "outcome": "match"
+    },
+    "indent-string/2": {
+      "lengths": [
+        3,
+        2
+      ],
+      "guess": 0,
+      "outcome": "match"
+    },
+    "indent-string/3": {
+      "lengths": [
+        3,
+        4
+      ],
+      "guess": 1,
+      "outcome": "match"
+    },
+    "indent-string/4": {
+      "lengths": [
+        3,
+        2
+      ],
+      "guess": 0,
+      "outcome": "match"
+    },
+    "pretty-ms/0": {
+      "lengths": [
+        4,
+        4
+      ],
+      "guess": 2,
+      "outcome": "abstain"
+    },
+    "pretty-ms/1": {
+      "lengths": [
+        4,
+        4
+      ],
+      "guess": 2,
+      "outcome": "abstain"
+    },
+    "pretty-ms/2": {
+      "lengths": [
+        4,
+        4
+      ],
+      "guess": 2,
+      "outcome": "abstain"
+    },
+    "pretty-ms/3": {
+      "lengths": [
+        4,
+        4
+      ],
+      "guess": 2,
+      "outcome": "abstain"
+    },
+    "pretty-ms/4": {
+      "lengths": [
+        4,
+        4
+      ],
+      "guess": 2,
+      "outcome": "abstain"
+    }
+  },
+  "groups": {
+    "same": {
+      "match": 3,
+      "abstain": 1
+    },
+    "fresh": {
+      "abstain": 11,
+      "match": 5
+    }
+  },
+  "any_one": {
+    "Q7": {
+      "lex": {
+        "sufficient": [
+          "decamelize",
+          "indent-string",
+          "pretty-ms"
+        ],
+        "grounded": []
+      },
+      "model": {
+        "sufficient": [
+          "decamelize",
+          "indent-string",
+          "pretty-ms"
+        ],
+        "grounded": []
+      },
+      "mix": {
+        "sufficient": [
+          "decamelize",
+          "indent-string",
+          "pretty-ms"
+        ],
+        "grounded": []
+      },
+      "best": {
+        "sufficient": [
+          "decamelize",
+          "indent-string",
+          "pretty-ms"
+        ],
+        "grounded": [
+          "indent-string"
+        ]
+      },
+      "drop": {
+        "sufficient": [
+          "decamelize",
+          "indent-string",
+          "pretty-ms"
+        ],
+        "grounded": [
+          "decamelize",
+          "indent-string"
+        ]
+      }
+    },
+    "Q1": {
+      "lex": {
+        "sufficient": [
+          "decamelize",
+          "indent-string",
+          "pretty-ms"
+        ],
+        "grounded": []
+      },
+      "model": {
+        "sufficient": [
+          "decamelize"
+        ],
+        "grounded": []
+      },
+      "mix": {
+        "sufficient": [
+          "decamelize",
+          "indent-string",
+          "pretty-ms"
+        ],
+        "grounded": []
+      },
+      "best": {
+        "sufficient": [
+          "decamelize",
+          "indent-string",
+          "pretty-ms"
+        ],
+        "grounded": [
+          "decamelize"
+        ]
+      },
+      "drop": {
+        "sufficient": [
+          "decamelize",
+          "indent-string",
+          "pretty-ms"
+        ],
+        "grounded": [
+          "decamelize",
+          "indent-string"
+        ]
+      }
+    },
+    "DS": {
+      "lex": {
+        "sufficient": [
+          "decamelize",
+          "indent-string",
+          "pretty-ms"
+        ],
+        "grounded": []
+      },
+      "model": {
+        "sufficient": [],
+        "grounded": []
+      },
+      "mix": {
+        "sufficient": [
+          "decamelize",
+          "indent-string",
+          "pretty-ms"
+        ],
+        "grounded": []
+      },
+      "best": {
+        "sufficient": [
+          "decamelize",
+          "indent-string",
+          "pretty-ms"
+        ],
+        "grounded": []
+      },
+      "drop": {
+        "sufficient": [
+          "decamelize",
+          "indent-string",
+          "pretty-ms"
+        ],
+        "grounded": []
+      }
+    }
+  },
+  "residual": {
+    "Q7": [
+      "decamelize/1"
+    ],
+    "Q1": [],
+    "DS": []
+  }
+}

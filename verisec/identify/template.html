@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>verisec · 哪条证据能排除一种实现？</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f2;color:#182c37;font:16px/1.62 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1090px;margin:auto;padding:36px 20px}header,.pair,.bar{display:flex;flex-wrap:wrap;align-items:center;gap:13px}
+header{justify-content:space-between;border-bottom:1px solid #b9c9c6;padding-bottom:14px}
+header b{font:700 24px monospace}header span,.meta{font-size:13px;color:#455d66}
+h1{font-size:clamp(25px,4vw,34px);margin:25px 0 6px;line-height:1.35}h2{font-size:19px;margin:0 0 12px}p{margin:10px 0}
+a{color:#09675e;text-underline-offset:3px}select,button{font:inherit;background:white;border:1px solid #9eb0af;color:#163343;border-radius:6px;padding:7px 11px;max-width:100%;cursor:pointer}button:hover{border-color:#12726a}
+.bar{margin:20px 0}.pair{align-items:stretch;margin:15px 0}.pair>*{flex:1 1 315px;min-width:0}
+section,article{padding:20px;background:white;border-radius:10px;border:1px solid #d1dcd8;overflow-wrap:anywhere}
+article{border-top:4px solid #168170}article.out{background:#fff3ef;border-top-color:#b5442b}
+pre,code{font:15px/1.5 ui-monospace,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+pre{background:#142d3b;color:#ecfff8;border-radius:8px;padding:16px;margin:0}label{display:block}
+input{accent-color:#0a7b6a;width:17px;height:17px;vertical-align:-3px;margin-right:8px}
+fieldset{border:1px solid #d9e1df;margin:12px 0;padding:10px 12px;min-width:0}legend{color:#50656b;font-size:14px}
+#verdict{font-weight:bold;font-size:18px;color:#086154}.answer{font-weight:bold;color:#9b431f}
+summary{cursor:pointer}footer{margin-top:16px;font-size:14px;color:#445965}
+[hidden]{display:none!important}@media(max-width:650px){main{padding:18px 12px}section,article{padding:14px}.pair>*{flex-basis:100%}}
+</style>
+<main>
+<header><b>verisec</b><span>行为契约研究　/　13 个历史项目　/　离线回放</span></header>
+<h1>哪条证据能排除一种实现？</h1>
+<p>选中旧材料，观察两版实现是否都满足登记的约束。撤去一条，再看结论能否成立。</p>
+<div class="bar"><select id="pick" aria-label="项目"></select><select id="tier" aria-label="证据范围">
+<option value="tests">仅旧断言</option><option value="explicit" selected>加入直接约束</option><option value="extended">再加入外推假设</option></select>
+<span id="unit" class="meta"></span></div>
+<pre id="call"></pre>
+<div class="pair">
+<article id="left"><a id="base">旧实现 ↗</a><p><code id="old"></code></p><b id="oldstate"></b></article>
+<article><a id="after">变更后实现 ↗</a><p><code id="new"></code></p><b id="newstate"></b></article>
+</div>
+<section><div id="verdict" aria-live="polite"></div><p id="note"></p><a id="test">查看后加断言 ↗</a>　<span class="meta">仅用于事后核验</span></section>
+<div class="pair" id="body">
+<section><h2>01　改变可用证据</h2><p class="meta">按预先登记的规则，每组至少需要一条。短链接指向修复前的原文。</p>
+<div class="bar"><button id="minimal">每组选第一条</button><button id="clear">全部撤去</button></div>
+<div id="sources"></div><p id="claim"></p><span id="minimum" class="meta"></span></section>
+<section><h2>02　核对模型决策</h2>
+<p class="meta">下方是冻结的原始答卷。左侧勾选只改变约束检查，不会重新调用模型。</p>
+<div class="bar"><select id="model" aria-label="模型"><option value="Q7">Qwen 7B</option><option value="Q1">Qwen 1.5B</option><option value="DS">DeepSeek 1.3B</option></select>
+<select id="view" aria-label="检索条件"><option value="lex">词法检索</option><option value="model">模型重排</option><option value="mix">混合</option><option value="best">指定材料</option><option value="drop">撤掉末条</option><option value="none">无材料</option><option value="mismatch">错配项目</option></select></div>
+<p id="answer" class="answer"></p><p id="seen"></p><button id="mirror">按本次检索勾选</button><p id="route"></p>
+<hr><h2>03　还可以追问什么？</h2>
+<code id="question"></code><p id="responses"></p><p class="meta">一个能区分两个返回值的是非题。它来自两个候选值，不能代替真实需求。只有可信的外部回答才有裁决力。</p>
+</section></div>
+<footer>证据范围仅限已编码的历史材料和两套真实实现。只看输入和输出差异无法确定谁正确。项目按已知触发输入选取，模型不知道版本身份。外部链接需要联网。</footer>
+</main>
+<script>
+const data=__DATA__;
+const $=id=>document.getElementById(id), put=(id,s)=>$(id).textContent=s, get=()=>data[$("pick").value];
+const checks=()=>Array.from(document.querySelectorAll("#sources input"));
+const label={repair:"历史修复",extension:"可能扩展",no_contrast:"无差异"};
+const names={old:"选择旧值",new:"选择新值",defer:"证据不足，拒判"};
+const routes={reader:"给足了登记证据，但没有选对",retrieval_recoverable:"检索缺证据，指定材料后答对",joint_unresolved:"检索缺证据，指定材料后仍未答对",underdetermined:"已登记的直接约束不能区分",grounded:"有证据且答对"};
+function recompute(){
+ const d=get(),t=$("tier").value,ids=checks().filter(c=>c.checked).map(c=>c.value);
+ const active=d.rule && d.rule.needs.every(g=>g.some(i=>ids.includes(i)));
+ const n=d.levels?.[t],one=!!(active && n);
+ $("left").classList.toggle("out",one);
+ put("oldstate",one?"被约束排除":"保留");put("newstate","保留");
+ put("verdict",!d.rule?"本次调用两版返回相同，退出主评测":one?"仅剩一种实现":"两种实现均可保留");
+ put("minimum",n?"该层全部材料中，最少需要 "+n+" 条。":"该层用尽登记材料也无法区分。");
+}
+function choose(ids){checks().forEach(c=>c.checked=ids.includes(c.value));recompute()}
+function response(){
+ const d=get();if(!d.models)return;
+ const m=d.models[$("model").value][$("view").value];
+ put("answer",names[m.answer]+" · 6 种顺序中 "+m.agree+" 次支持聚合结果");
+ put("seen","所见材料　"+m.owner+" / "+(m.ids.join(" + ")||"无"));
+ put("route",routes[m.route]?"按直接约束归因　"+routes[m.route]:"辅助条件，仅用于对照。");
+ $("mirror").onclick=()=>choose(m.owner===$("pick").value?m.ids:[]);
+}
+function render(){
+ const d=get();put("unit",label[d.kind]+" · 每版通过 "+d.n+" 次旧检查");
+ put("call",d.call);["base","after","test"].forEach(key=>$(key).href=d[key]);
+ ["old","new"].forEach((key,i)=>put(key,JSON.stringify(d.values[i])));
+ put("note",d.note);$("body").hidden=!d.rule;$("sources").replaceChildren();
+ if(!d.rule){recompute();return}
+ d.rule.needs.forEach((g,j)=>{
+  const f=document.createElement("fieldset"),l=document.createElement("legend");l.textContent="第 "+(j+1)+" 组";f.append(l);
+  g.forEach(i=>{const r=document.createElement("label"),b=document.createElement("input"),a=document.createElement("a");
+   b.type="checkbox";b.value=i;b.onchange=recompute;b.setAttribute("aria-label",i);a.href=d.links[i];a.textContent=i+" ↗";r.append(b,a);f.append(r)});
+  $("sources").append(f)
+ });
+ put("claim",d.rule.claim);put("question",d.question+"?");
+ put("responses","旧值　"+d.answers.before+"　/　新值　"+d.answers.after);
+ $("minimal").onclick=()=>choose(d.rule.needs.map(g=>g[0]));$("minimal").click();response();
+}
+Object.keys(data).forEach(k=>$("pick").add(new Option(k,k)));$("pick").value="indent-string";
+$("clear").onclick=()=>choose([]);$("pick").onchange=render;$("tier").onchange=recompute;
+$("model").onchange=$("view").onchange=response;render();
+</script>
+</html>
