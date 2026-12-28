@@ -1,0 +1,80 @@
+{
+  "color-convert": {
+    "kind": "repair",
+    "note": "Upstream corrects HCG hue rotation. Both results have three channels.",
+    "subject_digest": "eb00fb1490de4f7bf5f932352dbe869bc479d33514b468df2f6f3ddad7a5625f",
+    "line": 128
+  },
+  "color-string": {
+    "kind": "repair",
+    "note": "An explicit zero alpha was turned into full opacity. Endpoint generalization is a separate assumption.",
+    "subject_digest": "84bc28104523ed44e48908f89e813d05f4588d7db4ca9eef83793984824177f5",
+    "line": 19
+  },
+  "d3-array": {
+    "kind": "repair",
+    "note": "Upstream fixes counting non-numeric inputs. Old numeric examples do not pin string coercion.",
+    "subject_digest": "4a8c37ac8c5aed6fa82ad25e93f3fa0e3bc6a85c9c270d253b5e6a4419fbd788",
+    "line": 17
+  },
+  "d3-format": {
+    "kind": "no_contrast",
+    "note": "The selected ~e case agrees. Other later assertions use an explicit precision. No replacement.",
+    "subject_digest": "94627e0084d6ad5a0dce2733dfb03aa4c698999882211455a5fc3364e8925cd9",
+    "line": 30
+  },
+  "dedent": {
+    "kind": "no_contrast",
+    "note": "The plain function call agrees. Later tests also cover tagged templates, a different calling mode.",
+    "subject_digest": "0e5684703eec4c3b03913ce86664af0e6841512adced2f2f0a55d3b37d135ed6",
+    "line": 306
+  },
+  "to-no-case": {
+    "kind": "no_contrast",
+    "note": "Selected mixed case already passes. A different added input fails. No substitution.",
+    "subject_digest": "b2936d4c1e6b2e9ff4a824d2edb0f8bf63bd369764bf75208c1eb0c89e5af100",
+    "line": 81
+  },
+  "slugify": {
+    "kind": "extension",
+    "note": "Allowing a blank replacement can be an option extension. Keep paired result and exclude it from strict repairs.",
+    "subject_digest": "1399691697527f91b804718de778091bac39911560a5a5c60022548ccc355fd8",
+    "line": 50
+  },
+  "decamelize": {
+    "kind": "repair",
+    "note": "Upstream fixes a custom separator interpreted as replacement syntax.",
+    "subject_digest": "9a3affc10a084d5878e39d10050d0a03a4982623325ffca1968b1091a65cacc6",
+    "line": 47
+  },
+  "humanize-string": {
+    "kind": "repair",
+    "note": "Upstream corrects capitalization after multi-character expansion. Desired case of the expansion is not stated in old tests.",
+    "subject_digest": "43497baaa993b5613ab69388c30f334584fca25ac933af4ee51dad676ef71fa8",
+    "line": 118
+  },
+  "indent-string": {
+    "kind": "repair",
+    "note": "The new test requires preservation of an existing CRLF with the empty-line option enabled.",
+    "subject_digest": "e20f428afec9dd5681f5e08f899ce9e03d17d5776da32f0bfee1e2b3c802a5ae",
+    "line": 110
+  },
+  "pretty-ms": {
+    "kind": "repair",
+    "note": "The fix corrects colon formatting below one second when no decimal places are requested.",
+    "subject_digest": "baf0c045e4ecad8e4b9ac2b89882cfbba2bb30fac7ba151060e3be9ed7fd5f32",
+    "line": 250
+  },
+  "ms": {
+    "kind": "repair",
+    "note": "Negative decimal hours were accepted at smaller magnitudes. Normal JS undefined is retained, with separate sensitivity.",
+    "subject_digest": "1f0d5e1be7c21441983ecc6fed873e51366fa3bf9fab68f0e089c60f57cd939a",
+    "line": 74
+  },
+  "bytes.js": {
+    "kind": "repair",
+    "note": "Upstream labels the hexadecimal-looking byte string as a parsing fix. The selected radix remains a policy choice.",
+    "subject_digest": "0d4f1e366c107d7c3aa307367d50030ac2cd0ec98a8198b8357195c0e01fa90e",
+    "line": 76
+  }
+}
