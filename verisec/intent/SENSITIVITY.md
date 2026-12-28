@@ -1,0 +1,5 @@
+# Additional diagnostic frozen after seeing primary output failures
+
+All original attempts and their primary status stand. With only 9, 2 and 0 parsed full-view answers, a measurement floor is plausible. Before opening any repair, test or output, add a separate 7B diagnostic. Give just one original span at a time. Supply its source externally and prefill the Python assert keyword. Keep only the first line of each completion. Accept an expression over all valid calls, optionally restricting its domain via a conditional expression with a True fallback. No retries, outcome feedback, manual correction or pooling with the primary run. One proposal per available span. Use the same interpreter. Blindly audit each parsed rule before unsealing outcomes.
+
+Report any single paired witness, then require that the very same rule is grounded, has at least one stable control, and alerts on no stable control. Also report the OR across all raw rules for false alarms. This gives extra opportunities, different instructions and extra inference. Treat the result as an exploratory diagnostic, never an unbiased estimate of a better system. No selection using future material.
