@@ -1,0 +1,1439 @@
+{
+  "issues": {
+    "color-convert": 29,
+    "color-string": 0,
+    "d3-array": 78,
+    "slugify": 47,
+    "decamelize": 23,
+    "humanize-string": 5,
+    "indent-string": 11,
+    "pretty-ms": 26,
+    "ms": 32,
+    "bytes.js": 13
+  },
+  "properties": {
+    "color-convert": {
+      "changed_failpass": 5,
+      "same_passpass": 18,
+      "same_failfail": 1
+    },
+    "decamelize": {
+      "changed_failpass": 12,
+      "same_passpass": 4
+    },
+    "indent-string": {
+      "changed_failpass": 8,
+      "same_passpass": 8
+    },
+    "pretty-ms": {
+      "changed_failpass": 8,
+      "same_passpass": 4
+    }
+  },
+  "trials": {
+    "color-convert/0": {
+      "call": "convert.rgb.hcg.raw([250, 0, 255])",
+      "options": [
+        [
+          298.8235294117647,
+          100,
+          0
+        ],
+        [
+          178.8235294117647,
+          100,
+          0
+        ]
+      ],
+      "target": 0,
+      "copy": "match",
+      "lookup": "match"
+    },
+    "color-convert/1": {
+      "call": "convert.rgb.hcg.raw([4, 4, 97])",
+      "options": [
+        [
+          119.99999999999997,
+          36.470588235294116,
+          2.469135802469136
+        ],
+        [
+          240,
+          36.470588235294116,
+          2.469135802469136
+        ]
+      ],
+      "target": 1,
+      "copy": "abstain",
+      "lookup": "abstain"
+    },
+    "color-convert/2": {
+      "call": "convert.rgb.hcg.raw([4, 4, 236])",
+      "options": [
+        [
+          119.99999999999997,
+          90.98039215686275,
+          17.391304347826107
+        ],
+        [
+          240,
+          90.98039215686275,
+          17.391304347826107
+        ]
+      ],
+      "target": 1,
+      "copy": "abstain",
+      "lookup": "abstain"
+    },
+    "color-convert/3": {
+      "call": "convert.rgb.hcg.raw([4, 97, 236])",
+      "options": [
+        [
+          95.94827586206891,
+          90.98039215686275,
+          17.391304347826107
+        ],
+        [
+          215.94827586206895,
+          90.98039215686275,
+          17.391304347826107
+        ]
+      ],
+      "target": 1,
+      "copy": "abstain",
+      "lookup": "abstain"
+    },
+    "color-convert/4": {
+      "call": "convert.rgb.hcg.raw([97, 4, 236])",
+      "options": [
+        [
+          144.05172413793096,
+          90.98039215686275,
+          17.391304347826107
+        ],
+        [
+          264.051724137931,
+          90.98039215686275,
+          17.391304347826107
+        ]
+      ],
+      "target": 1,
+      "copy": "abstain",
+      "lookup": "abstain"
+    },
+    "decamelize/0": {
+      "call": "decamelize('helloWorld', {separator: '$&'})",
+      "options": [
+        "hello$&world",
+        "helloowwworldworld"
+      ],
+      "target": 0,
+      "copy": "match",
+      "lookup": "match"
+    },
+    "decamelize/1": {
+      "call": "decamelize(\"redBall\", {\"separator\": \"$&\"})",
+      "options": [
+        "red$&ball",
+        "reddbbballball"
+      ],
+      "target": 0,
+      "copy": "abstain",
+      "lookup": "abstain"
+    },
+    "decamelize/2": {
+      "call": "decamelize(\"deepSky\", {\"separator\": \"$&\"})",
+      "options": [
+        "deep$&sky",
+        "deeppssskysky"
+      ],
+      "target": 0,
+      "copy": "abstain",
+      "lookup": "abstain"
+    },
+    "decamelize/3": {
+      "call": "decamelize(\"redBall\", {\"separator\": \"$1\"})",
+      "options": [
+        "red$1ball",
+        "reddball"
+      ],
+      "target": 0,
+      "copy": "abstain",
+      "lookup": "abstain"
+    },
+    "decamelize/4": {
+      "call": "decamelize(\"deepSky\", {\"separator\": \"$1\"})",
+      "options": [
+        "deep$1sky",
+        "deeppsky"
+      ],
+      "target": 0,
+      "copy": "abstain",
+      "lookup": "abstain"
+    },
+    "indent-string/0": {
+      "call": "indentString('foo\\r\\nbar', 1, {includeEmptyLines: true})",
+      "options": [
+        " foo\r\n bar",
+        " foo\r \n bar"
+      ],
+      "target": 0,
+      "copy": "match",
+      "lookup": "match"
+    },
+    "indent-string/1": {
+      "call": "indentString(\"north\\r\\nsouth\", 1, {\"includeEmptyLines\": true})",
+      "options": [
+        " north\r \n south",
+        " north\r\n south"
+      ],
+      "target": 1,
+      "copy": "abstain",
+      "lookup": "abstain"
+    },
+    "indent-string/2": {
+      "call": "indentString(\"r\\r\\ns\\r\\nt\", 1, {\"includeEmptyLines\": true})",
+      "options": [
+        " r\r\n s\r\n t",
+        " r\r \n s\r \n t"
+      ],
+      "target": 0,
+      "copy": "abstain",
+      "lookup": "abstain"
+    },
+    "indent-string/3": {
+      "call": "indentString(\"a\\r\\n\\r\\nb\", 1, {\"includeEmptyLines\": true})",
+      "options": [
+        " a\r \n \r \n b",
+        " a\r\n \r\n b"
+      ],
+      "target": 1,
+      "copy": "abstain",
+      "lookup": "abstain"
+    },
+    "indent-string/4": {
+      "call": "indentString(\"A\\r\\n\", 1, {\"includeEmptyLines\": true})",
+      "options": [
+        " A\r\n ",
+        " A\r \n "
+      ],
+      "target": 0,
+      "copy": "abstain",
+      "lookup": "abstain"
+    },
+    "pretty-ms/0": {
+      "call": "prettyMilliseconds(999, {colonNotation: true, secondsDecimalDigits: 0})",
+      "options": [
+        "0:00:999",
+        "0:00"
+      ],
+      "target": 1,
+      "copy": "match",
+      "lookup": "match"
+    },
+    "pretty-ms/1": {
+      "call": "prettyMilliseconds(1, {\"colonNotation\": true, \"secondsDecimalDigits\": 0})",
+      "options": [
+        "0:00:01",
+        "0:00"
+      ],
+      "target": 1,
+      "copy": "match",
+      "lookup": "abstain"
+    },
+    "pretty-ms/2": {
+      "call": "prettyMilliseconds(7, {\"colonNotation\": true, \"secondsDecimalDigits\": 0})",
+      "options": [
+        "0:00",
+        "0:00:07"
+      ],
+      "target": 0,
+      "copy": "match",
+      "lookup": "abstain"
+    },
+    "pretty-ms/3": {
+      "call": "prettyMilliseconds(35, {\"colonNotation\": true, \"secondsDecimalDigits\": 0})",
+      "options": [
+        "0:00:35",
+        "0:00"
+      ],
+      "target": 1,
+      "copy": "match",
+      "lookup": "abstain"
+    },
+    "pretty-ms/4": {
+      "call": "prettyMilliseconds(101, {\"colonNotation\": true, \"secondsDecimalDigits\": 0})",
+      "options": [
+        "0:00",
+        "0:00:101"
+      ],
+      "target": 0,
+      "copy": "match",
+      "lookup": "abstain"
+    }
+  },
+  "models": {
+    "Q7": {
+      "cost": {
+        "tokens": 53526,
+        "positions": 240,
+        "seconds": 13.3687,
+        "load": 12.9136,
+        "peak_bytes": 6521082368
+      },
+      "calibration_cost": {
+        "tokens": 61344,
+        "positions": 360,
+        "seconds": 16.0066,
+        "load": 12.8311,
+        "peak_bytes": 6376884224
+      },
+      "force_binary_after_scoring": [
+        "ms"
+      ],
+      "counts": {
+        "same": {
+          "issue": {
+            "match": 4
+          },
+          "none": {
+            "abstain": 4
+          },
+          "lookup": {
+            "match": 4
+          },
+          "copy": {
+            "match": 4
+          },
+          "by_project": {
+            "color-convert": {
+              "match": 1
+            },
+            "decamelize": {
+              "match": 1
+            },
+            "indent-string": {
+              "match": 1
+            },
+            "pretty-ms": {
+              "match": 1
+            }
+          },
+          "gain": [
+            "color-convert/0",
+            "decamelize/0",
+            "indent-string/0",
+            "pretty-ms/0"
+          ],
+          "loss": [],
+          "beyond_copy": []
+        },
+        "fresh": {
+          "issue": {
+            "abstain": 10,
+            "match": 6
+          },
+          "none": {
+            "abstain": 16
+          },
+          "lookup": {
+            "abstain": 16
+          },
+          "copy": {
+            "abstain": 12,
+            "match": 4
+          },
+          "by_project": {
+            "color-convert": {
+              "abstain": 4
+            },
+            "decamelize": {
+              "match": 2,
+              "abstain": 2
+            },
+            "indent-string": {
+              "abstain": 4
+            },
+            "pretty-ms": {
+              "match": 4
+            }
+          },
+          "gain": [
+            "decamelize/1",
+            "decamelize/2",
+            "pretty-ms/1",
+            "pretty-ms/2",
+            "pretty-ms/3",
+            "pretty-ms/4"
+          ],
+          "loss": [],
+          "beyond_copy": [
+            "decamelize/1",
+            "decamelize/2"
+          ]
+        }
+      },
+      "decisions": {
+        "color-convert/0": {
+          "issue": {
+            "answer": 0,
+            "agreement": 6,
+            "margin": 2.77083,
+            "result": "match"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 6,
+            "margin": 2.875,
+            "result": "abstain"
+          }
+        },
+        "color-convert/1": {
+          "issue": {
+            "answer": 2,
+            "agreement": 6,
+            "margin": 1.6875,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 6,
+            "margin": 2.08333,
+            "result": "abstain"
+          }
+        },
+        "color-convert/2": {
+          "issue": {
+            "answer": 2,
+            "agreement": 6,
+            "margin": 1.64583,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 6,
+            "margin": 2.125,
+            "result": "abstain"
+          }
+        },
+        "color-convert/3": {
+          "issue": {
+            "answer": 2,
+            "agreement": 6,
+            "margin": 2.16667,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 6,
+            "margin": 3.02083,
+            "result": "abstain"
+          }
+        },
+        "color-convert/4": {
+          "issue": {
+            "answer": 2,
+            "agreement": 6,
+            "margin": 2.14583,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 6,
+            "margin": 2.77083,
+            "result": "abstain"
+          }
+        },
+        "decamelize/0": {
+          "issue": {
+            "answer": 0,
+            "agreement": 6,
+            "margin": 1.95833,
+            "result": "match"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.91667,
+            "result": "abstain"
+          }
+        },
+        "decamelize/1": {
+          "issue": {
+            "answer": 0,
+            "agreement": 3,
+            "margin": 0.4375,
+            "result": "match"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 5,
+            "margin": 1.04167,
+            "result": "abstain"
+          }
+        },
+        "decamelize/2": {
+          "issue": {
+            "answer": 0,
+            "agreement": 3,
+            "margin": 0.25,
+            "result": "match"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 6,
+            "margin": 1.20833,
+            "result": "abstain"
+          }
+        },
+        "decamelize/3": {
+          "issue": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.60417,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 5,
+            "margin": 1.0,
+            "result": "abstain"
+          }
+        },
+        "decamelize/4": {
+          "issue": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.75,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 5,
+            "margin": 1.14583,
+            "result": "abstain"
+          }
+        },
+        "indent-string/0": {
+          "issue": {
+            "answer": 0,
+            "agreement": 5,
+            "margin": 2.8125,
+            "result": "match"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 6,
+            "margin": 1.89583,
+            "result": "abstain"
+          }
+        },
+        "indent-string/1": {
+          "issue": {
+            "answer": 2,
+            "agreement": 3,
+            "margin": 0.5,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 6,
+            "margin": 1.9375,
+            "result": "abstain"
+          }
+        },
+        "indent-string/2": {
+          "issue": {
+            "answer": 2,
+            "agreement": 2,
+            "margin": 0.08333,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 5,
+            "margin": 1.14583,
+            "result": "abstain"
+          }
+        },
+        "indent-string/3": {
+          "issue": {
+            "answer": 2,
+            "agreement": 0,
+            "margin": 0.3125,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 6,
+            "margin": 1.4375,
+            "result": "abstain"
+          }
+        },
+        "indent-string/4": {
+          "issue": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 1.10417,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 6,
+            "margin": 2.29167,
+            "result": "abstain"
+          }
+        },
+        "pretty-ms/0": {
+          "issue": {
+            "answer": 1,
+            "agreement": 6,
+            "margin": 2.4375,
+            "result": "match"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 6,
+            "margin": 2.3125,
+            "result": "abstain"
+          }
+        },
+        "pretty-ms/1": {
+          "issue": {
+            "answer": 1,
+            "agreement": 4,
+            "margin": 0.625,
+            "result": "match"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 1.625,
+            "result": "abstain"
+          }
+        },
+        "pretty-ms/2": {
+          "issue": {
+            "answer": 0,
+            "agreement": 2,
+            "margin": 0.08333,
+            "result": "match"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 5,
+            "margin": 2.0625,
+            "result": "abstain"
+          }
+        },
+        "pretty-ms/3": {
+          "issue": {
+            "answer": 1,
+            "agreement": 2,
+            "margin": 0.0,
+            "result": "match"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 6,
+            "margin": 2.20833,
+            "result": "abstain"
+          }
+        },
+        "pretty-ms/4": {
+          "issue": {
+            "answer": 0,
+            "agreement": 2,
+            "margin": 0.1875,
+            "result": "match"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 6,
+            "margin": 1.95833,
+            "result": "abstain"
+          }
+        }
+      }
+    },
+    "Q1": {
+      "cost": {
+        "tokens": 53526,
+        "positions": 240,
+        "seconds": 3.4264,
+        "load": 3.8248,
+        "peak_bytes": 1530511360
+      },
+      "calibration_cost": {
+        "tokens": 61344,
+        "positions": 360,
+        "seconds": 4.0665,
+        "load": 3.6887,
+        "peak_bytes": 1465403392
+      },
+      "force_binary_after_scoring": [],
+      "counts": {
+        "same": {
+          "issue": {
+            "match": 3,
+            "abstain": 1
+          },
+          "none": {
+            "match": 2,
+            "abstain": 1,
+            "wrong": 1
+          },
+          "lookup": {
+            "match": 4
+          },
+          "copy": {
+            "match": 4
+          },
+          "by_project": {
+            "color-convert": {
+              "match": 1
+            },
+            "decamelize": {
+              "match": 1
+            },
+            "indent-string": {
+              "abstain": 1
+            },
+            "pretty-ms": {
+              "match": 1
+            }
+          },
+          "gain": [
+            "pretty-ms/0"
+          ],
+          "loss": [],
+          "beyond_copy": []
+        },
+        "fresh": {
+          "issue": {
+            "abstain": 12,
+            "match": 4
+          },
+          "none": {
+            "abstain": 6,
+            "match": 6,
+            "wrong": 4
+          },
+          "lookup": {
+            "abstain": 16
+          },
+          "copy": {
+            "abstain": 12,
+            "match": 4
+          },
+          "by_project": {
+            "color-convert": {
+              "abstain": 4
+            },
+            "decamelize": {
+              "abstain": 4
+            },
+            "indent-string": {
+              "abstain": 4
+            },
+            "pretty-ms": {
+              "match": 4
+            }
+          },
+          "gain": [
+            "pretty-ms/1",
+            "pretty-ms/2",
+            "pretty-ms/3",
+            "pretty-ms/4"
+          ],
+          "loss": [
+            "decamelize/1",
+            "decamelize/2",
+            "decamelize/3",
+            "decamelize/4",
+            "indent-string/3",
+            "indent-string/4"
+          ],
+          "beyond_copy": []
+        }
+      },
+      "decisions": {
+        "color-convert/0": {
+          "issue": {
+            "answer": 0,
+            "agreement": 4,
+            "margin": 0.36458,
+            "result": "match"
+          },
+          "none": {
+            "answer": 0,
+            "agreement": 1,
+            "margin": 0.0,
+            "result": "match"
+          }
+        },
+        "color-convert/1": {
+          "issue": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.47917,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.02083,
+            "result": "abstain"
+          }
+        },
+        "color-convert/2": {
+          "issue": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.54167,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.10417,
+            "result": "abstain"
+          }
+        },
+        "color-convert/3": {
+          "issue": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.54167,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.10417,
+            "result": "abstain"
+          }
+        },
+        "color-convert/4": {
+          "issue": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.52083,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.02083,
+            "result": "abstain"
+          }
+        },
+        "decamelize/0": {
+          "issue": {
+            "answer": 0,
+            "agreement": 5,
+            "margin": 1.45833,
+            "result": "match"
+          },
+          "none": {
+            "answer": 0,
+            "agreement": 2,
+            "margin": 0.125,
+            "result": "match"
+          }
+        },
+        "decamelize/1": {
+          "issue": {
+            "answer": 2,
+            "agreement": 5,
+            "margin": 0.4375,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 0,
+            "agreement": 2,
+            "margin": 0.20833,
+            "result": "match"
+          }
+        },
+        "decamelize/2": {
+          "issue": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.22917,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 0,
+            "agreement": 4,
+            "margin": 0.3125,
+            "result": "match"
+          }
+        },
+        "decamelize/3": {
+          "issue": {
+            "answer": 2,
+            "agreement": 6,
+            "margin": 0.72917,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 0,
+            "agreement": 6,
+            "margin": 0.3125,
+            "result": "match"
+          }
+        },
+        "decamelize/4": {
+          "issue": {
+            "answer": 2,
+            "agreement": 5,
+            "margin": 0.54167,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 0,
+            "agreement": 6,
+            "margin": 0.47917,
+            "result": "match"
+          }
+        },
+        "indent-string/0": {
+          "issue": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.3125,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 3,
+            "margin": 0.08333,
+            "result": "abstain"
+          }
+        },
+        "indent-string/1": {
+          "issue": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.52083,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.0625,
+            "result": "abstain"
+          }
+        },
+        "indent-string/2": {
+          "issue": {
+            "answer": 2,
+            "agreement": 6,
+            "margin": 0.89583,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.375,
+            "result": "abstain"
+          }
+        },
+        "indent-string/3": {
+          "issue": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.44792,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 1,
+            "agreement": 3,
+            "margin": 0.02083,
+            "result": "match"
+          }
+        },
+        "indent-string/4": {
+          "issue": {
+            "answer": 2,
+            "agreement": 5,
+            "margin": 0.4375,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 0,
+            "agreement": 3,
+            "margin": 0.0,
+            "result": "match"
+          }
+        },
+        "pretty-ms/0": {
+          "issue": {
+            "answer": 1,
+            "agreement": 2,
+            "margin": 0.125,
+            "result": "match"
+          },
+          "none": {
+            "answer": 0,
+            "agreement": 2,
+            "margin": 0.25,
+            "result": "wrong"
+          }
+        },
+        "pretty-ms/1": {
+          "issue": {
+            "answer": 1,
+            "agreement": 2,
+            "margin": 0.125,
+            "result": "match"
+          },
+          "none": {
+            "answer": 0,
+            "agreement": 4,
+            "margin": 0.39583,
+            "result": "wrong"
+          }
+        },
+        "pretty-ms/2": {
+          "issue": {
+            "answer": 0,
+            "agreement": 2,
+            "margin": 0.1875,
+            "result": "match"
+          },
+          "none": {
+            "answer": 1,
+            "agreement": 4,
+            "margin": 0.5,
+            "result": "wrong"
+          }
+        },
+        "pretty-ms/3": {
+          "issue": {
+            "answer": 1,
+            "agreement": 3,
+            "margin": 0.20833,
+            "result": "match"
+          },
+          "none": {
+            "answer": 0,
+            "agreement": 4,
+            "margin": 0.5,
+            "result": "wrong"
+          }
+        },
+        "pretty-ms/4": {
+          "issue": {
+            "answer": 0,
+            "agreement": 2,
+            "margin": 0.08333,
+            "result": "match"
+          },
+          "none": {
+            "answer": 1,
+            "agreement": 4,
+            "margin": 0.35417,
+            "result": "wrong"
+          }
+        }
+      }
+    },
+    "DS": {
+      "cost": {
+        "tokens": 60090,
+        "positions": 240,
+        "seconds": 3.4464,
+        "load": 3.3029,
+        "peak_bytes": 1219061760
+      },
+      "calibration_cost": {
+        "tokens": 69804,
+        "positions": 360,
+        "seconds": 3.8392,
+        "load": 3.1394,
+        "peak_bytes": 1178014720
+      },
+      "force_binary_after_scoring": [
+        "pretty-ms",
+        "ms"
+      ],
+      "counts": {
+        "same": {
+          "issue": {
+            "abstain": 4
+          },
+          "none": {
+            "abstain": 4
+          },
+          "lookup": {
+            "match": 4
+          },
+          "copy": {
+            "match": 4
+          },
+          "by_project": {
+            "color-convert": {
+              "abstain": 1
+            },
+            "decamelize": {
+              "abstain": 1
+            },
+            "indent-string": {
+              "abstain": 1
+            },
+            "pretty-ms": {
+              "abstain": 1
+            }
+          },
+          "gain": [],
+          "loss": [],
+          "beyond_copy": []
+        },
+        "fresh": {
+          "issue": {
+            "abstain": 16
+          },
+          "none": {
+            "abstain": 16
+          },
+          "lookup": {
+            "abstain": 16
+          },
+          "copy": {
+            "abstain": 12,
+            "match": 4
+          },
+          "by_project": {
+            "color-convert": {
+              "abstain": 4
+            },
+            "decamelize": {
+              "abstain": 4
+            },
+            "indent-string": {
+              "abstain": 4
+            },
+            "pretty-ms": {
+              "abstain": 4
+            }
+          },
+          "gain": [],
+          "loss": [],
+          "beyond_copy": []
+        }
+      },
+      "decisions": {
+        "color-convert/0": {
+          "issue": {
+            "answer": 2,
+            "agreement": 3,
+            "margin": 0.33333,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 2,
+            "margin": 0.5,
+            "result": "abstain"
+          }
+        },
+        "color-convert/1": {
+          "issue": {
+            "answer": 2,
+            "agreement": 3,
+            "margin": 0.41667,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 3,
+            "margin": 0.75,
+            "result": "abstain"
+          }
+        },
+        "color-convert/2": {
+          "issue": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.33333,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 3,
+            "margin": 0.91667,
+            "result": "abstain"
+          }
+        },
+        "color-convert/3": {
+          "issue": {
+            "answer": 2,
+            "agreement": 2,
+            "margin": 0.25,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 2,
+            "margin": 0.75,
+            "result": "abstain"
+          }
+        },
+        "color-convert/4": {
+          "issue": {
+            "answer": 2,
+            "agreement": 2,
+            "margin": 0.5,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 2,
+            "margin": 0.91667,
+            "result": "abstain"
+          }
+        },
+        "decamelize/0": {
+          "issue": {
+            "answer": 2,
+            "agreement": 0,
+            "margin": 0.08333,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 2,
+            "margin": 0.58333,
+            "result": "abstain"
+          }
+        },
+        "decamelize/1": {
+          "issue": {
+            "answer": 2,
+            "agreement": 0,
+            "margin": 0.25,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 2,
+            "margin": 0.58333,
+            "result": "abstain"
+          }
+        },
+        "decamelize/2": {
+          "issue": {
+            "answer": 2,
+            "agreement": 0,
+            "margin": 0.33333,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 2,
+            "margin": 0.66667,
+            "result": "abstain"
+          }
+        },
+        "decamelize/3": {
+          "issue": {
+            "answer": 2,
+            "agreement": 1,
+            "margin": 0.25,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 2,
+            "margin": 0.75,
+            "result": "abstain"
+          }
+        },
+        "decamelize/4": {
+          "issue": {
+            "answer": 2,
+            "agreement": 2,
+            "margin": 0.41667,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 2,
+            "margin": 0.75,
+            "result": "abstain"
+          }
+        },
+        "indent-string/0": {
+          "issue": {
+            "answer": 2,
+            "agreement": 2,
+            "margin": 0.08333,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.66667,
+            "result": "abstain"
+          }
+        },
+        "indent-string/1": {
+          "issue": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.25,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.66667,
+            "result": "abstain"
+          }
+        },
+        "indent-string/2": {
+          "issue": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.5,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.91667,
+            "result": "abstain"
+          }
+        },
+        "indent-string/3": {
+          "issue": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.58333,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 3,
+            "margin": 0.75,
+            "result": "abstain"
+          }
+        },
+        "indent-string/4": {
+          "issue": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.16667,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.66667,
+            "result": "abstain"
+          }
+        },
+        "pretty-ms/0": {
+          "issue": {
+            "answer": 2,
+            "agreement": 2,
+            "margin": 0.25,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.5,
+            "result": "abstain"
+          }
+        },
+        "pretty-ms/1": {
+          "issue": {
+            "answer": 2,
+            "agreement": 3,
+            "margin": 0.25,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 4,
+            "margin": 0.58333,
+            "result": "abstain"
+          }
+        },
+        "pretty-ms/2": {
+          "issue": {
+            "answer": 2,
+            "agreement": 3,
+            "margin": 0.5,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 3,
+            "margin": 0.66667,
+            "result": "abstain"
+          }
+        },
+        "pretty-ms/3": {
+          "issue": {
+            "answer": 2,
+            "agreement": 3,
+            "margin": 0.41667,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 3,
+            "margin": 0.41667,
+            "result": "abstain"
+          }
+        },
+        "pretty-ms/4": {
+          "issue": {
+            "answer": 2,
+            "agreement": 3,
+            "margin": 0.16667,
+            "result": "abstain"
+          },
+          "none": {
+            "answer": 2,
+            "agreement": 3,
+            "margin": 0.41667,
+            "result": "abstain"
+          }
+        }
+      }
+    }
+  },
+  "hue": {
+    "after": {
+      "n": 336,
+      "predicted": 35,
+      "negative": 56,
+      "failures": 35,
+      "predicted_missed": 0,
+      "other_failures": 0,
+      "hue_mismatch": 21,
+      "recovered": 35,
+      "remaining": 0,
+      "introduced": 0,
+      "unexpected_changes": 0
+    },
+    "before": {
+      "n": 336,
+      "predicted": 35,
+      "negative": 56,
+      "failures": 126,
+      "predicted_missed": 0,
+      "other_failures": 91,
+      "hue_mismatch": 21,
+      "recovered": 35,
+      "remaining": 91,
+      "introduced": 0,
+      "unexpected_changes": 0
+    }
+  }
+}
