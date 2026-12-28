@@ -1,0 +1,956 @@
+{
+  "model": "Q7",
+  "protocol": "446a199f815c28804718badab51942b846aa7ac014e6384a4cb8af0ccbd868bb",
+  "load_s": 18.272730499971658,
+  "device": "NVIDIA GeForce RTX 4070 Ti",
+  "cuda": "13.0",
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.4.0",
+    "tokenizers": "0.22.2",
+    "bitsandbytes": "0.50.0",
+    "accelerate": "1.13.0"
+  },
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "batches": [
+    {
+      "view": "full",
+      "seconds": 3.0292196000227705,
+      "padded_in": 3628,
+      "padded_out": 136
+    },
+    {
+      "view": "full",
+      "seconds": 1.8051046000327915,
+      "padded_in": 2492,
+      "padded_out": 132
+    },
+    {
+      "view": "full",
+      "seconds": 3.183067800011486,
+      "padded_in": 2832,
+      "padded_out": 268
+    },
+    {
+      "view": "full",
+      "seconds": 3.116921899956651,
+      "padded_in": 2556,
+      "padded_out": 252
+    },
+    {
+      "view": "full",
+      "seconds": 1.5414397999411449,
+      "padded_in": 3220,
+      "padded_out": 80
+    },
+    {
+      "view": "full",
+      "seconds": 1.295823899912648,
+      "padded_in": 2548,
+      "padded_out": 80
+    },
+    {
+      "view": "full",
+      "seconds": 1.317100299987942,
+      "padded_in": 2523,
+      "padded_out": 51
+    },
+    {
+      "view": "interface",
+      "seconds": 1.0068558999337256,
+      "padded_in": 1396,
+      "padded_out": 68
+    },
+    {
+      "view": "interface",
+      "seconds": 1.0015623000217602,
+      "padded_in": 1324,
+      "padded_out": 68
+    },
+    {
+      "view": "interface",
+      "seconds": 1.5566445000004023,
+      "padded_in": 1360,
+      "padded_out": 124
+    },
+    {
+      "view": "interface",
+      "seconds": 1.1072123000631109,
+      "padded_in": 1380,
+      "padded_out": 92
+    },
+    {
+      "view": "interface",
+      "seconds": 1.3455931999487802,
+      "padded_in": 1360,
+      "padded_out": 116
+    },
+    {
+      "view": "interface",
+      "seconds": 1.6052331000100821,
+      "padded_in": 1348,
+      "padded_out": 128
+    },
+    {
+      "view": "interface",
+      "seconds": 1.0862202999414876,
+      "padded_in": 1011,
+      "padded_out": 51
+    },
+    {
+      "view": "unrelated",
+      "seconds": 1.5237291000084952,
+      "padded_in": 3208,
+      "padded_out": 80
+    },
+    {
+      "view": "unrelated",
+      "seconds": 1.6095333999255672,
+      "padded_in": 2536,
+      "padded_out": 80
+    },
+    {
+      "view": "unrelated",
+      "seconds": 1.4121666999999434,
+      "padded_in": 2524,
+      "padded_out": 100
+    },
+    {
+      "view": "unrelated",
+      "seconds": 1.3089757999405265,
+      "padded_in": 3048,
+      "padded_out": 64
+    },
+    {
+      "view": "unrelated",
+      "seconds": 1.3905540000414476,
+      "padded_in": 3316,
+      "padded_out": 72
+    },
+    {
+      "view": "unrelated",
+      "seconds": 1.1993647000053898,
+      "padded_in": 3188,
+      "padded_out": 56
+    },
+    {
+      "view": "unrelated",
+      "seconds": 1.4023707000305876,
+      "padded_in": 2685,
+      "padded_out": 66
+    }
+  ],
+  "rows": [
+    {
+      "case": "darker",
+      "view": "full",
+      "batch": 0,
+      "prompt": "dc224b0a93f591fe5765b0165d2017bafc9a89d07ee1831938ee9d36caa8d5d2",
+      "input_ids": "3b40552cac8b3f1f1e6f460b298343962f7d799960cd3cb82f1dc266a150667b",
+      "tokens_in": 907,
+      "tokens_out": 23,
+      "text": "C | isinstance(r,list) and all(isinstance(i,(int,tuple)) for i in r) | ?"
+    },
+    {
+      "case": "fuzzyfinder",
+      "view": "full",
+      "batch": 0,
+      "prompt": "3ebfc3c1af99fd568f5e1947a3b64936c47b70102774e239801c17e0cf441d7d",
+      "input_ids": "71b55853b2b8a5b0481a18731f82d3eb368fade344687ce209343ec12fe0e796",
+      "tokens_in": 810,
+      "tokens_out": 34,
+      "text": "T | True | all(isinstance(r, str) for r in list(fuzzyfinder('test', ['test1', 'test2', 'test3'])))"
+    },
+    {
+      "case": "srt",
+      "view": "full",
+      "batch": 0,
+      "prompt": "546e57e48e50402bfb19ccb408710c4349ec8bbf7162f69fa765663ad15cc7d4",
+      "input_ids": "19e77d78c34fc9b0b388591baa49fe0d8b8203eeb24569d5cc65863a6a387da0",
+      "tokens_in": 534,
+      "tokens_out": 16,
+      "text": "D | isinstance(r, timedelta) | r.total_seconds() >= 0"
+    },
+    {
+      "case": "vpip",
+      "view": "full",
+      "batch": 0,
+      "prompt": "7e56bd1e1e96eafc00f344e150eb2781cb7656f96436a634ce70c0a32e27c21a",
+      "input_ids": "79fac79690aa707f4af667c93aa40d4466563a615608c5c112f65261328a5b18",
+      "tokens_in": 498,
+      "tokens_out": 8,
+      "text": "T | True | r is bool"
+    },
+    {
+      "case": "falcon",
+      "view": "full",
+      "batch": 1,
+      "prompt": "24b16f5de53fba566727f0dc0166eadaa35abf7fab83e1c99ff6239f69374e3d",
+      "input_ids": "823eb6d5eeba64f74766a4ed1cd529853a71cd26e2e60f289ae2aef9c3f132bb",
+      "tokens_in": 597,
+      "tokens_out": 9,
+      "text": "T | True | r.startswith('?')"
+    },
+    {
+      "case": "pypistats",
+      "view": "full",
+      "batch": 1,
+      "prompt": "7e32f3d5a8d9755856bb8312d7601b4225d40a84278b04f7193611db9946fa7c",
+      "input_ids": "5dcfb55029f1bb2de400518df2b7890e820d45b9c077960f413d94d8f11d2a3d",
+      "tokens_in": 456,
+      "tokens_out": 33,
+      "text": "T | True | isinstance(r, tuple) and len(r) == 2 and isinstance(r[0], str) and isinstance(r[1], str)"
+    },
+    {
+      "case": "eliottree",
+      "view": "full",
+      "batch": 1,
+      "prompt": "7b1f4273285991da06459b2c935771555568680d79ce3f9593dd7522372e0edd",
+      "input_ids": "440eaf2902bc086dd1b9d0eff3821b0c8c66cbef8ee79973b94560e789f08f28",
+      "tokens_in": 623,
+      "tokens_out": 10,
+      "text": "? | True | isinstance(r, str)"
+    },
+    {
+      "case": "magma",
+      "view": "full",
+      "batch": 1,
+      "prompt": "9beb1b7f766237f295fcf04c78fd5dd2b786fb8b129205d7912469f92fcee606",
+      "input_ids": "b4502382e627dd93286b9de6530cf33f87c01d7a0e09ffb4533d52ae878cefde",
+      "tokens_in": 447,
+      "tokens_out": 24,
+      "text": "C | True | r == [bool(int(b)) for b in bin(arg)[2:].zfill(N)]"
+    },
+    {
+      "case": "babel",
+      "view": "full",
+      "batch": 2,
+      "prompt": "93870c10dd3907e98f05bc198bed56c0c5296d08921c9fabe6b1338a1b7401b6",
+      "input_ids": "1bd9b404350e5a50466cbf93fde16991d621390e6bea869e921e6a26d82f295c",
+      "tokens_in": 708,
+      "tokens_out": 67,
+      "text": "D | isinstance(r, str) and len(r) == 8 and r[2] == ':' and r[5] == ':' | r == r[:2].zfill(2) + ':' + r[3:5].zfill(2) + ':' + r[6:].zfill(2)"
+    },
+    {
+      "case": "reana-client",
+      "view": "full",
+      "batch": 2,
+      "prompt": "fe8991b16f5b1a006ad0f1f66aca3cc82b044e5ce81c53786de7dc9be5720a66",
+      "input_ids": "9ea9ff76f0cbeab824abb6219ac8840e857843059d584ca373ba4d268fc6bc5e",
+      "tokens_in": 560,
+      "tokens_out": 9,
+      "text": "? | True | r >= 0"
+    },
+    {
+      "case": "pelita",
+      "view": "full",
+      "batch": 2,
+      "prompt": "b278f308cebee7e647859e9b30ef73ea67491a95d864457ace889db45f6d2647",
+      "input_ids": "de3bf24bb1ce926a76d74fdc95cb402d56a18cb3ab2db17888a0cef63939f551",
+      "tokens_in": 462,
+      "tokens_out": 10,
+      "text": "T | True | r.strip() != \"\""
+    },
+    {
+      "case": "rac_aspace",
+      "view": "full",
+      "batch": 2,
+      "prompt": "bc4c03d530b720b08342436fe214976fb6199bedb0545a66960c49a9b127524c",
+      "input_ids": "be3dd507e75f3bcc580b821000df817adaa426165a37f7a0b8c100bcb0234c5f",
+      "tokens_in": 475,
+      "tokens_out": 19,
+      "text": "T | True | isinstance(r, str) and len(r.split(separator)) == 5"
+    },
+    {
+      "case": "holoviews",
+      "view": "full",
+      "batch": 3,
+      "prompt": "b003b62abf9b2ac5849037fe90598660531fbcb63829c4d9974a97a10bef802d",
+      "input_ids": "8482dbecd409960b4a9ccf316763797200ca9c8a3abe67df5c1b5950c3425a26",
+      "tokens_in": 391,
+      "tokens_out": 9,
+      "text": "? | True | isinstance(r,bool)"
+    },
+    {
+      "case": "nbgrader",
+      "view": "full",
+      "batch": 3,
+      "prompt": "4c9a72c5f2c78f4b81c10f36612d2e41b64204a2051d583b1cd24e0604788409",
+      "input_ids": "b50c3221ccb06c6f51a9601a2b927343801885605c1e169471b3ebeb904d2789",
+      "tokens_in": 498,
+      "tokens_out": 17,
+      "text": "T | True | isinstance(r, str) and len(r) > 0"
+    },
+    {
+      "case": "ruterstop",
+      "view": "full",
+      "batch": 3,
+      "prompt": "8a6b2be8a315c3cf08d0852cb7bf6a9e9c3d52e0558b0fa1274aa81a1058f613",
+      "input_ids": "efdab0b8a6a8da72c4950ffd002dc5294a75baee4ec85975360042f4b016d785",
+      "tokens_in": 630,
+      "tokens_out": 63,
+      "text": "C | isinstance(r,str) and len(r)==6 | r == \"naa\" if delta < 60 else \" 1 min\" if delta < 3600 else \"10 min\" if delta < 60*60*10 else \"99 min\""
+    },
+    {
+      "case": "telegram.ongabot",
+      "view": "full",
+      "batch": 3,
+      "prompt": "15f713f85e238a34ca062463db19255b68ca1a0e961534a225e55813543127cc",
+      "input_ids": "24a8c8d21d6c2fc658f2f8ce5f39e4893ce02811acdacac405eed0d7e792568c",
+      "tokens_in": 639,
+      "tokens_out": 12,
+      "text": "T | True | r.weekday() == 2"
+    },
+    {
+      "case": "asv",
+      "view": "full",
+      "batch": 4,
+      "prompt": "4af41c6770c779b976383e8ad64f3a9dfa7ca669fec1d7a96560bbe076d6617b",
+      "input_ids": "4035e212470d00d998ae172e45b1d63f85eb4019b6affba79e20385fbf691dd8",
+      "tokens_in": 805,
+      "tokens_out": 16,
+      "text": "C | value >= 0 | r == str(round(value, significant))"
+    },
+    {
+      "case": "simulators",
+      "view": "full",
+      "batch": 4,
+      "prompt": "5f2282fff7a0730b8ef33eca41dc49afb830dbf1587632c506d0bb24c54ad4bf",
+      "input_ids": "5218d329c6c88e388144d31f69a2915e6585f1776a3eebe2911a9a8e1caa4104",
+      "tokens_in": 653,
+      "tokens_out": 12,
+      "text": "T | True | 0 <= r < 1"
+    },
+    {
+      "case": "conformity",
+      "view": "full",
+      "batch": 4,
+      "prompt": "81f37c464383de344c4592de9b3aff739126deb9f6632d47209b541fae5f6844",
+      "input_ids": "9bc8ba89a9efbf7c552fc03553a1ae3455c5fcaa0949cd7cd204cfb47c2fc989",
+      "tokens_in": 411,
+      "tokens_out": 16,
+      "text": "C | True | all(k is not None for k in r.keys())"
+    },
+    {
+      "case": "frictionless-py",
+      "view": "full",
+      "batch": 4,
+      "prompt": "a0e3908cc3027cd7c36521a08eb3928ddfd207f02196b424d11ae0f370ed0ce1",
+      "input_ids": "6fd0b710888673170bab7266891e7d863faecbeafd4ae575199aa19a605a55bb",
+      "tokens_in": 418,
+      "tokens_out": 20,
+      "text": "C | True | all(len(line) <= sum(colwidths) for line in r)"
+    },
+    {
+      "case": "func_adl",
+      "view": "full",
+      "batch": 5,
+      "prompt": "f8f32d4f8a50e7b23b449cf7dfd2e776ff490711bfc0af25ff0b357308208ee0",
+      "input_ids": "c97c212050c30a0ee2ca740550d4bbf56d1e5a03a831daab021494f076db6f16",
+      "tokens_in": 403,
+      "tokens_out": 20,
+      "text": "D | isinstance(s, str) | r == s.replace('#', '').replace('//', '')"
+    },
+    {
+      "case": "python-json-config",
+      "view": "full",
+      "batch": 5,
+      "prompt": "29433c41f502dc650e195d339b44119940ec9469b8986aabe3450330d60f95bd",
+      "input_ids": "e8b7b62fc082058781fa553f4b2b0b777dafe496473dc7f2f56a7c8885bd44e5",
+      "tokens_in": 637,
+      "tokens_out": 12,
+      "text": "T | True | r.total_seconds() >= 0"
+    },
+    {
+      "case": "locust",
+      "view": "full",
+      "batch": 5,
+      "prompt": "e696c8d0c71ac01f7496c1d71aec9c533e8fd8337a52618d49d44ee74d6dfcad",
+      "input_ids": "dba537be1154877f85e28cddb4845c05f372892a5935a337718270122de06df7",
+      "tokens_in": 465,
+      "tokens_out": 15,
+      "text": "C | True | 0 <= r <= 1000"
+    },
+    {
+      "case": "mf2py",
+      "view": "full",
+      "batch": 5,
+      "prompt": "f435f10a0a3b3a5c53648f4bbea4e5a26b3824d3eacbbc617c8758a4d709cd3b",
+      "input_ids": "72b23c491c149f9872cf1920f4f1f6b86e850e76a34a21b0d110bc719ac2ded8",
+      "tokens_in": 407,
+      "tokens_out": 2,
+      "text": "?"
+    },
+    {
+      "case": "striprtf",
+      "view": "full",
+      "batch": 6,
+      "prompt": "83560e00bd5f69553cd496b7c31c281442e311f2c8660e35f5474206579c6795",
+      "input_ids": "bdcc0b94a684deeb49619f79cdb8f2e23ca4787dc97cfd915957851c43badc1d",
+      "tokens_in": 647,
+      "tokens_out": 17,
+      "text": "D | isinstance(r, str) | r == rtf_to_text(x)"
+    },
+    {
+      "case": "numbers-2-rus",
+      "view": "full",
+      "batch": 6,
+      "prompt": "56d55895faf3a4a1b433a70a6908a4def36fa617cebc57725dfdcc0c28c2612b",
+      "input_ids": "fab35ec1b804b6f0d110762113468cf0aef6f8892dc46127308e471bb85cda38",
+      "tokens_in": 755,
+      "tokens_out": 10,
+      "text": "T | True | isinstance(r, str)"
+    },
+    {
+      "case": "cyrillic-transliteration",
+      "view": "full",
+      "batch": 6,
+      "prompt": "0f35f629e569c3b3dc9f784ff1342b35e2d81eb14b26e8fcef7bd3d0f2255fa9",
+      "input_ids": "ad72ca9cdc0c2693fd944a01fdda2e2e8a186ee42613c7554804984653204c8c",
+      "tokens_in": 841,
+      "tokens_out": 2,
+      "text": "?"
+    },
+    {
+      "case": "darker",
+      "view": "interface",
+      "batch": 7,
+      "prompt": "53f5703e5d43140bb491d069e74f4c5872a618de119b762692a928e59d59f9ed",
+      "input_ids": "4edf3a6be3e13b9cad25171368ad51d291ebcc76cd1c67ae4b21bd79e6d4536a",
+      "tokens_in": 349,
+      "tokens_out": 17,
+      "text": "I | True | all(isinstance(opcode, list) for opcode in r)"
+    },
+    {
+      "case": "fuzzyfinder",
+      "view": "interface",
+      "batch": 7,
+      "prompt": "1686fd0f7cdeae108856132f11e88cbf368620cf64d5e3244202091ff7bf0c59",
+      "input_ids": "a5cbbab41be13992d01de2a361c4ef218e264b925ec459b79166435fdd56c6b5",
+      "tokens_in": 340,
+      "tokens_out": 16,
+      "text": "I | True | all(isinstance(item, str) for item in r)"
+    },
+    {
+      "case": "srt",
+      "view": "interface",
+      "batch": 7,
+      "prompt": "bf20a7747a3d375f3cba6c2dc41248ceb0709e582fa0356122d9e1e294221333",
+      "input_ids": "207eb721b945928335bd21a8516b04200528969398048d838961eeb4b57e6665",
+      "tokens_in": 339,
+      "tokens_out": 9,
+      "text": "I | True | r >= 0"
+    },
+    {
+      "case": "vpip",
+      "view": "interface",
+      "batch": 7,
+      "prompt": "5f0fcf7f1c33c700b0e1ebb8cf734bc85a589d7a1dbcba280882c48bd60a196a",
+      "input_ids": "846f3e7117df7688b5209e742568523fa56b003cb643d2cde02cdd68f0d13353",
+      "tokens_in": 329,
+      "tokens_out": 13,
+      "text": "I | True | r == (new_version >= version)"
+    },
+    {
+      "case": "falcon",
+      "view": "interface",
+      "batch": 8,
+      "prompt": "b5cdbb3cfe22b45d41d07f75d66d0735fdb2ca1eba4e176c065fab1522bd1078",
+      "input_ids": "60fc2a8520c0309eaec147e126c7b10203c2f5b07f95d9e6b277eb9ffb67eeaa",
+      "tokens_in": 327,
+      "tokens_out": 10,
+      "text": "I | True | isinstance(r, str)"
+    },
+    {
+      "case": "pypistats",
+      "view": "interface",
+      "batch": 8,
+      "prompt": "080a372f6d6dad1b5e08dc6722951046d7731e6caed221b5926d64d3d3084859",
+      "input_ids": "206fbff83c987d850aa11e03867000975d968310c4ab41b4f48ee897112fc8a1",
+      "tokens_in": 331,
+      "tokens_out": 17,
+      "text": "I | True | r[1] == int(r[0][5:])"
+    },
+    {
+      "case": "eliottree",
+      "view": "interface",
+      "batch": 8,
+      "prompt": "6e0e2c467135a73402e101b1918ec95ca21c9459152169fc1dc2f26afd1508f0",
+      "input_ids": "f8f600ac7491a642444dbdd7c770c88cdadc5e9e7a210c44bbf782f556eb9f5a",
+      "tokens_in": 330,
+      "tokens_out": 10,
+      "text": "I | True | isinstance(r, str)"
+    },
+    {
+      "case": "magma",
+      "view": "interface",
+      "batch": 8,
+      "prompt": "36fc922485cc98e095953aa92b83069fb56c33907cdaf2e3ad5377d8e22bc849",
+      "input_ids": "f79c7f3d6c9fdbc2a0815f7105cbe9091c1b9f79deb0ae1b90cfe9282f1b118b",
+      "tokens_in": 328,
+      "tokens_out": 11,
+      "text": "I | True | r == [i]*n"
+    },
+    {
+      "case": "babel",
+      "view": "interface",
+      "batch": 9,
+      "prompt": "4e0f7e1a575635394ee9329b4db309878cfedcb09d765118d9f39e83a86c5f7a",
+      "input_ids": "2883eebc4c39753bdb7bb3bc8c4960be8313b01324526964651b540286161ac6",
+      "tokens_in": 340,
+      "tokens_out": 31,
+      "text": "I | True | isinstance(r, str) and len(r) == 8 and r[2] == ':' and r[5] == ':'"
+    },
+    {
+      "case": "reana-client",
+      "view": "interface",
+      "batch": 9,
+      "prompt": "c3a933b37c6dcb6199c75d010f148ad0862c2e92a90243579e910c8493475bc6",
+      "input_ids": "23b2c0b4a97d2eb03289d2d727032a14093b2591b2551fc92d2aa3ff1308dcef",
+      "tokens_in": 331,
+      "tokens_out": 9,
+      "text": "I | True | r >= 0"
+    },
+    {
+      "case": "pelita",
+      "view": "interface",
+      "batch": 9,
+      "prompt": "be50564f7c26ab58c9337409823c0bd8e0030ffd693ddef3d77cdb266266f041",
+      "input_ids": "26e828ef7f0ff0ea1fd64830f84426763ddf437ff8b5cdb2656b701743133d9b",
+      "tokens_in": 327,
+      "tokens_out": 29,
+      "text": "I | True | isinstance(r, list) and all(isinstance(item, tuple) and len(item) == 2 for item in r)"
+    },
+    {
+      "case": "rac_aspace",
+      "view": "interface",
+      "batch": 9,
+      "prompt": "7b66648f77e5c8bb7ddb8baf9fa2b9df7cc38d26a151130e596cbb449c46afaa",
+      "input_ids": "d8a7363cab925b9137df55b304b198a75acf04c8d297f6d8b976bb478a86368a",
+      "tokens_in": 333,
+      "tokens_out": 10,
+      "text": "I | True | isinstance(r, str)"
+    },
+    {
+      "case": "holoviews",
+      "view": "interface",
+      "batch": 10,
+      "prompt": "e49777e05f138a17b6fe55937bafe4c328bc748e2310dc1a5f0958132a8f4330",
+      "input_ids": "a5ef17f633f12b170211fad9e515618832500cdba6e897da35ded35d3163da7b",
+      "tokens_in": 333,
+      "tokens_out": 23,
+      "text": "I | True | isinstance(r,bool) and (r if isinstance(x,(int,float)) else not r)"
+    },
+    {
+      "case": "nbgrader",
+      "view": "interface",
+      "batch": 10,
+      "prompt": "0ce5c393d1a8aef72174fe944f45310f45607f9c840f16788ff44ce4718409f9",
+      "input_ids": "13b19dd645b89bf615798b5c87856357a3b7acbabb9ebbf18bcf864fb1b49565",
+      "tokens_in": 332,
+      "tokens_out": 17,
+      "text": "I | True | isinstance(r, str) and len(r) > 0"
+    },
+    {
+      "case": "ruterstop",
+      "view": "interface",
+      "batch": 10,
+      "prompt": "522fc820caf0b0a6fae9626ac08d12a8cf577f33221c0e233e880c71eb4f5278",
+      "input_ids": "5828f9695129d156803c0157ba59aa03daf54c055dad67520f6c4462c9b0b6e2",
+      "tokens_in": 330,
+      "tokens_out": 22,
+      "text": "I | True | r == sorted([x,y,z,w], key=lambda d: d['since'])"
+    },
+    {
+      "case": "telegram.ongabot",
+      "view": "interface",
+      "batch": 10,
+      "prompt": "c3ddb25ae4f94d05b1bb58a73a218c8ee500d77937c273d4f9227b9fc1ce551f",
+      "input_ids": "c988a9a558fd6d0d7d8c7edc87952c3f566c95616bde82bdee8922ab02529616",
+      "tokens_in": 345,
+      "tokens_out": 12,
+      "text": "I | True | r.weekday() == 2"
+    },
+    {
+      "case": "asv",
+      "view": "interface",
+      "batch": 11,
+      "prompt": "ec09a147f3ace92ddb71b203f0123c5006b2110ab5a5a44da08306cb3b1a35ef",
+      "input_ids": "afdab4adfbe9da36004f5fef1b409010bfcc959939be0a79a823bbc2d5ceceb1",
+      "tokens_in": 332,
+      "tokens_out": 10,
+      "text": "I | True | isinstance(r, float)"
+    },
+    {
+      "case": "simulators",
+      "view": "interface",
+      "batch": 11,
+      "prompt": "8be272347f3f1de4b0b284d224b8f897ee54269579900b68107e61b06039c2df",
+      "input_ids": "b53bcbfa6528f9cf3a155fbdd7a68d2b93ebeb34b35e977cc6354af9320928ec",
+      "tokens_in": 332,
+      "tokens_out": 14,
+      "text": "I | True | 0 <= r <= 100"
+    },
+    {
+      "case": "conformity",
+      "view": "interface",
+      "batch": 11,
+      "prompt": "242ae5d2cd83d2501cb316f914866966b6dd8516ff7af5a8450c94f116bb9be9",
+      "input_ids": "6e1a7997fd8347883ee94fe0bcab25d2fd02eb0e4c4b9dd608f33057d5a5002a",
+      "tokens_in": 325,
+      "tokens_out": 16,
+      "text": "I | True | r == value if isinstance(value, dict) else value"
+    },
+    {
+      "case": "frictionless-py",
+      "view": "interface",
+      "batch": 11,
+      "prompt": "ac72936e5e998771dfef47155e4648f8066d2cd86c8b75d67e4f919ff5bbd484",
+      "input_ids": "c7c68899d101c774c39301b8f09dd77ea9e2a819c5b490dad8c839bfc7f09e7c",
+      "tokens_in": 340,
+      "tokens_out": 29,
+      "text": "I | True | all(len(row) <= len(colwidths) for row in r for colwidths in [colwidths])"
+    },
+    {
+      "case": "func_adl",
+      "view": "interface",
+      "batch": 12,
+      "prompt": "4fa54a8b93f381bab58e02a48d78d4c2318290628e00233bd976de064ba00e69",
+      "input_ids": "17289095760558f5fa6956af2ea5ecabd5383452173184f8f6c9a2942ffc9a6e",
+      "tokens_in": 327,
+      "tokens_out": 32,
+      "text": "I | True | r == ''.join(c for c in s if not (c == '/' and s[s.index(c)+1] in '/*'))"
+    },
+    {
+      "case": "python-json-config",
+      "view": "interface",
+      "batch": 12,
+      "prompt": "a6f300bca3fc2a543820c8a18c4d5dfb5f7f851480b241be88afc9be91549c3f",
+      "input_ids": "2fe441e4c6e439aacb8d10dfb321dcde5fb5fb5afb02d1f28095c955687c2d9c",
+      "tokens_in": 334,
+      "tokens_out": 14,
+      "text": "I | True | isinstance(r,int) and r >= 0"
+    },
+    {
+      "case": "locust",
+      "view": "interface",
+      "batch": 12,
+      "prompt": "da138016ba16206c4c5e482917c128ecf851a2ac1ad7d54c00b99ea058f155f6",
+      "input_ids": "6a701bff830de85d10692be16a69c722727bdfd8115bf288c6ffe3571312c4c4",
+      "tokens_in": 337,
+      "tokens_out": 14,
+      "text": "I | True | 0 <= r <= 100"
+    },
+    {
+      "case": "mf2py",
+      "view": "interface",
+      "batch": 12,
+      "prompt": "ca89004b92c55d7a88d597b102ad69924365cb6f65cf8b25c5a13a1f944ce114",
+      "input_ids": "4b79225663cb0995268cb5446ce9f6769f5c7d384336496f14146db902117f92",
+      "tokens_in": 325,
+      "tokens_out": 17,
+      "text": "I | True | isinstance(r, str) and len(r) > 0"
+    },
+    {
+      "case": "striprtf",
+      "view": "interface",
+      "batch": 13,
+      "prompt": "3e71793a53be3f10b559a3a27b465f4f1f57a1a3e828ed438e6ed6e7f67a46dc",
+      "input_ids": "ab90423f8cabd75905228fe18fa06bea42793dd7b4da9a9ffa89209f5698d354",
+      "tokens_in": 334,
+      "tokens_out": 10,
+      "text": "I | True | isinstance(r, str)"
+    },
+    {
+      "case": "numbers-2-rus",
+      "view": "interface",
+      "batch": 13,
+      "prompt": "9bca13d2233c3fe3f53197438f588db4ddc9afd922ec541d8f9a04c840159f34",
+      "input_ids": "7cf7bb85ab13cae50ffe1b9433771ef6d05c451ec645eb9f959396f2ee95af63",
+      "tokens_in": 325,
+      "tokens_out": 17,
+      "text": "I | True | r == 0 if zero_on else r != 0"
+    },
+    {
+      "case": "cyrillic-transliteration",
+      "view": "interface",
+      "batch": 13,
+      "prompt": "3121198bd6e96657421d55c7ff6eaa35cfab536728e1aad2f78751ffa28cd490",
+      "input_ids": "9cc86087f6813f0a917da38ad5f2258651fc9bea35b21ab4d9e313373856e96a",
+      "tokens_in": 337,
+      "tokens_out": 6,
+      "text": "? | False | ?"
+    },
+    {
+      "case": "darker",
+      "view": "unrelated",
+      "batch": 14,
+      "prompt": "3b8ecfbb3ebd6e8a6d389f65158e270266a75804f9e9863b52418f31dd78783e",
+      "input_ids": "d7780a0ed3d3087d19e29d2ac5254a4b26ce66b740755643a2568f16ed564fcc",
+      "tokens_in": 642,
+      "tokens_out": 2,
+      "text": "?"
+    },
+    {
+      "case": "fuzzyfinder",
+      "view": "unrelated",
+      "batch": 14,
+      "prompt": "4be4f50623e5e8ad0ae6415bd5a73508845671c66967ac110b7c6beefe027ed0",
+      "input_ids": "fe4264ee8c9f2fc4739677c1453f4d0e5fb20146add136a21e8f205b126ab334",
+      "tokens_in": 398,
+      "tokens_out": 20,
+      "text": "C | True | isinstance(r,list) and all(isinstance(item,str) for item in r)"
+    },
+    {
+      "case": "srt",
+      "view": "unrelated",
+      "batch": 14,
+      "prompt": "f5889ad0b238c07fae134cbf87b56aa2032ea2e6899dc6bb954ef1b3f05c22b3",
+      "input_ids": "7518ce08c8fb1cbb866d2e10e866d278db3f39ffb18aa988be448062de7f7643",
+      "tokens_in": 652,
+      "tokens_out": 2,
+      "text": "?"
+    },
+    {
+      "case": "vpip",
+      "view": "unrelated",
+      "batch": 14,
+      "prompt": "042a04af8245e88298aa32dc483a45ed83114f8a1f597e20909db97c5b5e2e5b",
+      "input_ids": "69eccea2542149b96852bd11ec8640a1524722c9f6d6d15173420ba556076159",
+      "tokens_in": 802,
+      "tokens_out": 2,
+      "text": "?"
+    },
+    {
+      "case": "falcon",
+      "view": "unrelated",
+      "batch": 15,
+      "prompt": "53d524b37ed76e52e557c3ab756cf1cd6f33d4dfb5029aad286ea04a1fb698a7",
+      "input_ids": "3475f9944d7cb8bd87440b9cb29a141fd4127d56872a470dede4eef35792c4a1",
+      "tokens_in": 405,
+      "tokens_out": 2,
+      "text": "?"
+    },
+    {
+      "case": "pypistats",
+      "view": "unrelated",
+      "batch": 15,
+      "prompt": "738ebc5555ea56ef6f0adf472d9a23479023dc9a3a3a4985022080bc33f22abb",
+      "input_ids": "4f61e83168f4a2cf000d18b640b6fb11cbf317691029682339c221b395102412",
+      "tokens_in": 634,
+      "tokens_out": 20,
+      "text": "T | True | r[0] == int(r[1].split('_')[0])"
+    },
+    {
+      "case": "eliottree",
+      "view": "unrelated",
+      "batch": 15,
+      "prompt": "adfde8607e6964176f79bbf318d91b74025791d14f2a5941598a962cf8a4d0bc",
+      "input_ids": "f09d9887df52eb361a29a7f34c442796d3c7c8da995da7f9a62d174116406649",
+      "tokens_in": 600,
+      "tokens_out": 2,
+      "text": "?"
+    },
+    {
+      "case": "magma",
+      "view": "unrelated",
+      "batch": 15,
+      "prompt": "dfa057176167b577869bc480af7f5c91652e57aa16bd86a8b4b2893589bfafb9",
+      "input_ids": "77d3d68a8131920425540a23867d0eb11f7d28d87f26ab038c8214068d713307",
+      "tokens_in": 410,
+      "tokens_out": 2,
+      "text": "?"
+    },
+    {
+      "case": "babel",
+      "view": "unrelated",
+      "batch": 16,
+      "prompt": "18bd3ad5016208644d1be2d4207f35134ff5914efcb05020a7abd4c5b42e9d5c",
+      "input_ids": "14a431cbcf9f5c82473786b555bcde2a1d9dff6d557eb836bc22dddccc7eab3c",
+      "tokens_in": 426,
+      "tokens_out": 25,
+      "text": "C | True | isinstance(r, str) and len(r) == 8 and r.count(':') == 2"
+    },
+    {
+      "case": "reana-client",
+      "view": "unrelated",
+      "batch": 16,
+      "prompt": "c220752737a21cd972ff6ec6e88a28a2d331e6d3766f2bdc9b91ba75938234fa",
+      "input_ids": "9b0a17fd2035645d30b8283883b3cf83cc402be8ecfd1687395249e2d7efcbc1",
+      "tokens_in": 631,
+      "tokens_out": 17,
+      "text": "C | isinstance(r, str) and len(r) == 6 | r"
+    },
+    {
+      "case": "pelita",
+      "view": "unrelated",
+      "batch": 16,
+      "prompt": "453dbc5fdbcd4c13180060dd0b9888ba776ac3523d2e41a3aeb4e06982a76568",
+      "input_ids": "8fe0941b115d09981a042d4780c1738495049771b8769ed1365b7d69f6dfa045",
+      "tokens_in": 452,
+      "tokens_out": 19,
+      "text": "? | True | isinstance(r, str) and len(r.split(',')) > 0"
+    },
+    {
+      "case": "rac_aspace",
+      "view": "unrelated",
+      "batch": 16,
+      "prompt": "05644dfed733c65a0088cd4e88139b2c9b4359512405106fbc8fb5b477ebc3f5",
+      "input_ids": "197e481d4b393184b249d12bd5fb52d3815c87de93395b452a4ac3596927d1ae",
+      "tokens_in": 562,
+      "tokens_out": 2,
+      "text": "?"
+    },
+    {
+      "case": "holoviews",
+      "view": "unrelated",
+      "batch": 17,
+      "prompt": "56ac960594c58036d309cb748da41cb197034b6089717c73702d2fb0540f1776",
+      "input_ids": "6b4daaa4fecb88f2787e9ad37dd7f84f3bbd81fd7e4f6a9bdf836652ba8744d9",
+      "tokens_in": 461,
+      "tokens_out": 2,
+      "text": "?"
+    },
+    {
+      "case": "nbgrader",
+      "view": "unrelated",
+      "batch": 17,
+      "prompt": "43846c5a91e20ab60045a1182ed790e0a65200c97dcd2f32f0f72c1b8540218a",
+      "input_ids": "aabf6ea7be05b3949de90e651dc47d4a1804eb076e7aa178d7cb78613b9a108a",
+      "tokens_in": 762,
+      "tokens_out": 16,
+      "text": "? | False | r == datetime.fromisoformat(ts).isoformat()"
+    },
+    {
+      "case": "ruterstop",
+      "view": "unrelated",
+      "batch": 17,
+      "prompt": "b500e4e9048e71ffeb3c75dd5ab3a6886430f16531e620fb1f17339a3fed9e08",
+      "input_ids": "453694e32346a711149fa14e5579a94920cc7cec03f598368969386a1d4b2515",
+      "tokens_in": 651,
+      "tokens_out": 12,
+      "text": "T | True | 0 <= r < 1"
+    },
+    {
+      "case": "telegram.ongabot",
+      "view": "unrelated",
+      "batch": 17,
+      "prompt": "8139ef6ba1d3de5b87a5817139b74fece4f50c40ebece69b32c50b77ac6b4e0e",
+      "input_ids": "73a37286507a3173d669d83479bbd80b6d97b8be8792ed110b1d28988625a237",
+      "tokens_in": 514,
+      "tokens_out": 12,
+      "text": "T | True | r.weekday() == 2"
+    },
+    {
+      "case": "asv",
+      "view": "unrelated",
+      "batch": 18,
+      "prompt": "3b09c3351b100149616737dcb53caf33dbe3dda7f636b904d0f6177afef90ebc",
+      "input_ids": "cb22657beabe14197303cdfb959183bab55a5f4964ccafff44f588f2bd48fb3e",
+      "tokens_in": 700,
+      "tokens_out": 2,
+      "text": "?"
+    },
+    {
+      "case": "simulators",
+      "view": "unrelated",
+      "batch": 18,
+      "prompt": "e62a2bbcda431840d10689a855d5bc45121eeb4ef0cc7813ad89905f72e6c0fb",
+      "input_ids": "937cbb9ade4a08bf9fe2aebaf6f9326c3e743d51cfc6c492e5ee814660efc10f",
+      "tokens_in": 527,
+      "tokens_out": 18,
+      "text": "C | isinstance(r, float) and 0 <= r <= 1 | r"
+    },
+    {
+      "case": "conformity",
+      "view": "unrelated",
+      "batch": 18,
+      "prompt": "6c62e4c1b194dd7bdfca772bcad2dc41bec55b7594fd304870a6de3da93d3318",
+      "input_ids": "5624e14832537a8c0e53959daeead322116fa01d25879997b279294864397bb9",
+      "tokens_in": 829,
+      "tokens_out": 2,
+      "text": "?"
+    },
+    {
+      "case": "frictionless-py",
+      "view": "unrelated",
+      "batch": 18,
+      "prompt": "7620db1bc522a5d110d3b1d30c20d121f8301b9c51e5ab3dc05d2562684790ce",
+      "input_ids": "8b594fc549a53360bd3b159439fac1ef090080c4a3acb558b1acdbde7ef8a813",
+      "tokens_in": 416,
+      "tokens_out": 2,
+      "text": "?"
+    },
+    {
+      "case": "func_adl",
+      "view": "unrelated",
+      "batch": 19,
+      "prompt": "8f6b74ca01c0d3e3338ffc79e0a9c14c2cc1a6f7dcd0c8c45734ade50283c8ba",
+      "input_ids": "fe0911b77998e79804ace67f4c03d965ca118fd2a58aaadc1d8e828d71af3ce0",
+      "tokens_in": 797,
+      "tokens_out": 2,
+      "text": "?"
+    },
+    {
+      "case": "python-json-config",
+      "view": "unrelated",
+      "batch": 19,
+      "prompt": "e4f1573f9e56f9054a4859449908e794a9d7b8fb0548382c7773f4dd085be731",
+      "input_ids": "acb05f34950f44cef4fa532bbe06e5f7657f3280d55cdddf97365fe494f3a36f",
+      "tokens_in": 476,
+      "tokens_out": 14,
+      "text": "T | True | isinstance(r,int) and r >= 0"
+    },
+    {
+      "case": "locust",
+      "view": "unrelated",
+      "batch": 19,
+      "prompt": "97088698ddb8161e9929fc5bbf71038ffc6d6ddb07dc4cd7a922017fb9f9de4f",
+      "input_ids": "c20e18d38c7d737d52dd0b28575451abeb582c3f00404cb45a1ccc9a9212628d",
+      "tokens_in": 456,
+      "tokens_out": 2,
+      "text": "?"
+    },
+    {
+      "case": "mf2py",
+      "view": "unrelated",
+      "batch": 19,
+      "prompt": "32eed5a7d1fa6b1fe8fe1f94bca2c1e4e27b5c52040a267451b5741c196b4741",
+      "input_ids": "b23711c40c9d7c144d5ed5a40cfb4cdcd7915d08d081de7fea04f9725e2e7f65",
+      "tokens_in": 491,
+      "tokens_out": 11,
+      "text": "? | True | isinstance(r, datetime.datetime)"
+    },
+    {
+      "case": "striprtf",
+      "view": "unrelated",
+      "batch": 20,
+      "prompt": "4b8dfb50f7288be2db35b89720ea9f1fda6e78cab048baf8ad04b18dedb2cac8",
+      "input_ids": "fd3aa9906203eca715a506c59f2a324373d76cd2e735b28611a19d01f46526bb",
+      "tokens_in": 628,
+      "tokens_out": 2,
+      "text": "?"
+    },
+    {
+      "case": "numbers-2-rus",
+      "view": "unrelated",
+      "batch": 20,
+      "prompt": "d4c89a76a020123d9445a048d37a14b51845b1d0589aacb2711f9909b9f48440",
+      "input_ids": "e154ae25d9645f3dd241f9942d231106683b0e6df9d23f18ac4e18372b8956e2",
+      "tokens_in": 460,
+      "tokens_out": 22,
+      "text": "? | True | isinstance(r, list) and all(isinstance(item, str) for item in r)"
+    },
+    {
+      "case": "cyrillic-transliteration",
+      "view": "unrelated",
+      "batch": 20,
+      "prompt": "f84ab85f4b2bc375af01b90bb2d89d917e309b894419ba358e18001d524a84f3",
+      "input_ids": "752ec0ad600c4e8f429db41950a2d3110c204a99e7cbcf065e80f161375afd6b",
+      "tokens_in": 895,
+      "tokens_out": 2,
+      "text": "?"
+    }
+  ],
+  "peak_memory_bytes": 6597103616
+}

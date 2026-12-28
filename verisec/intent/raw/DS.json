@@ -1,0 +1,956 @@
+{
+  "model": "DS",
+  "protocol": "446a199f815c28804718badab51942b846aa7ac014e6384a4cb8af0ccbd868bb",
+  "load_s": 3.7706305000465363,
+  "device": "NVIDIA GeForce RTX 4070 Ti",
+  "cuda": "13.0",
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.4.0",
+    "tokenizers": "0.22.2",
+    "bitsandbytes": "0.50.0",
+    "accelerate": "1.13.0"
+  },
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "batches": [
+    {
+      "view": "full",
+      "seconds": 4.903902199934237,
+      "padded_in": 4268,
+      "padded_out": 560
+    },
+    {
+      "view": "full",
+      "seconds": 4.407766999909654,
+      "padded_in": 3072,
+      "padded_out": 560
+    },
+    {
+      "view": "full",
+      "seconds": 4.637216400005855,
+      "padded_in": 3208,
+      "padded_out": 560
+    },
+    {
+      "view": "full",
+      "seconds": 4.4508593999780715,
+      "padded_in": 3032,
+      "padded_out": 560
+    },
+    {
+      "view": "full",
+      "seconds": 4.3611227999208495,
+      "padded_in": 3664,
+      "padded_out": 560
+    },
+    {
+      "view": "full",
+      "seconds": 4.4744462999515235,
+      "padded_in": 3024,
+      "padded_out": 560
+    },
+    {
+      "view": "full",
+      "seconds": 4.816990100080147,
+      "padded_in": 3087,
+      "padded_out": 420
+    },
+    {
+      "view": "interface",
+      "seconds": 4.324172900058329,
+      "padded_in": 1616,
+      "padded_out": 560
+    },
+    {
+      "view": "interface",
+      "seconds": 0.6097175000468269,
+      "padded_in": 1516,
+      "padded_out": 72
+    },
+    {
+      "view": "interface",
+      "seconds": 0.6097177999326959,
+      "padded_in": 1552,
+      "padded_out": 72
+    },
+    {
+      "view": "interface",
+      "seconds": 4.453929600073025,
+      "padded_in": 1576,
+      "padded_out": 560
+    },
+    {
+      "view": "interface",
+      "seconds": 0.9501475000288337,
+      "padded_in": 1572,
+      "padded_out": 116
+    },
+    {
+      "view": "interface",
+      "seconds": 0.9315367999952286,
+      "padded_in": 1564,
+      "padded_out": 112
+    },
+    {
+      "view": "interface",
+      "seconds": 0.6744083999656141,
+      "padded_in": 1161,
+      "padded_out": 60
+    },
+    {
+      "view": "unrelated",
+      "seconds": 4.098174900049344,
+      "padded_in": 3632,
+      "padded_out": 560
+    },
+    {
+      "view": "unrelated",
+      "seconds": 4.820016899961047,
+      "padded_in": 3000,
+      "padded_out": 560
+    },
+    {
+      "view": "unrelated",
+      "seconds": 4.411279399995692,
+      "padded_in": 2984,
+      "padded_out": 560
+    },
+    {
+      "view": "unrelated",
+      "seconds": 4.714856500038877,
+      "padded_in": 3592,
+      "padded_out": 560
+    },
+    {
+      "view": "unrelated",
+      "seconds": 4.1315671999473125,
+      "padded_in": 4056,
+      "padded_out": 560
+    },
+    {
+      "view": "unrelated",
+      "seconds": 4.431226099957712,
+      "padded_in": 3896,
+      "padded_out": 560
+    },
+    {
+      "view": "unrelated",
+      "seconds": 4.229268800001591,
+      "padded_in": 3150,
+      "padded_out": 420
+    }
+  ],
+  "rows": [
+    {
+      "case": "darker",
+      "view": "full",
+      "batch": 0,
+      "prompt": "dc224b0a93f591fe5765b0165d2017bafc9a89d07ee1831938ee9d36caa8d5d2",
+      "input_ids": "afb78048684efb7190087936396bddb6ca83eb8b9227bb965e113e4f764412cc",
+      "tokens_in": 1067,
+      "tokens_out": 140,
+      "text": "The `opcodes_to_edit_linenums` function is used to convert diff opcodes to line numbers of edited lines in the destination file. The opcodes are represented as tuples, where the first two elements are the opcode type (replace, insert, equal), and the last two elements are the start and end line numbers. The function takes a list of these opcodes and a context line number as input, and returns a list of line numbers that are affected by the opcodes.\n\nThe function is implemented in Python and uses the `itertools` module to handle the list of opcodes. The `itertools` module"
+    },
+    {
+      "case": "fuzzyfinder",
+      "view": "full",
+      "batch": 0,
+      "prompt": "3ebfc3c1af99fd568f5e1947a3b64936c47b70102774e239801c17e0cf441d7d",
+      "input_ids": "e7e6662ab6581742036410dcc51eea84aa46f05be8e26aca04602662d0a19803",
+      "tokens_in": 992,
+      "tokens_out": 25,
+      "text": "D | isinstance(input, str) and len(input) > 0 | r = input.upper()\n<|EOT|>"
+    },
+    {
+      "case": "srt",
+      "view": "full",
+      "batch": 0,
+      "prompt": "546e57e48e50402bfb19ccb408710c4349ec8bbf7162f69fa765663ad15cc7d4",
+      "input_ids": "a3c17b482773807f1a367262c55212b4cdd25f2817e25013ad9d58a13daa1163",
+      "tokens_in": 686,
+      "tokens_out": 140,
+      "text": "D\n    r\"\"\"\n    Convert an SRT timestamp to a :py:class:`~datetime.timedelta`.\n\n    .. doctest::\n\n        >>> srt_timestamp_to_timedelta('01:23:04,000')\n        datetime.timedelta(0, 4984)\n\n    :param str ts: A timestamp in SRT format\n    :returns: The timestamp as a :py:class:`~datetime.timedelta`\n    :rtype: datetime.timedelta\n    \"\"\"\n[T]\n@given(timed"
+    },
+    {
+      "case": "vpip",
+      "view": "full",
+      "batch": 0,
+      "prompt": "7e56bd1e1e96eafc00f344e150eb2781cb7656f96436a634ce70c0a32e27c21a",
+      "input_ids": "64f093f6f538cdb562848d71bb8996de8ecee0787afb968d84d7bc98935e830a",
+      "tokens_in": 570,
+      "tokens_out": 140,
+      "text": "[D]\n    \"\"\"Check if two versions are compatible. ``new_version`` may be smaller\n    than ``version``.\n    \n    :type version: str\n    :type new_version: str\n    :rtype: bool\n    \"\"\"\n[T]\ndef test_pypi_compatible():\n    from vpip.pypi import is_compatible\n    assert is_compatible(\"0.1.0\", \"0.2.0\") is False\n    assert is_compatible(\"1.1.0\", \"1.2.0\") is True\n    assert is_compatible(\"1.1.0\","
+    },
+    {
+      "case": "falcon",
+      "view": "full",
+      "batch": 1,
+      "prompt": "24b16f5de53fba566727f0dc0166eadaa35abf7fab83e1c99ff6239f69374e3d",
+      "input_ids": "dc9a48ef90580a3ff6043ee18304931ad9b55a0916f04d239b13997cdfb48a95",
+      "tokens_in": 728,
+      "tokens_out": 140,
+      "text": "The function `to_query_str` is used to convert a dictionary of parameters into a query string. The dictionary can contain parameters of different types, such as strings, integers, and lists. If the dictionary is empty, the function returns an empty string.\n\nHere's a possible implementation of the function:\n\n```python\ndef to_query_str(params):\n    if isinstance(params, dict):\n        return '?' + '&'.join([f'{k}={v}' for k, v in params.items()])\n    elif isinstance(params, list):\n        return '?' + '&'.join(["
+    },
+    {
+      "case": "pypistats",
+      "view": "full",
+      "batch": 1,
+      "prompt": "7e32f3d5a8d9755856bb8312d7601b4225d40a84278b04f7193611db9946fa7c",
+      "input_ids": "fea30f10bc9044a2843e2785906e76516605cb6d5e8649e848424468b203ace8",
+      "tokens_in": 541,
+      "tokens_out": 140,
+      "text": "[D]\n    \"\"\"Helper to return start_date and end_date of a month as yyyy-mm-dd\"\"\"\n[T]\n    def test__month(self):\n        # Arrange\n        yyyy_mm = \"2018-07\"\n\n        # Act\n        first, last = cli._month(yyyy_mm)\n\n        # Assert\n        self.assertEqual(first, \"2018-07-01\")\n        self.assertEqual(last, \"2018-07-31\")\n[C]\n    d = today - relat"
+    },
+    {
+      "case": "eliottree",
+      "view": "full",
+      "batch": 1,
+      "prompt": "7b1f4273285991da06459b2c935771555568680d79ce3f9593dd7522372e0edd",
+      "input_ids": "df0b81ccf95ba943874cccd250652349ca9e811a04532f7dab40c9f2254f12fb",
+      "tokens_in": 768,
+      "tokens_out": 140,
+      "text": "D\n    \"\"\"\n    Format a value for a task tree.\n    \"\"\"\n[T]\n    def test_datetime(self):\n        \"\"\"\n        Format ``datetime`` values as ISO8601.\n        \"\"\"\n        now = datetime(2015, 6, 6, 22, 57, 12)\n        self.assertThat(\n            _format_value(now),\n            Equals('2015-06-06 22:57:12'))\n\n    def test_unicode(self):\n        \"\"\"\n        Encode ``unic"
+    },
+    {
+      "case": "magma",
+      "view": "full",
+      "batch": 1,
+      "prompt": "9beb1b7f766237f295fcf04c78fd5dd2b786fb8b129205d7912469f92fcee606",
+      "input_ids": "7d16361c5952cbd4b5156eddf03889884af94ee73b7314871dfe2ae01c496140",
+      "tokens_in": 531,
+      "tokens_out": 38,
+      "text": "I'm sorry, but your question seems to be incomplete. Could you please provide more details about the `int2seq` function and the specific property you want to infer?\n<|EOT|>"
+    },
+    {
+      "case": "babel",
+      "view": "full",
+      "batch": 2,
+      "prompt": "93870c10dd3907e98f05bc198bed56c0c5296d08921c9fabe6b1338a1b7401b6",
+      "input_ids": "9ee897462357f33289a6148f4a22f882f6ca72aa4149d92df8d5294021202ee2",
+      "tokens_in": 802,
+      "tokens_out": 140,
+      "text": "The function `parse_time` in the `dates` module is designed to parse time from a string. The string is parsed according to the locale and the format provided. The function takes three arguments: `string`, `locale`, and `format`. The `string` argument is the time string to be parsed, the `locale` argument is a `Locale` object or a locale identifier, and the `format` argument is the format to be used. The function returns a `time` object representing the parsed time.\n\nThe function is tested with different inputs, including strings with different formats, times in different locales, and times in different formats. The expected"
+    },
+    {
+      "case": "reana-client",
+      "view": "full",
+      "batch": 2,
+      "prompt": "fe8991b16f5b1a006ad0f1f66aca3cc82b044e5ce81c53786de7dc9be5720a66",
+      "input_ids": "11fb7f68ad818bf61b74a5f7f204f78a4d3a945bae73799fdee00ea5ad0764d2",
+      "tokens_in": 677,
+      "tokens_out": 140,
+      "text": "The function `get_workflow_duration` should calculate the duration of the workflow based on the `run_started_at` and `run_finished_at` timestamps. If these timestamps are not present, it should return `None`.\n\nThe duration of the workflow can be calculated as the difference between `run_finished_at` and `run_started_at`. If `run_started_at` is `None`, the duration would be `None`.\n\nHere is the Python code for the function:\n\n```python\ndef get_workflow_duration(workflow):\n    if \""
+    },
+    {
+      "case": "pelita",
+      "view": "full",
+      "batch": 2,
+      "prompt": "b278f308cebee7e647859e9b30ef73ea67491a95d864457ace889db45f6d2647",
+      "input_ids": "90f659cffe4b84a386d57961f8e25b6abca2ec8ccf91ef0561bd2bb39fe7defc",
+      "tokens_in": 556,
+      "tokens_out": 43,
+      "text": "D | isinstance(layout_str, str) and len(layout_str) > 0 | r = [i.strip() for i in layout_str.split('\\n')]\n<|EOT|>"
+    },
+    {
+      "case": "rac_aspace",
+      "view": "full",
+      "batch": 2,
+      "prompt": "bc4c03d530b720b08342436fe214976fb6199bedb0545a66960c49a9b127524c",
+      "input_ids": "5109b5bb9790d4b23cd433833dfbd5fef7edb6833270078b0fd1794d022f1296",
+      "tokens_in": 579,
+      "tokens_out": 140,
+      "text": "D\n    \"\"\"Tests the `format_resource_id` function with various inputs.\n\n    Args:\n        resource (JSONModelObject): an ArchivesSpace resource object.\n        separator (str): a separator to insert between the id parts. Defaults\n            to `:`.\n\n    Returns:\n        str: a concatenated four-part ID for the resource record.\n    \"\"\"\n\nT\n    def test_format_resource_id(self):\n        \"\"\"Checks whether the function returns a concatenated string as expected.\"\"\"\n        separator = \":\"\n        resource = self.obj_from_fixture"
+    },
+    {
+      "case": "holoviews",
+      "view": "full",
+      "batch": 3,
+      "prompt": "b003b62abf9b2ac5849037fe90598660531fbcb63829c4d9974a97a10bef802d",
+      "input_ids": "df719a765ad01224d52a3fbda3bb6d6a8c31335e3245f9a405497831e9476f35",
+      "tokens_in": 453,
+      "tokens_out": 140,
+      "text": "[D]\n    \"\"\"\n    Checks whether value is NaN on arbitrary types\n    \"\"\"\n[C]\n                    v for r in values for v in r\n                    if not is_nan(v) and v is not None])\n                return arr[0], arr[-1]\n            elif arr.dtype.kind in 'M':\n                \"\"\"\n                Checks whether value is NaN on the first element of the array\n                \"\"\"\n[C]\n                    v for r in values for v in r\n                    if not is_nan(v) and v is not None])\n                return arr[0], arr[-1]"
+    },
+    {
+      "case": "nbgrader",
+      "view": "full",
+      "batch": 3,
+      "prompt": "4c9a72c5f2c78f4b81c10f36612d2e41b64204a2051d583b1cd24e0604788409",
+      "input_ids": "c80899615e9db4e6a4af3ebcffa113c15276576cd812e873a385eea40cfb632a",
+      "tokens_in": 591,
+      "tokens_out": 140,
+      "text": "D\n    \"\"\"Parses a timestamp into datetime format, converting it to UTC if necessary.\"\"\"\n\nT\n    # now test finding/updating it\n    a2 = gradebook.update_or_create_assignment('foo', duedate=\"2015-02-02 14:58:23.948203 PST\")\n    assert a1 == a2\n    assert a2.duedate == utils.parse_utc(\"2015-02-02 14:58:23.948203 P"
+    },
+    {
+      "case": "ruterstop",
+      "view": "full",
+      "batch": 3,
+      "prompt": "8a6b2be8a315c3cf08d0852cb7bf6a9e9c3d52e0558b0fa1274aa81a1058f613",
+      "input_ids": "7d7f256cb99559c32063f8266751d3161c4650144090ca555c40405a3e0e9873",
+      "tokens_in": 741,
+      "tokens_out": 140,
+      "text": "The function `human_delta` is a part of a larger system that calculates the time remaining until a certain event. The function takes two arguments: `until` and `since`. `until` is the event that the function calculates the time until, and `since` is the current time.\n\nThe function calculates the time difference between `since` and `until`, and then converts that difference into a human-readable string.\n\nHere's a possible implementation:\n\n```python\nfrom datetime import datetime, timedelta\n\ndef human_delta(until: datetime, since: datetime) -> str:\n    \"\"\"\n"
+    },
+    {
+      "case": "telegram.ongabot",
+      "view": "full",
+      "batch": 3,
+      "prompt": "15f713f85e238a34ca062463db19255b68ca1a0e961534a225e55813543127cc",
+      "input_ids": "2a825df540b9cb54dda6f570b8c2fa55ddd1a26c8f386402d61977187610acaa",
+      "tokens_in": 758,
+      "tokens_out": 140,
+      "text": "The function `get_upcoming_wednesday_date` is used to get the date of the next upcoming wednesday. The function takes a parameter `today` which is the date of the current day. The function calculates the next wednesday date by adding 2 days to the `today`. The function returns the next wednesday date.\n\nThe test case `test_getUpcomingWednesdayDate` is used to test the `get_upcoming_wednesday_date` function. The test case takes two parameters: `today` and `expected`. The `today` parameter is the current date, and the `expected` parameter"
+    },
+    {
+      "case": "asv",
+      "view": "full",
+      "batch": 4,
+      "prompt": "4af41c6770c779b976383e8ad64f3a9dfa7ca669fec1d7a96560bbe076d6617b",
+      "input_ids": "d706f61a15699451436c7e84d5363d3cb496d6a01ff51630b9e2fd46f7d420c4",
+      "tokens_in": 916,
+      "tokens_out": 140,
+      "text": "The function `human_float` is used to convert a floating-point number into a string with human-friendly significant digits. The function takes in five arguments: `value`, `significant`, `truncate_small`, and `significant_zeros`.\n\nThe `significant` argument determines the number of significant digits to display. If `truncate_small` is True, then leading zeros of numbers less than 1 are counted as significant. If `significant_zeros` is True, trailing unnecessary zeros are stripped.\n\nHere are some test cases:\n\n| Value | Significant |"
+    },
+    {
+      "case": "simulators",
+      "view": "full",
+      "batch": 4,
+      "prompt": "5f2282fff7a0730b8ef33eca41dc49afb830dbf1587632c506d0bb24c54ad4bf",
+      "input_ids": "c5de3c30270b558233f0a6a2272b385dd6fb663bca4bbe666a01ab1078fb89e6",
+      "tokens_in": 801,
+      "tokens_out": 140,
+      "text": "The function `day_percentage` calculates the day percentage based on the input date or timedelta. The day percentage is a float between 0.0 and 1.0, where 0.0 represents 0% and 1.0 represents 100%.\n\nHere is the line for the `day_percentage` function:\n\n```python\ndef day_percentage(self, date=None, delta=None):\n    \"\"\"Return the day percentage. 00:00 = 0.0, 23:59:999999 = 1.0\"\"\"\n```\n\nThe function"
+    },
+    {
+      "case": "conformity",
+      "view": "full",
+      "batch": 4,
+      "prompt": "81f37c464383de344c4592de9b3aff739126deb9f6632d47209b541fae5f6844",
+      "input_ids": "390ee235c1d1245920c59288b3c3efba260319dcb8ea418ac6655a067db65fa4",
+      "tokens_in": 483,
+      "tokens_out": 140,
+      "text": "[D]\n    \"\"\"\n    Takes a dict and removes all keys that have `None` values, used mainly for tidying up introspection responses. Take\n    care not to use this on something that might legitimately contain a `None`.\n    \"\"\"\n[C]\n    def introspect(self):\n        return strip_none({\n            'type': self.introspect_type,\n            'values': sorted(self.values),\n            'description': self.description,\n        })\n\n[D]\n    \"\"\"\n    Takes a dict and removes all keys that have `None` values, used"
+    },
+    {
+      "case": "frictionless-py",
+      "view": "full",
+      "batch": 4,
+      "prompt": "a0e3908cc3027cd7c36521a08eb3928ddfd207f02196b424d11ae0f370ed0ce1",
+      "input_ids": "e9332a27b6d096cbb3d43b74a8561b1ecbb113dd65498d546f0833be90a94d14",
+      "tokens_in": 491,
+      "tokens_out": 140,
+      "text": "[D]\n    \"\"\"Create new list with wrapped text with different column width.\n    Args:\n        list_of_lists (List): List of lines\n        colwidths (List): width for each column\n\n    Returns:\n        List: list of lines with wrapped text\n\n    \"\"\"\n[C]\n                )\n            content = _wrap_text_to_colwidths(content)\n            typer.secho(\n                str(\nInfer a specific necessary property of the returned value on valid unseen inputs, justified by a record.\nOne line only: SOURCE | SCOPE | CHECK\nSOUR"
+    },
+    {
+      "case": "func_adl",
+      "view": "full",
+      "batch": 5,
+      "prompt": "f8f32d4f8a50e7b23b449cf7dfd2e776ff490711bfc0af25ff0b357308208ee0",
+      "input_ids": "d99de9e7051cb85da9ad25e333d3bb1fad3c758ccb227f57fca63371737e42dd",
+      "tokens_in": 472,
+      "tokens_out": 140,
+      "text": "[D]\n    \"\"\"Strip comments from a string\n\n    Args:\n        s (str): The string\n\n    Returns:\n        str: The string with comments removed\n    \"\"\"\n[C]\n        self._carrot = 0\n        self._lines[self._line_no] = _strip_comments(self._lines[self._line_no])\n\n    def get_state(self) -> Tuple[int, int]:\n[D]\n    \"\"\"Strip comments from a string\n\n    Args:\n        s (str): The string\n\n    Returns:\n        str: The string"
+    },
+    {
+      "case": "python-json-config",
+      "view": "full",
+      "batch": 5,
+      "prompt": "29433c41f502dc650e195d339b44119940ec9469b8986aabe3450330d60f95bd",
+      "input_ids": "d6c647fb5b9066e40c70049a58c19cc723eeec93c09a96a814c26e6534fd8869",
+      "tokens_in": 756,
+      "tokens_out": 140,
+      "text": "The function `to_timedelta` is used to convert a string representation of a timedelta into a timedelta object. The string is expected to be in the format \"WW:DD:HH:MM:SS\" where:\n\n- W = Number of months\n- D = Number of days\n- H = Number of hours\n- M = Number of minutes\n- S = Number of seconds\n\nThe function takes a string as an argument and returns a timedelta object. The timedelta object represents the time span specified in the string.\n\nHere's a line for the function:\n\n```python\ndef to_timedelta"
+    },
+    {
+      "case": "locust",
+      "view": "full",
+      "batch": 5,
+      "prompt": "e696c8d0c71ac01f7496c1d71aec9c533e8fd8337a52618d49d44ee74d6dfcad",
+      "input_ids": "a4bf6485b04b88af6044786308adbc0e219dedb416b939d182509799c3d3bfa4",
+      "tokens_in": 554,
+      "tokens_out": 127,
+      "text": "[D]\n    \"\"\"\n    Calculate the response time that a certain number of percent of the requests\n    finished within. Arguments:\n    \n    response_times: A StatsEntry.response_times dict\n    num_requests: Number of request made (could be derived from response_times, \n                  but we save some CPU cycles by using the value which we already store)\n    percent: The percentile we want to calculate. Specified in range: 0.0 - 1.0\n    \"\"\"\n[C]\n        \"\"\"\n        return calculate\n<|EOT|>"
+    },
+    {
+      "case": "mf2py",
+      "view": "full",
+      "batch": 5,
+      "prompt": "f435f10a0a3b3a5c53648f4bbea4e5a26b3824d3eacbbc617c8758a4d709cd3b",
+      "input_ids": "008fd7cf7fc7ae32e75dcfd9e0e42ac7fbaba137413944a40727cc10407d2537",
+      "tokens_in": 473,
+      "tokens_out": 140,
+      "text": "The function `normalize_datetime` should take a datetime string as an argument and return a normalized datetime string. The normalized datetime string should be in the format \"day-month-year hour:minute:second\". If the input datetime string is already in the normalized format, the function should return the input datetime string as is.\n\nThe function should handle the conversion of 12-hour time to 24-hour time. If the input datetime string is not in the normalized format, the function should treat it as a full date.\n\nThe function should return a Python Boolean value. If the input datetime string is in the normalized format, the function should return True."
+    },
+    {
+      "case": "striprtf",
+      "view": "full",
+      "batch": 6,
+      "prompt": "83560e00bd5f69553cd496b7c31c281442e311f2c8660e35f5474206579c6795",
+      "input_ids": "be4f53e47c9b4e06ad0ae5336474097841c29bf188c71aa5d8c38a1b5417d424",
+      "tokens_in": 753,
+      "tokens_out": 140,
+      "text": "The `rtf_to_text` function in the `striprtf` module of the `striprtf` package is designed to convert RTF (Rich Text Format) text to plain text. The function takes two arguments: `text`, which is the RTF text to be converted, and `encoding`, which is the encoding to be used. If the RTF file contains an explicit codepage directive, the function defaults to `cp1252` encoding as it is the most commonly used. The function also takes an optional `errors` argument, which defaults to \"strict\", which throws an error.\n\nHere's an example of how"
+    },
+    {
+      "case": "numbers-2-rus",
+      "view": "full",
+      "batch": 6,
+      "prompt": "56d55895faf3a4a1b433a70a6908a4def36fa617cebc57725dfdcc0c28c2612b",
+      "input_ids": "497d00a21e96401b38cb84946681ba0cd4e80124d25e18fd4268f67178b43eab",
+      "tokens_in": 888,
+      "tokens_out": 140,
+      "text": "The converter function in the num2rus module is designed to convert numbers to Russian numerals. The function takes one argument, a number, and an optional argument, zero_on, which defaults to False. If zero_on is True, the function will return 'zero' instead of 'one' for the input 0.\n\nThe function converts the number to a string representation of the Russian numeral. If the number is less than 10, it is converted directly. If the number is between 10 and 19, it is converted to the appropriate Russian numeral. If the number is between 20 and 99, it is converted to"
+    },
+    {
+      "case": "cyrillic-transliteration",
+      "view": "full",
+      "batch": 6,
+      "prompt": "0f35f629e569c3b3dc9f784ff1342b35e2d81eb14b26e8fcef7bd3d0f2255fa9",
+      "input_ids": "c8a255ef56e43cb9b33cbd49a8db86342436e6d3c35c9d100878e4cda8898aff",
+      "tokens_in": 1029,
+      "tokens_out": 140,
+      "text": "The `to_cyrillic` function is used to transliterate a string of characters from Latin to Cyrillic. The function takes two arguments: `string_to_transliterate` and `lang_code`. The `string_to_transliterate` is the Latin string to be transliterated, and `lang_code` is the Cyrillic language code to be used for transliteration.\n\nThe function returns a string of Cyrillic characters transliterated from the given Latin string.\n\nHere is an example of how to use the `to_cyrillic` function:\n\n```python\n"
+    },
+    {
+      "case": "darker",
+      "view": "interface",
+      "batch": 7,
+      "prompt": "53f5703e5d43140bb491d069e74f4c5872a618de119b762692a928e59d59f9ed",
+      "input_ids": "c2c9ed1a29f3354eb772338f97bc808086a3ce74095b2a0cf258f89a1f4d2f8c",
+      "tokens_in": 404,
+      "tokens_out": 140,
+      "text": "I | opcodes_to_edit_linenums | opcodes_to_edit_linenums(opcodes, context_lines)\n\nM | opcodes_to_edit_linenums | The function `opcodes_to_edit_linenums` takes a list of lists `opcodes` and a list of lines `context_lines` as input.\n\nT | opcodes_to_edit_linenums | The function should return a list of lines.\n\nC | opcodes_to_edit_linenums | The function should return a list of lines.\n\n"
+    },
+    {
+      "case": "fuzzyfinder",
+      "view": "interface",
+      "batch": 7,
+      "prompt": "1686fd0f7cdeae108856132f11e88cbf368620cf64d5e3244202091ff7bf0c59",
+      "input_ids": "9defb164ee8681575477b0804da102908bf70d7afd69bf4f66b5dc047e7f0739",
+      "tokens_in": 392,
+      "tokens_out": 28,
+      "text": "I | False | r == fuzzyfinder('x', ['x', 'y', 'z', 'w'])\n<|EOT|>"
+    },
+    {
+      "case": "srt",
+      "view": "interface",
+      "batch": 7,
+      "prompt": "bf20a7747a3d375f3cba6c2dc41248ceb0709e582fa0356122d9e1e294221333",
+      "input_ids": "39d8bb6c809762f61a142ec08b0db0ce90e7a8c388eb2afdf2cb1c932d24bf66",
+      "tokens_in": 394,
+      "tokens_out": 21,
+      "text": "I | True | r == srt_timestamp_to_timedelta(ts)\n<|EOT|>"
+    },
+    {
+      "case": "vpip",
+      "view": "interface",
+      "batch": 7,
+      "prompt": "5f0fcf7f1c33c700b0e1ebb8cf734bc85a589d7a1dbcba280882c48bd60a196a",
+      "input_ids": "e74761770068705a8763e1f31d608c033c290906d5796264465715c016efe3e5",
+      "tokens_in": 375,
+      "tokens_out": 30,
+      "text": "I | False | r == is_compatible(version='v1.0', new_version='v2.0')\n<|EOT|>"
+    },
+    {
+      "case": "falcon",
+      "view": "interface",
+      "batch": 8,
+      "prompt": "b5cdbb3cfe22b45d41d07f75d66d0735fdb2ca1eba4e176c065fab1522bd1078",
+      "input_ids": "9e5eab7bc8ea79cca4cae20d2876be0fbd6987bf049ce97db5aeb2423393badd",
+      "tokens_in": 376,
+      "tokens_out": 16,
+      "text": "I | True | r == to_query_str(params)\n<|EOT|>"
+    },
+    {
+      "case": "pypistats",
+      "view": "interface",
+      "batch": 8,
+      "prompt": "080a372f6d6dad1b5e08dc6722951046d7731e6caed221b5926d64d3d3084859",
+      "input_ids": "528115dee7f09e1597186749d9dd9ca244e8dea8a3877fcf88aeb07cffcac016",
+      "tokens_in": 379,
+      "tokens_out": 18,
+      "text": "I | True | r == _month(202201)\n<|EOT|>"
+    },
+    {
+      "case": "eliottree",
+      "view": "interface",
+      "batch": 8,
+      "prompt": "6e0e2c467135a73402e101b1918ec95ca21c9459152169fc1dc2f26afd1508f0",
+      "input_ids": "d6e0a7de3017ad8e807ac99e667e8da7118116579207a4e33ccb5969c45d4488",
+      "tokens_in": 378,
+      "tokens_out": 15,
+      "text": "I | True | r == _format_value(x)\n<|EOT|>"
+    },
+    {
+      "case": "magma",
+      "view": "interface",
+      "batch": 8,
+      "prompt": "36fc922485cc98e095953aa92b83069fb56c33907cdaf2e3ad5377d8e22bc849",
+      "input_ids": "d57578ab6a677b23afb17a239a8b8932d31afcd20a42e9c6f76ccde99d244779",
+      "tokens_in": 373,
+      "tokens_out": 14,
+      "text": "I | False | r == int2seq(i)\n<|EOT|>"
+    },
+    {
+      "case": "babel",
+      "view": "interface",
+      "batch": 9,
+      "prompt": "4e0f7e1a575635394ee9329b4db309878cfedcb09d765118d9f39e83a86c5f7a",
+      "input_ids": "bdb96c067359b40c3b32d7ad6eb7b89c95dc31ce062cebbd3c37a178a4d50065",
+      "tokens_in": 388,
+      "tokens_out": 18,
+      "text": "I | True | r == parse_time(string, locale, format)\n<|EOT|>"
+    },
+    {
+      "case": "reana-client",
+      "view": "interface",
+      "batch": 9,
+      "prompt": "c3a933b37c6dcb6199c75d010f148ad0862c2e92a90243579e910c8493475bc6",
+      "input_ids": "a5921ac14720465997a2393166109e310ebd28bb36281750e1ed9a5ac4e35e57",
+      "tokens_in": 382,
+      "tokens_out": 18,
+      "text": "I | False | r == get_workflow_duration(workflow)\n<|EOT|>"
+    },
+    {
+      "case": "pelita",
+      "view": "interface",
+      "batch": 9,
+      "prompt": "be50564f7c26ab58c9337409823c0bd8e0030ffd693ddef3d77cdb266266f041",
+      "input_ids": "14128e543b3fc105128e7f528a557d18e1364a48a1a4f4d13d68cc52a08470cf",
+      "tokens_in": 377,
+      "tokens_out": 18,
+      "text": "I | True | r == split_layout_str(layout_str)\n<|EOT|>"
+    },
+    {
+      "case": "rac_aspace",
+      "view": "interface",
+      "batch": 9,
+      "prompt": "7b66648f77e5c8bb7ddb8baf9fa2b9df7cc38d26a151130e596cbb449c46afaa",
+      "input_ids": "2d519fddac4a6d755ce780faeeda6e1a0e8c69f54475f6dc9f2aaa569c89fdbe",
+      "tokens_in": 383,
+      "tokens_out": 16,
+      "text": "I | True | r == format_resource_id(resource)\n<|EOT|>"
+    },
+    {
+      "case": "holoviews",
+      "view": "interface",
+      "batch": 10,
+      "prompt": "e49777e05f138a17b6fe55937bafe4c328bc748e2310dc1a5f0958132a8f4330",
+      "input_ids": "e6e40c30d7f208d59ed5f5c2aa7b7b94ccd9c41fd59bd600cb45f420834d6652",
+      "tokens_in": 381,
+      "tokens_out": 140,
+      "text": "I | False | r == is_nan(x)\n\nExplanation:\nThe function `is_nan` is used to check if a value is a NaN (Not a Number) in Python. NaN is a special value that represents a number that is not a legal number. The `is_nan` function returns True if the input is NaN, and False otherwise.\n\nThe line `r == is_nan(x)` checks if the result of calling `is_nan` on the input `x` is equal to the input `x` itself. If they are equal, it means `x` is a NaN, and the"
+    },
+    {
+      "case": "nbgrader",
+      "view": "interface",
+      "batch": 10,
+      "prompt": "0ce5c393d1a8aef72174fe944f45310f45607f9c840f16788ff44ce4718409f9",
+      "input_ids": "e6dd260e70a9b272f1440f98bb3a7341820305ccbf8346edc6995f16470c0f11",
+      "tokens_in": 381,
+      "tokens_out": 34,
+      "text": "I | True | r == parse_utc('2022-01-01T00:00:00Z')\n<|EOT|>"
+    },
+    {
+      "case": "ruterstop",
+      "view": "interface",
+      "batch": 10,
+      "prompt": "522fc820caf0b0a6fae9626ac08d12a8cf577f33221c0e233e880c71eb4f5278",
+      "input_ids": "cf8855ec5cf4575f4ef92d16a197363b328a8d8fbdb8519c5867ed361b855565",
+      "tokens_in": 377,
+      "tokens_out": 58,
+      "text": "I | False | r == human_delta(since='2022-01-01T00:00:00', until='2022-01-02T00:00:00')\n<|EOT|>"
+    },
+    {
+      "case": "telegram.ongabot",
+      "view": "interface",
+      "batch": 10,
+      "prompt": "c3ddb25ae4f94d05b1bb58a73a218c8ee500d77937c273d4f9227b9fc1ce551f",
+      "input_ids": "ada1d2bb1d3b41e5b0243de7676c57fe6e032f521835ffacc153e96456a1c962",
+      "tokens_in": 394,
+      "tokens_out": 33,
+      "text": "I | True | r == get_upcoming_wednesday_date(today, '2022-03-01')\n<|EOT|>"
+    },
+    {
+      "case": "asv",
+      "view": "interface",
+      "batch": 11,
+      "prompt": "ec09a147f3ace92ddb71b203f0123c5006b2110ab5a5a44da08306cb3b1a35ef",
+      "input_ids": "8afd6d95cbb0ef291e9aee610da507ecc17cbcf846387d1f80dda24b64b73964",
+      "tokens_in": 383,
+      "tokens_out": 9,
+      "text": "I | True | True | True\n<|EOT|>"
+    },
+    {
+      "case": "simulators",
+      "view": "interface",
+      "batch": 11,
+      "prompt": "8be272347f3f1de4b0b284d224b8f897ee54269579900b68107e61b06039c2df",
+      "input_ids": "159e48131374b319606d9a47ce3a15fe42d74bdb3997f4be9f52e3dfde265141",
+      "tokens_in": 383,
+      "tokens_out": 15,
+      "text": "I | True | r == day_percentage(date)\n<|EOT|>"
+    },
+    {
+      "case": "conformity",
+      "view": "interface",
+      "batch": 11,
+      "prompt": "242ae5d2cd83d2501cb316f914866966b6dd8516ff7af5a8450c94f116bb9be9",
+      "input_ids": "11b21605839c89589a323a99b09335432b7ca93e3969ebafb1d72753ab5bbe6d",
+      "tokens_in": 372,
+      "tokens_out": 14,
+      "text": "I | False | r == strip_none(x)\n<|EOT|>"
+    },
+    {
+      "case": "frictionless-py",
+      "view": "interface",
+      "batch": 11,
+      "prompt": "ac72936e5e998771dfef47155e4648f8066d2cd86c8b75d67e4f919ff5bbd484",
+      "input_ids": "ac9da43f0232b94c2e69640fd3d5be51525365ff63e50e51d694a7c6816f94be",
+      "tokens_in": 393,
+      "tokens_out": 29,
+      "text": "I | True | r == _wrap_text_to_colwidths(list_of_lists, colwidths)\n<|EOT|>"
+    },
+    {
+      "case": "func_adl",
+      "view": "interface",
+      "batch": 12,
+      "prompt": "4fa54a8b93f381bab58e02a48d78d4c2318290628e00233bd976de064ba00e69",
+      "input_ids": "7e6b24181084178552421cd051475cf5e5e90b66b214535413cd7dc88ce5e6e9",
+      "tokens_in": 374,
+      "tokens_out": 15,
+      "text": "I | False | r == _strip_comments(s)\n<|EOT|>"
+    },
+    {
+      "case": "python-json-config",
+      "view": "interface",
+      "batch": 12,
+      "prompt": "a6f300bca3fc2a543820c8a18c4d5dfb5f7f851480b241be88afc9be91549c3f",
+      "input_ids": "8475a3c3a44d8326553caabd0bd151e77cc454d1fb14b1b5d64384ae1c467a38",
+      "tokens_in": 385,
+      "tokens_out": 16,
+      "text": "I | True | r == to_timedelta(x)\n<|EOT|>"
+    },
+    {
+      "case": "locust",
+      "view": "interface",
+      "batch": 12,
+      "prompt": "da138016ba16206c4c5e482917c128ecf851a2ac1ad7d54c00b99ea058f155f6",
+      "input_ids": "95bde4270e392d3baa9d3b7e42d66b526037e504aed57e49eea6d582d8d655ee",
+      "tokens_in": 391,
+      "tokens_out": 28,
+      "text": "I | True | r == calculate_response_time_percentile(response_times, num_requests, percent)\n<|EOT|>"
+    },
+    {
+      "case": "mf2py",
+      "view": "interface",
+      "batch": 12,
+      "prompt": "ca89004b92c55d7a88d597b102ad69924365cb6f65cf8b25c5a13a1f944ce114",
+      "input_ids": "aab2c9c899e1ebd8e8b57793c8e2f289951e8e3144dc7558134ae72bb0db74e3",
+      "tokens_in": 374,
+      "tokens_out": 16,
+      "text": "I | True | r == normalize_datetime(dtstr)\n<|EOT|>"
+    },
+    {
+      "case": "striprtf",
+      "view": "interface",
+      "batch": 13,
+      "prompt": "3e71793a53be3f10b559a3a27b465f4f1f57a1a3e828ed438e6ed6e7f67a46dc",
+      "input_ids": "642327e6ae2bf4a290e6826010348fbe62ac6597f77c529cd0e779d5f30090ce",
+      "tokens_in": 383,
+      "tokens_out": 17,
+      "text": "I | True | r == rtf_to_text(text)\n<|EOT|>"
+    },
+    {
+      "case": "numbers-2-rus",
+      "view": "interface",
+      "batch": 13,
+      "prompt": "9bca13d2233c3fe3f53197438f588db4ddc9afd922ec541d8f9a04c840159f34",
+      "input_ids": "44354d3312093cea96682b7dbf3f679ff27bd8bd4eb36f2ff813787b04e7fd37",
+      "tokens_in": 371,
+      "tokens_out": 12,
+      "text": "I | True | r == x.upper()\n<|EOT|>"
+    },
+    {
+      "case": "cyrillic-transliteration",
+      "view": "interface",
+      "batch": 13,
+      "prompt": "3121198bd6e96657421d55c7ff6eaa35cfab536728e1aad2f78751ffa28cd490",
+      "input_ids": "4111a1fd7dd3985709cfb33eaa46ecaf4a8e35d1508e9dc1e9a6801a4c03a1d6",
+      "tokens_in": 387,
+      "tokens_out": 20,
+      "text": "I | False | r == to_cyrillic(\"x\", \"cy\")\n<|EOT|>"
+    },
+    {
+      "case": "darker",
+      "view": "unrelated",
+      "batch": 14,
+      "prompt": "3b8ecfbb3ebd6e8a6d389f65158e270266a75804f9e9863b52418f31dd78783e",
+      "input_ids": "d39d3e0f19514d2dcf8bbe4280ef2cae8084d4c6b5b3cbee2252615c00492808",
+      "tokens_in": 794,
+      "tokens_out": 140,
+      "text": "D\n    \"\"\"\n    Format a value for a task tree.\n    \"\"\"\n[T]\n    def test_datetime(self):\n        \"\"\"\n        Format ``datetime`` values as ISO8601.\n        \"\"\"\n        now = datetime(2015, 6, 6, 22, 57, 12)\n        self.assertThat(\n            _format_value(now),\n            Equals('2015-06-06 22:57:12'))\n\n    def test_unicode(self):\n        \"\"\"\n        Encode ``unic"
+    },
+    {
+      "case": "fuzzyfinder",
+      "view": "unrelated",
+      "batch": 14,
+      "prompt": "4be4f50623e5e8ad0ae6415bd5a73508845671c66967ac110b7c6beefe027ed0",
+      "input_ids": "cb6e65867ca7f2608231a430af2c2575edcf5555d2f302cadeef471e6b49697f",
+      "tokens_in": 464,
+      "tokens_out": 140,
+      "text": "[D]\n    \"\"\"\n    Checks whether value is NaN on arbitrary types\n    \"\"\"\n[C]\n                    v for r in values for v in r\n                    if not is_nan(v) and v is not None])\n                return arr[0], arr[-1]\n            elif arr.dtype.kind in 'M':\n                \"\"\"\n                Checks whether value is NaN on arbitrary types\n                \"\"\"\n                specific_property = get_specific_property(r)\n                return specific_property, specific_property\n            else:\n                return None, None\n            return arr[0], arr[-1]\n"
+    },
+    {
+      "case": "srt",
+      "view": "unrelated",
+      "batch": 14,
+      "prompt": "f5889ad0b238c07fae134cbf87b56aa2032ea2e6899dc6bb954ef1b3f05c22b3",
+      "input_ids": "e3c65a9221e9b58ba78c3ae8783a0ee6696698f8577d64cfe8266fdf9e9793ef",
+      "tokens_in": 764,
+      "tokens_out": 140,
+      "text": "[D]\n    \"\"\" Converts the rtf text to plain text.\n\n    Parameters\n    ----------\n    text : str\n        The rtf text\n    encoding : str\n        Input encoding which is ignored if the rtf file contains an explicit codepage directive, \n        as it is typically the case. Defaults to `cp1252` encoding as it the most commonly used.\n    errors : str\n        How to handle encoding errors. Default is \"strict\", which throws an error. Another\n        option is \"ignore\" which, as the name says, ignores encoding errors.\n\n    Returns\n   "
+    },
+    {
+      "case": "vpip",
+      "view": "unrelated",
+      "batch": 14,
+      "prompt": "042a04af8245e88298aa32dc483a45ed83114f8a1f597e20909db97c5b5e2e5b",
+      "input_ids": "e8359c4a0e97242f92d98ea04939bea060588a576a4b703cf2c4e536adad75f7",
+      "tokens_in": 908,
+      "tokens_out": 140,
+      "text": "The function `is_compatible` is expected to be a part of a larger system that handles versioning. The function is expected to be able to compare two versions, and return a boolean indicating whether the first version is compatible with the second.\n\nThe function should take two arguments: `version` and `new_version`. The `version` argument should be a string representing a version number, and the `new_version` argument should be a string representing a new version number.\n\nThe function should return a boolean indicating whether the `version` is compatible with the `new_version`.\n\nHere are some examples of how the function might be used:\n\n"
+    },
+    {
+      "case": "falcon",
+      "view": "unrelated",
+      "batch": 15,
+      "prompt": "53d524b37ed76e52e557c3ab756cf1cd6f33d4dfb5029aad286ea04a1fb698a7",
+      "input_ids": "fbf62271e0d8036e764e95ded1a7c8efdaf666a42b3b2cb6e032618c750c7986",
+      "tokens_in": 474,
+      "tokens_out": 140,
+      "text": "[D]\n    \"\"\"Create new list with wrapped text with different column width.\n    Args:\n        list_of_lists (List): List of lines\n        colwidths (List): width for each column\n\n    Returns:\n        List: list of lines with wrapped text\n\n    \"\"\"\n[C]\n                )\n            content = _wrap_text_to_colwidths(content)\n            typer.secho(\n                str(\nInfer a specific necessary property of the returned value on valid unseen inputs, justified by a record.\nOne line only: SOURCE | SCOPE | CHECK\nSOUR"
+    },
+    {
+      "case": "pypistats",
+      "view": "unrelated",
+      "batch": 15,
+      "prompt": "738ebc5555ea56ef6f0adf472d9a23479023dc9a3a3a4985022080bc33f22abb",
+      "input_ids": "d41f69c865af6008bf3ee1a59dbb82038abf50a88619ee0b2e0aee66c249dfd4",
+      "tokens_in": 750,
+      "tokens_out": 140,
+      "text": "[D]\n    \"\"\"\n    Converts the given value into a timedelta object.\n    The timedelta needs to be specified as a colon separated string, e.g.: \"0:0:23:00:00\"\n        The format is as follows \"WW:DD:HH:MM:SS\"\n        W = number of months\n        D = number of days\n        H = number of hours\n        M = number of minutes\n        S = number of seconds\n\n    :param value: The timedelta as string.\n    :return: A timedelta value representing the timespan that is specified."
+    },
+    {
+      "case": "eliottree",
+      "view": "unrelated",
+      "batch": 15,
+      "prompt": "adfde8607e6964176f79bbf318d91b74025791d14f2a5941598a962cf8a4d0bc",
+      "input_ids": "0d48899a1295c76aa3d7d70e6005e4d6aa3c7788a934a8e68b6df24e0afba17a",
+      "tokens_in": 730,
+      "tokens_out": 140,
+      "text": "The `_format_value` function in the `falcon` module is used to convert a dictionary of parameters to a query string. The function takes a dictionary as an argument, where each key is a parameter name, and each value is either a `str` or something that can be converted into a `str`. If `params` is a `list`, it will be converted to a comma-delimited string of values (e.g., 'thing=1,2,3').\n\nThe function returns a string that includes the '?' prefix, or an empty string if no parameters are given (the `dict` is empty).\n\nThe function"
+    },
+    {
+      "case": "magma",
+      "view": "unrelated",
+      "batch": 15,
+      "prompt": "dfa057176167b577869bc480af7f5c91652e57aa16bd86a8b4b2893589bfafb9",
+      "input_ids": "adeb967152a3a2320d9b730cbc217c528cc4d0b3ba09ed7cb7605d38c875c548",
+      "tokens_in": 472,
+      "tokens_out": 140,
+      "text": "Line:\n\n    \"\"\"Convert 12-hour time to 24-hour time.\n\n    Args:\n        i (int): 12-hour time in format hh:mm.\n\n    Returns:\n        str: 24-hour time in format hh:mm.\n    \"\"\"\n\nThis line is a docstring for the function `int2seq`. It describes the function's purpose, its inputs and outputs, and its behavior. The inputs are an integer `i` and a string `n`, and the output is a string `r`.\n\nThe function converts a 12"
+    },
+    {
+      "case": "babel",
+      "view": "unrelated",
+      "batch": 16,
+      "prompt": "18bd3ad5016208644d1be2d4207f35134ff5914efcb05020a7abd4c5b42e9d5c",
+      "input_ids": "376716fe936a5376462254c020be3ccc22cbd0ba14205f17eaa57aaf1113b620",
+      "tokens_in": 499,
+      "tokens_out": 140,
+      "text": "[D]\n    \"\"\"\n    Parses a time string into a datetime object.\n    \"\"\"\n[C]\n    def parse_time(self, time_string, locale='en_us', format='HH:MM:SS'):\n        try:\n            return datetime.strptime(time_string, format)\n        except ValueError:\n            return None\n\nInfer a specific necessary property of the returned value on valid unseen inputs, justified by a record.\nOne line only: SOURCE | SCOPE | CHECK\nSOURCE is one visible letter (D, C). SCOPE is a Python"
+    },
+    {
+      "case": "reana-client",
+      "view": "unrelated",
+      "batch": 16,
+      "prompt": "c220752737a21cd972ff6ec6e88a28a2d331e6d3766f2bdc9b91ba75938234fa",
+      "input_ids": "704f3055dfb4f346f462c56dcbc7ad7603e0393d8cc4954b3464876d24b1db88",
+      "tokens_in": 746,
+      "tokens_out": 140,
+      "text": "The function `get_workflow_duration` should take a dictionary as an argument, where each key-value pair represents a progress record. The key is the name of the progress, and the value is a dictionary with keys 'since', 'until', and 'duration'. The 'since' key is a datetime object representing when the progress started, and the 'until' key is a datetime object representing when the progress should be completed. The 'duration' key is a timedelta object representing the actual duration of the progress.\n\nThe function should return a string describing the remaining time until the progress should be completed. The string should be in the format \"X hours Y minutes Z"
+    },
+    {
+      "case": "pelita",
+      "view": "unrelated",
+      "batch": 16,
+      "prompt": "453dbc5fdbcd4c13180060dd0b9888ba776ac3523d2e41a3aeb4e06982a76568",
+      "input_ids": "6ac20c892fd80fde5f7469b2cc14f06bc77789c6fb5c9b8c09f77e98854c5cfd",
+      "tokens_in": 539,
+      "tokens_out": 140,
+      "text": "The `split_layout_str` function is used to split a string into a list of substrings based on a specified delimiter. The function is defined in the `cli` module.\n\nThe function takes a string `layout_str` as an argument. The string is split into a list of substrings using the `split` function. The delimiter is set to a space, which means the string is split into words. The function returns a list of substrings.\n\nThe function is used in the test case `test__month`. The test case is used to test the function with a string \"2018-07\". The first"
+    },
+    {
+      "case": "rac_aspace",
+      "view": "unrelated",
+      "batch": 16,
+      "prompt": "05644dfed733c65a0088cd4e88139b2c9b4359512405106fbc8fb5b477ebc3f5",
+      "input_ids": "565f53b6cf7fa883389af272425dd7a24ee4ce62d218afdd904c656bc62c3766",
+      "tokens_in": 678,
+      "tokens_out": 140,
+      "text": "The function `format_resource_id` is used to format a resource ID. The resource ID is a string that uniquely identifies a resource. The format of the ID can vary depending on the specific requirements of the system. The function `format_resource_id` takes a dictionary of fields and a separator as arguments and returns a formatted string.\n\nHere is a line of code that could be used for `format_resource_id`:\n\n```python\ndef format_resource_id(resource, separator):\n    return separator.join(resource.values())\n```\n\nThis function will take a dictionary of fields and a separator as arguments"
+    },
+    {
+      "case": "holoviews",
+      "view": "unrelated",
+      "batch": 17,
+      "prompt": "56ac960594c58036d309cb748da41cb197034b6089717c73702d2fb0540f1776",
+      "input_ids": "8bc39c744998feeb11ae89e06f53703d46e5609a4270db0c1e1e9ef945b4d4d7",
+      "tokens_in": 544,
+      "tokens_out": 140,
+      "text": "[D]\n    \"\"\"\n    Check if a given value is NaN.\n    \"\"\"\n[C]\n        \"\"\"\n        return numpy.isnan(x)\n    \n    def is_nan(self, x):\nInfer a specific necessary property of the returned value on valid unseen inputs, justified by a record.\nOne line only: SOURCE | SCOPE | CHECK\nSOURCE is one visible letter (D, C). SCOPE is a Python Boolean on inputs only. Use True for all valid calls. CHECK is a Python Boolean using r. Do not call the target. If insufficient support, output ? instead."
+    },
+    {
+      "case": "nbgrader",
+      "view": "unrelated",
+      "batch": 17,
+      "prompt": "43846c5a91e20ab60045a1182ed790e0a65200c97dcd2f32f0f72c1b8540218a",
+      "input_ids": "c610bbc9e44f767167e5e43fa1001210d2a899a813c597309c12e7b86d8eb6da",
+      "tokens_in": 898,
+      "tokens_out": 140,
+      "text": "The function `parse_utc` is expected to convert a timestamp represented as an ISO string to a Python datetime object. The function should take a string argument `ts` representing the timestamp in ISO format. The function should return a datetime object.\n\nHere's a possible implementation:\n\n```python\nfrom datetime import datetime\n\ndef parse_utc(ts):\n    return datetime.strptime(ts, '%Y-%m-%dT%H:%M:%S.%fZ')\n```\n\nThis function uses the `datetime.strptime` method to convert the ISO string to a datetime object. The format string"
+    },
+    {
+      "case": "ruterstop",
+      "view": "unrelated",
+      "batch": 17,
+      "prompt": "b500e4e9048e71ffeb3c75dd5ab3a6886430f16531e620fb1f17339a3fed9e08",
+      "input_ids": "31f5aeebdd333b5e9e3a0a2287b2c6bb9e3badc4d9661dd8a93d65713edacf72",
+      "tokens_in": 795,
+      "tokens_out": 140,
+      "text": "The function `human_delta` is used to calculate the day percentage. The day percentage is calculated by dividing the time difference between two dates by the total number of seconds in a day. The function takes two arguments: `until` and `since`. If only `since` is provided, it calculates the day percentage from the current time to the `since` time. If both `until` and `since` are provided, it calculates the day percentage from the `since` time to the `until` time.\n\nThe function returns a float value between 0 and 1. The day percentage is calculated based on the time difference between the two dates.\n"
+    },
+    {
+      "case": "telegram.ongabot",
+      "view": "unrelated",
+      "batch": 17,
+      "prompt": "8139ef6ba1d3de5b87a5817139b74fece4f50c40ebece69b32c50b77ac6b4e0e",
+      "input_ids": "6d4699f5eff0779f54d879329d185d115379540450192c5b6d92052cd031e59b",
+      "tokens_in": 589,
+      "tokens_out": 140,
+      "text": "[D]\n    \"\"\"Get the upcoming Wednesday date.\n    \n    :type today: str\n    :rtype: str\n    \"\"\"\n[T]\ndef test_get_upcoming_wednesday_date():\n    from datetime import datetime, timedelta\n    from dateutil.relativedelta import relativedelta\n    today = datetime.now()\n    if today.weekday() == 2:  # Wednesday\n        upcoming_wednesday = today + relativedelta(days=+2)\n    else:\n        upcoming_wednesday = today + relativedelta(days=+(7-today.week"
+    },
+    {
+      "case": "asv",
+      "view": "unrelated",
+      "batch": 18,
+      "prompt": "3b09c3351b100149616737dcb53caf33dbe3dda7f636b904d0f6177afef90ebc",
+      "input_ids": "9d806181a24d0689cea57fe78693dfabfec61ebdf8b44c8ff24c5b0d5be81238",
+      "tokens_in": 797,
+      "tokens_out": 140,
+      "text": "The `human_float` function should take in a string and a locale as arguments. The string should contain a number and a unit of time (e.g., \"3 hours\"). The locale should be used to format the number and unit of time.\n\nThe function should return a float. The float should be the number parsed from the string, and the unit of time parsed from the string.\n\nHere is a possible implementation:\n\n```python\nimport re\nfrom datetime import time\n\ndef human_float(string, locale):\n    match = re.match(r'(\\d+\\.\\d+)\\s*([a-zA-Z"
+    },
+    {
+      "case": "simulators",
+      "view": "unrelated",
+      "batch": 18,
+      "prompt": "e62a2bbcda431840d10689a855d5bc45121eeb4ef0cc7813ad89905f72e6c0fb",
+      "input_ids": "1cd45a7db35bc4ffff3113c4033a101152973fa1813a6ee2d9f77a0b5c116b82",
+      "tokens_in": 675,
+      "tokens_out": 140,
+      "text": "D\n    r\"\"\"\n    Calculate the day percentage from a given date.\n\n    .. doctest::\n\n        >>> day_percentage('2022-01-01', '2022-01-02')\n        50.0\n\n    :param str start_date: The start date in ISO format\n    :param str end_date: The end date in ISO format\n    :returns: The day percentage\n    :rtype: float\n    \"\"\"\n[T]\n@given(dates())\ndef test_day_percentage_too_short_raises(start_"
+    },
+    {
+      "case": "conformity",
+      "view": "unrelated",
+      "batch": 18,
+      "prompt": "6c62e4c1b194dd7bdfca772bcad2dc41bec55b7594fd304870a6de3da93d3318",
+      "input_ids": "d6cc665e7b182be34ada21a50ecc4f71b6608f20671244bc24e329549fde1bba",
+      "tokens_in": 1014,
+      "tokens_out": 97,
+      "text": "The `strip_none` function in Python is used to remove None values from a list. If a list contains None, the `strip_none` function will remove all None values from the list.\n\nHere is the line for the `strip_none` function:\n\n```python\nr = [i for i in r if i is not None]\n```\n\nThis line of code will remove all None values from the list `r`.\n<|EOT|>"
+    },
+    {
+      "case": "frictionless-py",
+      "view": "unrelated",
+      "batch": 18,
+      "prompt": "7620db1bc522a5d110d3b1d30c20d121f8301b9c51e5ab3dc05d2562684790ce",
+      "input_ids": "3bf1058eda66aaf87f1ab5a4f41f08f5a2711c4a2bc5219b2836a796d5437be3",
+      "tokens_in": 491,
+      "tokens_out": 140,
+      "text": "[D]\n    \"\"\"Wrap text to column widths\n\n    Args:\n        list_of_lists (List[str]): The list of strings to be wrapped\n        colwidths (List[int]): The list of column widths\n\n    Returns:\n        List[str]: The list of strings wrapped to the specified column widths\n    \"\"\"\n[C]\n        self._carrot = 0\n        self._lines[self._line_no] = _wrap_text_to_colwidths(self._lines[self._line_no], colwidths)\n\n    def get_state(self)"
+    },
+    {
+      "case": "func_adl",
+      "view": "unrelated",
+      "batch": 19,
+      "prompt": "8f6b74ca01c0d3e3338ffc79e0a9c14c2cc1a6f7dcd0c8c45734ade50283c8ba",
+      "input_ids": "599e35a14f38c7d521d33083f8827f5544b717c90969e4d4dee2ab96cfe5c96f",
+      "tokens_in": 974,
+      "tokens_out": 140,
+      "text": "The `_strip_comments` function in the `fuzzyfinder` module is designed to strip comments from a string. The function takes two arguments: `s`, which is the string from which comments need to be removed, and `collection`, which is a collection of strings. The function returns a generator that yields a list of suggestions narrowed down from `collection` using the `s` string.\n\nThe function is documented with a docstring that includes the following:\n\n- Args:\n  - input (str): A partial string which is typically entered by a user.\n  - collection (iterable): A collection of strings which will be"
+    },
+    {
+      "case": "python-json-config",
+      "view": "unrelated",
+      "batch": 19,
+      "prompt": "e4f1573f9e56f9054a4859449908e794a9d7b8fb0548382c7773f4dd085be731",
+      "input_ids": "e4ae13d56996792daad75347a779baf745056b58f8e1d2d6495961536427dacb",
+      "tokens_in": 581,
+      "tokens_out": 140,
+      "text": "[D]\n    \"\"\"Converts a string to a timedelta object.\n\n    Args:\n        value (str): a string representing a duration.\n\n    Returns:\n        timedelta: a timedelta object representing the duration represented by the\n            string.\n    \"\"\"\n[T]\n    def test_to_timedelta(self):\n        \"\"\"Checks whether the function returns a timedelta object as expected.\"\"\"\n        value = \"1 day 2 hours 3 minutes 4 seconds\"\n        result = data_helpers.to_timedelta(value)\n        self.assertIsInstance"
+    },
+    {
+      "case": "locust",
+      "view": "unrelated",
+      "batch": 19,
+      "prompt": "97088698ddb8161e9929fc5bbf71038ffc6d6ddb07dc4cd7a922017fb9f9de4f",
+      "input_ids": "0548e3c179a6f4bb3a17576eac8a39c18d556e4fd60394659a12622c8faf6a2d",
+      "tokens_in": 549,
+      "tokens_out": 140,
+      "text": "The function `calculate_response_time_percentile` is a method in a class, and it takes in three arguments: `response_times`, `num_requests`, and `percent`. The function calculates the percentile of the `response_times` based on the `percent` value.\n\nThe function is expected to return a value. The return value is a float.\n\nThe function is expected to handle invalid inputs. If the `response_times` is not a dictionary, or `num_requests` is not an integer, or `percent` is not a float, the function should return `None`.\n\nThe"
+    },
+    {
+      "case": "mf2py",
+      "view": "unrelated",
+      "batch": 19,
+      "prompt": "32eed5a7d1fa6b1fe8fe1f94bca2c1e4e27b5c52040a267451b5741c196b4741",
+      "input_ids": "82abe7a5b9e2eb69318fbff59e6decdc8535a72793d393d7750120daf9ec0ea3",
+      "tokens_in": 584,
+      "tokens_out": 140,
+      "text": "The `normalize_datetime` function in the `gradebook` module of the `gradebook` application could be implemented as follows:\n\n```python\ndef normalize_datetime(dtstr):\n    \"\"\"Parses a timestamp into datetime format, converting it to UTC if necessary.\"\"\"\n    if isinstance(dtstr, str):\n        if dtstr.endswith(' PST'):\n            dtstr = dtstr[:-3] + ' UTC'\n        try:\n            dt = datetime.strptime(dtstr, '%Y-%m-%d %H:%M:%S.%f')\n       "
+    },
+    {
+      "case": "striprtf",
+      "view": "unrelated",
+      "batch": 20,
+      "prompt": "4b8dfb50f7288be2db35b89720ea9f1fda6e78cab048baf8ad04b18dedb2cac8",
+      "input_ids": "173add72a11589dfea87b3d45a47d0668e4b4eef7d043f222e6e04d7fd059a04",
+      "tokens_in": 747,
+      "tokens_out": 140,
+      "text": "The `rtf_to_text` function is used to convert RTF files to text. The function takes an RTF file as input and returns the text content of the RTF file.\n\nHere is a line for `rtf_to_text`:\n\n```python\n\"rtf_to_text\", \"input_file\", \"output_file\"\n```\n\nIn this line, `input_file` is the path to the RTF file that you want to convert to text, and `output_file` is the path where you want the converted text to be saved.\n\nThe function will read the RTF file, convert the"
+    },
+    {
+      "case": "numbers-2-rus",
+      "view": "unrelated",
+      "batch": 20,
+      "prompt": "d4c89a76a020123d9445a048d37a14b51845b1d0589aacb2711f9909b9f48440",
+      "input_ids": "29e7ec51c810b0a30e1dc6bd055b9f4f0f6a834fea92d0a6b938d15c157b6551",
+      "tokens_in": 550,
+      "tokens_out": 25,
+      "text": "D | isinstance(x,str) and len(x)>0 | r == x.upper()\n<|EOT|>"
+    },
+    {
+      "case": "cyrillic-transliteration",
+      "view": "unrelated",
+      "batch": 20,
+      "prompt": "f84ab85f4b2bc375af01b90bb2d89d917e309b894419ba358e18001d524a84f3",
+      "input_ids": "31935e1537431079e3d014fc454996e81dac2c98071488349b2ab7f90fa05fc0",
+      "tokens_in": 1050,
+      "tokens_out": 140,
+      "text": "The function `opcodes_to_edit_linenums` is used to convert the diff opcodes to line numbers of edited lines in the destination file. The opcodes are represented as tuples, where the first two elements are the type of operation (replace, insert, equal), the next two are the start and end line numbers, and the last two are the context lines before and after an edited line.\n\nThe function `opcodes_to_edit_linenums` takes two arguments: `opcodes`, which is a list of diff opcodes, and `context_lines`, which is the number of lines before"
+    }
+  ],
+  "peak_memory_bytes": 2037307392
+}
