@@ -1,0 +1,6583 @@
+{
+  "split": {
+    "main": [
+      "func_adl",
+      "telegram.ongabot",
+      "mf2py",
+      "magma",
+      "holoviews",
+      "nbgrader",
+      "pelita",
+      "python-json-config",
+      "eliottree",
+      "conformity",
+      "cyrillic-transliteration",
+      "babel",
+      "pypistats",
+      "asv",
+      "ruterstop",
+      "striprtf",
+      "simulators",
+      "locust"
+    ],
+    "confirmation": [
+      "vpip",
+      "numbers-2-rus",
+      "frictionless-py",
+      "srt",
+      "darker",
+      "rac_aspace",
+      "fuzzyfinder",
+      "falcon",
+      "reana-client"
+    ]
+  },
+  "kinds": {
+    "extension": 6,
+    "exception": 6,
+    "overlap": 1,
+    "repair": 2,
+    "removed": 2,
+    "indirect": 7,
+    "ambiguous": 3
+  },
+  "hypotheses": {
+    "darker": {
+      "Q7": {
+        "status": "invalid",
+        "reason": "output binding"
+      },
+      "Q1": {
+        "status": "abstain"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "valid",
+        "source": "I",
+        "when": "True",
+        "test": "all(isinstance(opcode, list) for opcode in r)"
+      },
+      "unrelated": {
+        "status": "abstain"
+      },
+      "gate": false
+    },
+    "fuzzyfinder": {
+      "Q7": {
+        "status": "invalid",
+        "reason": "shadow"
+      },
+      "Q1": {
+        "status": "abstain"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "valid",
+        "source": "I",
+        "when": "True",
+        "test": "all(isinstance(item, str) for item in r)"
+      },
+      "unrelated": {
+        "status": "valid",
+        "source": "C",
+        "when": "True",
+        "test": "isinstance(r,list) and all(isinstance(item,str) for item in r)"
+      },
+      "gate": false
+    },
+    "srt": {
+      "Q7": {
+        "status": "invalid",
+        "reason": "unknown name"
+      },
+      "Q1": {
+        "status": "format"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "valid",
+        "source": "I",
+        "when": "True",
+        "test": "r >= 0"
+      },
+      "unrelated": {
+        "status": "abstain"
+      },
+      "gate": false
+    },
+    "vpip": {
+      "Q7": {
+        "status": "valid",
+        "source": "T",
+        "when": "True",
+        "test": "r is bool"
+      },
+      "Q1": {
+        "status": "abstain"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "invalid",
+        "reason": "unknown name"
+      },
+      "unrelated": {
+        "status": "abstain"
+      },
+      "gate": false
+    },
+    "falcon": {
+      "Q7": {
+        "status": "valid",
+        "source": "T",
+        "when": "True",
+        "test": "r.startswith('?')"
+      },
+      "Q1": {
+        "status": "invalid",
+        "reason": "unknown name"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "valid",
+        "source": "I",
+        "when": "True",
+        "test": "isinstance(r, str)"
+      },
+      "unrelated": {
+        "status": "abstain"
+      },
+      "gate": false
+    },
+    "pypistats": {
+      "Q7": {
+        "status": "valid",
+        "source": "T",
+        "when": "True",
+        "test": "isinstance(r, tuple) and len(r) == 2 and isinstance(r[0], str) and isinstance(r[1], str)"
+      },
+      "Q1": {
+        "status": "format"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "valid",
+        "source": "I",
+        "when": "True",
+        "test": "r[1] == int(r[0][5:])"
+      },
+      "unrelated": {
+        "status": "valid",
+        "source": "T",
+        "when": "True",
+        "test": "r[0] == int(r[1].split('_')[0])"
+      },
+      "gate": false
+    },
+    "eliottree": {
+      "Q7": {
+        "status": "citation"
+      },
+      "Q1": {
+        "status": "invalid",
+        "reason": "output binding"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "valid",
+        "source": "I",
+        "when": "True",
+        "test": "isinstance(r, str)"
+      },
+      "unrelated": {
+        "status": "abstain"
+      },
+      "gate": false
+    },
+    "magma": {
+      "Q7": {
+        "status": "invalid",
+        "reason": "call"
+      },
+      "Q1": {
+        "status": "abstain"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "invalid",
+        "reason": "unknown name"
+      },
+      "unrelated": {
+        "status": "abstain"
+      },
+      "gate": false
+    },
+    "babel": {
+      "Q7": {
+        "status": "invalid",
+        "reason": "output binding"
+      },
+      "Q1": {
+        "status": "abstain"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "valid",
+        "source": "I",
+        "when": "True",
+        "test": "isinstance(r, str) and len(r) == 8 and r[2] == ':' and r[5] == ':'"
+      },
+      "unrelated": {
+        "status": "valid",
+        "source": "C",
+        "when": "True",
+        "test": "isinstance(r, str) and len(r) == 8 and r.count(':') == 2"
+      },
+      "gate": false
+    },
+    "reana-client": {
+      "Q7": {
+        "status": "citation"
+      },
+      "Q1": {
+        "status": "abstain"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "valid",
+        "source": "I",
+        "when": "True",
+        "test": "r >= 0"
+      },
+      "unrelated": {
+        "status": "invalid",
+        "reason": "output binding"
+      },
+      "gate": false
+    },
+    "pelita": {
+      "Q7": {
+        "status": "valid",
+        "source": "T",
+        "when": "True",
+        "test": "r.strip() != \"\""
+      },
+      "Q1": {
+        "status": "abstain"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "valid",
+        "source": "I",
+        "when": "True",
+        "test": "isinstance(r, list) and all(isinstance(item, tuple) and len(item) == 2 for item in r)"
+      },
+      "unrelated": {
+        "status": "citation"
+      },
+      "gate": false
+    },
+    "rac_aspace": {
+      "Q7": {
+        "status": "invalid",
+        "reason": "unknown name"
+      },
+      "Q1": {
+        "status": "valid",
+        "source": "T",
+        "when": "True",
+        "test": "r == \"1:2:3:4\""
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "valid",
+        "source": "I",
+        "when": "True",
+        "test": "isinstance(r, str)"
+      },
+      "unrelated": {
+        "status": "abstain"
+      },
+      "gate": false
+    },
+    "holoviews": {
+      "Q7": {
+        "status": "citation"
+      },
+      "Q1": {
+        "status": "abstain"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "valid",
+        "source": "I",
+        "when": "True",
+        "test": "isinstance(r,bool) and (r if isinstance(x,(int,float)) else not r)"
+      },
+      "unrelated": {
+        "status": "abstain"
+      },
+      "gate": false
+    },
+    "nbgrader": {
+      "Q7": {
+        "status": "valid",
+        "source": "T",
+        "when": "True",
+        "test": "isinstance(r, str) and len(r) > 0"
+      },
+      "Q1": {
+        "status": "invalid",
+        "reason": "output binding"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "valid",
+        "source": "I",
+        "when": "True",
+        "test": "isinstance(r, str) and len(r) > 0"
+      },
+      "unrelated": {
+        "status": "citation"
+      },
+      "gate": false
+    },
+    "ruterstop": {
+      "Q7": {
+        "status": "invalid",
+        "reason": "output binding"
+      },
+      "Q1": {
+        "status": "valid",
+        "source": "T",
+        "when": "True",
+        "test": "r >= 0"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "invalid",
+        "reason": "grammar"
+      },
+      "unrelated": {
+        "status": "valid",
+        "source": "T",
+        "when": "True",
+        "test": "0 <= r < 1"
+      },
+      "gate": false
+    },
+    "telegram.ongabot": {
+      "Q7": {
+        "status": "invalid",
+        "reason": "attribute"
+      },
+      "Q1": {
+        "status": "abstain"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "invalid",
+        "reason": "attribute"
+      },
+      "unrelated": {
+        "status": "invalid",
+        "reason": "attribute"
+      },
+      "gate": false
+    },
+    "asv": {
+      "Q7": {
+        "status": "invalid",
+        "reason": "unknown name"
+      },
+      "Q1": {
+        "status": "abstain"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "valid",
+        "source": "I",
+        "when": "True",
+        "test": "isinstance(r, float)"
+      },
+      "unrelated": {
+        "status": "abstain"
+      },
+      "gate": false
+    },
+    "simulators": {
+      "Q7": {
+        "status": "valid",
+        "source": "T",
+        "when": "True",
+        "test": "0 <= r < 1"
+      },
+      "Q1": {
+        "status": "format"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "valid",
+        "source": "I",
+        "when": "True",
+        "test": "0 <= r <= 100"
+      },
+      "unrelated": {
+        "status": "invalid",
+        "reason": "output binding"
+      },
+      "gate": false
+    },
+    "conformity": {
+      "Q7": {
+        "status": "valid",
+        "source": "C",
+        "when": "True",
+        "test": "all(k is not None for k in r.keys())"
+      },
+      "Q1": {
+        "status": "abstain"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "invalid",
+        "reason": "unknown name"
+      },
+      "unrelated": {
+        "status": "abstain"
+      },
+      "gate": false
+    },
+    "frictionless-py": {
+      "Q7": {
+        "status": "invalid",
+        "reason": "unknown name"
+      },
+      "Q1": {
+        "status": "abstain"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "invalid",
+        "reason": "iteration"
+      },
+      "unrelated": {
+        "status": "abstain"
+      },
+      "gate": false
+    },
+    "func_adl": {
+      "Q7": {
+        "status": "invalid",
+        "reason": "unknown name"
+      },
+      "Q1": {
+        "status": "citation"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "invalid",
+        "reason": "unknown name"
+      },
+      "unrelated": {
+        "status": "abstain"
+      },
+      "gate": false
+    },
+    "python-json-config": {
+      "Q7": {
+        "status": "invalid",
+        "reason": "attribute"
+      },
+      "Q1": {
+        "status": "format"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "valid",
+        "source": "I",
+        "when": "True",
+        "test": "isinstance(r,int) and r >= 0"
+      },
+      "unrelated": {
+        "status": "valid",
+        "source": "T",
+        "when": "True",
+        "test": "isinstance(r,int) and r >= 0"
+      },
+      "gate": false
+    },
+    "locust": {
+      "Q7": {
+        "status": "valid",
+        "source": "C",
+        "when": "True",
+        "test": "0 <= r <= 1000"
+      },
+      "Q1": {
+        "status": "abstain"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "valid",
+        "source": "I",
+        "when": "True",
+        "test": "0 <= r <= 100"
+      },
+      "unrelated": {
+        "status": "abstain"
+      },
+      "gate": false
+    },
+    "mf2py": {
+      "Q7": {
+        "status": "abstain"
+      },
+      "Q1": {
+        "status": "abstain"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "valid",
+        "source": "I",
+        "when": "True",
+        "test": "isinstance(r, str) and len(r) > 0"
+      },
+      "unrelated": {
+        "status": "citation"
+      },
+      "gate": false
+    },
+    "striprtf": {
+      "Q7": {
+        "status": "invalid",
+        "reason": "output binding"
+      },
+      "Q1": {
+        "status": "format"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "valid",
+        "source": "I",
+        "when": "True",
+        "test": "isinstance(r, str)"
+      },
+      "unrelated": {
+        "status": "abstain"
+      },
+      "gate": false
+    },
+    "numbers-2-rus": {
+      "Q7": {
+        "status": "valid",
+        "source": "T",
+        "when": "True",
+        "test": "isinstance(r, str)"
+      },
+      "Q1": {
+        "status": "abstain"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "invalid",
+        "reason": "unknown name"
+      },
+      "unrelated": {
+        "status": "citation"
+      },
+      "gate": true
+    },
+    "cyrillic-transliteration": {
+      "Q7": {
+        "status": "abstain"
+      },
+      "Q1": {
+        "status": "abstain"
+      },
+      "DS": {
+        "status": "format"
+      },
+      "interface": {
+        "status": "citation"
+      },
+      "unrelated": {
+        "status": "abstain"
+      },
+      "gate": false
+    }
+  },
+  "decisions": {
+    "darker": [
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "fuzzyfinder": [
+      {
+        "old": {
+          "text": "alarm",
+          "static": "alarm",
+          "expert": "pass",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "alarm",
+          "union": "alarm"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "alarm",
+          "expert": "pass",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "alarm",
+          "union": "alarm"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "alarm",
+          "expert": "pass",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "alarm",
+          "union": "alarm"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "alarm",
+          "expert": "pass",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "alarm",
+          "union": "alarm"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "alarm",
+          "expert": "pass",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "alarm",
+          "union": "alarm"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "alarm",
+          "expert": "pass",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "alarm",
+          "union": "alarm"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "alarm",
+          "expert": "pass",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "alarm",
+          "union": "alarm"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "alarm",
+          "expert": "pass",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "alarm",
+          "union": "alarm"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "alarm",
+          "expert": "pass",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "alarm",
+          "union": "alarm"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "alarm",
+          "expert": "pass",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "alarm",
+          "union": "alarm"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "alarm",
+          "expert": "pass",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "alarm",
+          "union": "alarm"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "alarm",
+          "expert": "pass",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "alarm",
+          "union": "alarm"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "srt": [
+      {
+        "old": {
+          "text": "exception",
+          "static": "exception",
+          "expert": "exception",
+          "rules": "exception",
+          "Q7": "exception",
+          "Q1": "exception",
+          "DS": "exception",
+          "interface": "exception",
+          "unrelated": "exception",
+          "hybrid": "exception",
+          "union": "exception"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "outside",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": false,
+        "suite": "history"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "vpip": [
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "pass",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "pass",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "pass",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "pass",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "pass",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "pass",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "falcon": [
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "pypistats": [
+      {
+        "old": {
+          "text": "exception",
+          "static": "exception",
+          "expert": "exception",
+          "rules": "exception",
+          "Q7": "exception",
+          "Q1": "exception",
+          "DS": "exception",
+          "interface": "exception",
+          "unrelated": "exception",
+          "hybrid": "exception",
+          "union": "exception"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "error",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": false,
+        "suite": "history"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "error",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "error",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "error",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "error",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "error",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "error",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "exception",
+          "static": "exception",
+          "expert": "exception",
+          "rules": "exception",
+          "Q7": "exception",
+          "Q1": "exception",
+          "DS": "exception",
+          "interface": "exception",
+          "unrelated": "exception",
+          "hybrid": "exception",
+          "union": "exception"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "error",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": false,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "exception",
+          "static": "exception",
+          "expert": "exception",
+          "rules": "exception",
+          "Q7": "exception",
+          "Q1": "exception",
+          "DS": "exception",
+          "interface": "exception",
+          "unrelated": "exception",
+          "hybrid": "exception",
+          "union": "exception"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "error",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": false,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "error",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "error",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "eliottree": [
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "outside",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "outside",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "outside",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "outside",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "magma": [
+      {
+        "old": {
+          "text": "exception",
+          "static": "exception",
+          "expert": "exception",
+          "rules": "exception",
+          "Q7": "exception",
+          "Q1": "exception",
+          "DS": "exception",
+          "interface": "exception",
+          "unrelated": "exception",
+          "hybrid": "exception",
+          "union": "exception"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "error",
+          "rules": "error",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "error"
+        },
+        "stable": false,
+        "suite": "history"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "babel": [
+      {
+        "old": {
+          "text": "exception",
+          "static": "exception",
+          "expert": "exception",
+          "rules": "exception",
+          "Q7": "exception",
+          "Q1": "exception",
+          "DS": "exception",
+          "interface": "exception",
+          "unrelated": "exception",
+          "hybrid": "exception",
+          "union": "exception"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "outside",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": false,
+        "suite": "history"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "exception",
+          "static": "exception",
+          "expert": "exception",
+          "rules": "exception",
+          "Q7": "exception",
+          "Q1": "exception",
+          "DS": "exception",
+          "interface": "exception",
+          "unrelated": "exception",
+          "hybrid": "exception",
+          "union": "exception"
+        },
+        "new": {
+          "text": "exception",
+          "static": "exception",
+          "expert": "exception",
+          "rules": "exception",
+          "Q7": "exception",
+          "Q1": "exception",
+          "DS": "exception",
+          "interface": "exception",
+          "unrelated": "exception",
+          "hybrid": "exception",
+          "union": "exception"
+        },
+        "stable": false,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "pass",
+          "union": "alarm"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "pass",
+          "union": "alarm"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "pass",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "reana-client": [
+      {
+        "old": {
+          "text": "alarm",
+          "static": "defer",
+          "expert": "outside",
+          "rules": "outside",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "outside"
+        },
+        "new": {
+          "text": "pass",
+          "static": "defer",
+          "expert": "outside",
+          "rules": "outside",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "outside"
+        },
+        "stable": false,
+        "suite": "history"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "pelita": [],
+    "rac_aspace": [
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "alarm",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "alarm",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "alarm",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "alarm",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "outside",
+          "rules": "outside",
+          "Q7": "defer",
+          "Q1": "alarm",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "outside"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "outside",
+          "rules": "outside",
+          "Q7": "defer",
+          "Q1": "alarm",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "outside"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "outside",
+          "rules": "outside",
+          "Q7": "defer",
+          "Q1": "alarm",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "outside"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "outside",
+          "rules": "outside",
+          "Q7": "defer",
+          "Q1": "alarm",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "outside"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "alarm",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "alarm",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "outside",
+          "rules": "outside",
+          "Q7": "defer",
+          "Q1": "alarm",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "outside"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "outside",
+          "rules": "outside",
+          "Q7": "defer",
+          "Q1": "alarm",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "outside"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "holoviews": [
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "alarm"
+        },
+        "stable": false,
+        "suite": "history"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "outside",
+          "rules": "outside",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "outside"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "outside",
+          "rules": "outside",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "outside"
+        },
+        "stable": false,
+        "suite": "novel"
+      }
+    ],
+    "nbgrader": [
+      {
+        "old": {
+          "text": "exception",
+          "static": "exception",
+          "expert": "exception",
+          "rules": "exception",
+          "Q7": "exception",
+          "Q1": "exception",
+          "DS": "exception",
+          "interface": "exception",
+          "unrelated": "exception",
+          "hybrid": "exception",
+          "union": "exception"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "error",
+          "rules": "error",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "error"
+        },
+        "stable": false,
+        "suite": "history"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "ruterstop": [
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "error",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "error",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "error",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "error",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "error",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "error",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "pass",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "error",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "pass",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "error",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "pass",
+          "static": "pass",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "error",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "alarm"
+        },
+        "new": {
+          "text": "pass",
+          "static": "pass",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "error",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "alarm"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "error",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "alarm"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "error",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "error",
+          "hybrid": "pass",
+          "union": "alarm"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "telegram.ongabot": [
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "asv": [
+      {
+        "old": {
+          "text": "exception",
+          "static": "exception",
+          "expert": "exception",
+          "rules": "exception",
+          "Q7": "exception",
+          "Q1": "exception",
+          "DS": "exception",
+          "interface": "exception",
+          "unrelated": "exception",
+          "hybrid": "exception",
+          "union": "exception"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": false,
+        "suite": "history"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "outside",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "outside",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "simulators": [
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "outside",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "outside",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "outside",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "outside",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "alarm",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "outside",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "outside",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "conformity": [
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "frictionless-py": [
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "func_adl": [],
+    "python-json-config": [
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "alarm",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "alarm",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "alarm",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "alarm",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "alarm",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "alarm",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "alarm",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "alarm",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "alarm",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "alarm",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "alarm",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "alarm",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "locust": [
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "outside",
+          "rules": "outside",
+          "Q7": "error",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "error",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "outside"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "outside",
+          "rules": "outside",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "outside"
+        },
+        "stable": false,
+        "suite": "history"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "alarm"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "alarm"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "alarm"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "alarm"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "alarm"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "alarm"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "alarm"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "alarm"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "alarm"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "alarm"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "alarm"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "alarm",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "alarm"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "mf2py": [
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "outside",
+          "rules": "outside",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "outside"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "outside",
+          "rules": "outside",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "outside"
+        },
+        "stable": false,
+        "suite": "history"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "alarm"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "alarm"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "alarm"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "alarm"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "alarm"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "alarm"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "alarm"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "alarm"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "outside",
+          "rules": "outside",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "outside"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "outside",
+          "rules": "outside",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "outside"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "outside",
+          "rules": "outside",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "outside"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "outside",
+          "rules": "outside",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "outside"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "striprtf": [
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": false,
+        "suite": "history"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "new": {
+          "text": "defer",
+          "static": "defer",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "pass",
+          "unrelated": "defer",
+          "hybrid": "defer",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "numbers-2-rus": [
+      {
+        "old": {
+          "text": "exception",
+          "static": "exception",
+          "expert": "exception",
+          "rules": "exception",
+          "Q7": "exception",
+          "Q1": "exception",
+          "DS": "exception",
+          "interface": "exception",
+          "unrelated": "exception",
+          "hybrid": "exception",
+          "union": "exception"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": false,
+        "suite": "history"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "exception",
+          "static": "exception",
+          "expert": "exception",
+          "rules": "exception",
+          "Q7": "exception",
+          "Q1": "exception",
+          "DS": "exception",
+          "interface": "exception",
+          "unrelated": "exception",
+          "hybrid": "exception",
+          "union": "exception"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": false,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "outside",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "outside",
+          "rules": "pass",
+          "Q7": "pass",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ],
+    "cyrillic-transliteration": [
+      {
+        "old": {
+          "text": "outside",
+          "static": "pass",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "alarm"
+        },
+        "new": {
+          "text": "outside",
+          "static": "pass",
+          "expert": "alarm",
+          "rules": "alarm",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "alarm"
+        },
+        "stable": false,
+        "suite": "history"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      },
+      {
+        "old": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "new": {
+          "text": "alarm",
+          "static": "pass",
+          "expert": "pass",
+          "rules": "pass",
+          "Q7": "defer",
+          "Q1": "defer",
+          "DS": "defer",
+          "interface": "defer",
+          "unrelated": "defer",
+          "hybrid": "pass",
+          "union": "pass"
+        },
+        "stable": true,
+        "suite": "novel"
+      }
+    ]
+  },
+  "groups": {
+    "main": {
+      "eligible": [
+        "striprtf"
+      ],
+      "policies": {
+        "text": {
+          "n": 1,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 1,
+          "fixed_alert": [
+            "babel",
+            "pypistats",
+            "asv"
+          ],
+          "stable_alert": [
+            "telegram.ongabot",
+            "python-json-config",
+            "eliottree",
+            "cyrillic-transliteration",
+            "babel",
+            "pypistats",
+            "asv",
+            "ruterstop",
+            "simulators"
+          ],
+          "counts": {
+            "fixed": 10,
+            "fixed_alarm": 3,
+            "fixed_covered": 3,
+            "stable": 91,
+            "stable_alarm": 44,
+            "stable_covered": 46,
+            "positive_defer": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.79345
+          ]
+        },
+        "static": {
+          "n": 1,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 1,
+          "fixed_alert": [],
+          "stable_alert": [],
+          "counts": {
+            "fixed": 10,
+            "fixed_alarm": 0,
+            "fixed_covered": 4,
+            "stable": 91,
+            "stable_alarm": 0,
+            "stable_covered": 51,
+            "positive_defer": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.79345
+          ]
+        },
+        "expert": {
+          "n": 1,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 1,
+          "fixed_alert": [
+            "holoviews",
+            "cyrillic-transliteration"
+          ],
+          "stable_alert": [
+            "mf2py",
+            "babel",
+            "ruterstop",
+            "locust"
+          ],
+          "counts": {
+            "fixed": 10,
+            "fixed_alarm": 2,
+            "fixed_covered": 5,
+            "stable": 91,
+            "stable_alarm": 13,
+            "stable_covered": 88,
+            "positive_pass": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.79345
+          ]
+        },
+        "rules": {
+          "n": 1,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 1,
+          "fixed_alert": [
+            "holoviews",
+            "cyrillic-transliteration"
+          ],
+          "stable_alert": [
+            "mf2py",
+            "babel",
+            "ruterstop",
+            "locust"
+          ],
+          "counts": {
+            "fixed": 10,
+            "fixed_alarm": 2,
+            "fixed_covered": 6,
+            "stable": 91,
+            "stable_alarm": 13,
+            "stable_covered": 89,
+            "positive_pass": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.79345
+          ]
+        },
+        "Q7": {
+          "n": 1,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 1,
+          "fixed_alert": [
+            "pypistats"
+          ],
+          "stable_alert": [
+            "pypistats",
+            "simulators"
+          ],
+          "counts": {
+            "fixed": 10,
+            "fixed_alarm": 1,
+            "fixed_covered": 3,
+            "stable": 91,
+            "stable_alarm": 5,
+            "stable_covered": 28,
+            "positive_defer": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.79345
+          ]
+        },
+        "Q1": {
+          "n": 1,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 1,
+          "fixed_alert": [],
+          "stable_alert": [],
+          "counts": {
+            "fixed": 10,
+            "fixed_alarm": 0,
+            "fixed_covered": 0,
+            "stable": 91,
+            "stable_alarm": 0,
+            "stable_covered": 0,
+            "positive_defer": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.79345
+          ]
+        },
+        "DS": {
+          "n": 1,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 1,
+          "fixed_alert": [],
+          "stable_alert": [],
+          "counts": {
+            "fixed": 10,
+            "fixed_alarm": 0,
+            "fixed_covered": 0,
+            "stable": 91,
+            "stable_alarm": 0,
+            "stable_covered": 0,
+            "positive_defer": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.79345
+          ]
+        },
+        "interface": {
+          "n": 1,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 1,
+          "fixed_alert": [
+            "holoviews",
+            "asv"
+          ],
+          "stable_alert": [
+            "holoviews",
+            "python-json-config",
+            "asv",
+            "locust"
+          ],
+          "counts": {
+            "fixed": 10,
+            "fixed_alarm": 2,
+            "fixed_covered": 7,
+            "stable": 91,
+            "stable_alarm": 17,
+            "stable_covered": 57,
+            "positive_pass": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.79345
+          ]
+        },
+        "unrelated": {
+          "n": 1,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 1,
+          "fixed_alert": [],
+          "stable_alert": [
+            "python-json-config"
+          ],
+          "counts": {
+            "fixed": 10,
+            "fixed_alarm": 0,
+            "fixed_covered": 1,
+            "stable": 91,
+            "stable_alarm": 6,
+            "stable_covered": 11,
+            "positive_defer": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.79345
+          ]
+        },
+        "hybrid": {
+          "n": 1,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 1,
+          "fixed_alert": [],
+          "stable_alert": [],
+          "counts": {
+            "fixed": 10,
+            "fixed_alarm": 0,
+            "fixed_covered": 4,
+            "stable": 91,
+            "stable_alarm": 0,
+            "stable_covered": 51,
+            "positive_defer": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.79345
+          ]
+        },
+        "union": {
+          "n": 1,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 1,
+          "fixed_alert": [
+            "holoviews",
+            "cyrillic-transliteration"
+          ],
+          "stable_alert": [
+            "mf2py",
+            "babel",
+            "ruterstop",
+            "locust"
+          ],
+          "counts": {
+            "fixed": 10,
+            "fixed_alarm": 2,
+            "fixed_covered": 6,
+            "stable": 91,
+            "stable_alarm": 13,
+            "stable_covered": 89,
+            "positive_pass": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.79345
+          ]
+        }
+      },
+      "model_only": [],
+      "additional_over_auto": [],
+      "clean_static": [],
+      "clean_model_only": [],
+      "clean_static_only": [],
+      "sign_p": 1,
+      "extra_interval": [
+        0,
+        0.79345
+      ]
+    },
+    "confirmation": {
+      "eligible": [
+        "reana-client"
+      ],
+      "policies": {
+        "text": {
+          "n": 1,
+          "raw": [
+            "reana-client"
+          ],
+          "hits": [
+            "reana-client"
+          ],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 0,
+          "fixed_alert": [
+            "numbers-2-rus",
+            "srt"
+          ],
+          "stable_alert": [
+            "vpip",
+            "numbers-2-rus",
+            "srt",
+            "darker",
+            "fuzzyfinder",
+            "falcon",
+            "reana-client"
+          ],
+          "counts": {
+            "fixed": 3,
+            "fixed_alarm": 2,
+            "fixed_covered": 3,
+            "stable": 53,
+            "stable_alarm": 38,
+            "stable_covered": 41,
+            "positive_alarm": 1
+          },
+          "paired_hit_interval": [
+            0.20655,
+            1.0
+          ]
+        },
+        "static": {
+          "n": 1,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 1,
+          "fixed_alert": [],
+          "stable_alert": [
+            "fuzzyfinder"
+          ],
+          "counts": {
+            "fixed": 3,
+            "fixed_alarm": 0,
+            "fixed_covered": 2,
+            "stable": 53,
+            "stable_alarm": 6,
+            "stable_covered": 35,
+            "positive_defer": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.79345
+          ]
+        },
+        "expert": {
+          "n": 1,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 1,
+          "fixed_alert": [],
+          "stable_alert": [],
+          "counts": {
+            "fixed": 3,
+            "fixed_alarm": 0,
+            "fixed_covered": 1,
+            "stable": 53,
+            "stable_alarm": 0,
+            "stable_covered": 49,
+            "positive_outside": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.79345
+          ]
+        },
+        "rules": {
+          "n": 1,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 1,
+          "fixed_alert": [],
+          "stable_alert": [
+            "fuzzyfinder"
+          ],
+          "counts": {
+            "fixed": 3,
+            "fixed_alarm": 0,
+            "fixed_covered": 2,
+            "stable": 53,
+            "stable_alarm": 6,
+            "stable_covered": 50,
+            "positive_outside": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.79345
+          ]
+        },
+        "Q7": {
+          "n": 1,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 1,
+          "fixed_alert": [],
+          "stable_alert": [
+            "vpip"
+          ],
+          "counts": {
+            "fixed": 3,
+            "fixed_alarm": 0,
+            "fixed_covered": 1,
+            "stable": 53,
+            "stable_alarm": 6,
+            "stable_covered": 17,
+            "positive_defer": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.79345
+          ]
+        },
+        "Q1": {
+          "n": 1,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 1,
+          "fixed_alert": [],
+          "stable_alert": [
+            "rac_aspace"
+          ],
+          "counts": {
+            "fixed": 3,
+            "fixed_alarm": 0,
+            "fixed_covered": 0,
+            "stable": 53,
+            "stable_alarm": 6,
+            "stable_covered": 6,
+            "positive_defer": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.79345
+          ]
+        },
+        "DS": {
+          "n": 1,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 1,
+          "fixed_alert": [],
+          "stable_alert": [],
+          "counts": {
+            "fixed": 3,
+            "fixed_alarm": 0,
+            "fixed_covered": 0,
+            "stable": 53,
+            "stable_alarm": 0,
+            "stable_covered": 0,
+            "positive_defer": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.79345
+          ]
+        },
+        "interface": {
+          "n": 1,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 1,
+          "fixed_alert": [],
+          "stable_alert": [
+            "darker"
+          ],
+          "counts": {
+            "fixed": 3,
+            "fixed_alarm": 0,
+            "fixed_covered": 2,
+            "stable": 53,
+            "stable_alarm": 6,
+            "stable_covered": 36,
+            "positive_pass": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.79345
+          ]
+        },
+        "unrelated": {
+          "n": 1,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 1,
+          "fixed_alert": [],
+          "stable_alert": [],
+          "counts": {
+            "fixed": 3,
+            "fixed_alarm": 0,
+            "fixed_covered": 0,
+            "stable": 53,
+            "stable_alarm": 0,
+            "stable_covered": 6,
+            "positive_defer": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.79345
+          ]
+        },
+        "hybrid": {
+          "n": 1,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 1,
+          "fixed_alert": [],
+          "stable_alert": [
+            "fuzzyfinder"
+          ],
+          "counts": {
+            "fixed": 3,
+            "fixed_alarm": 0,
+            "fixed_covered": 2,
+            "stable": 53,
+            "stable_alarm": 6,
+            "stable_covered": 35,
+            "positive_defer": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.79345
+          ]
+        },
+        "union": {
+          "n": 1,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 1,
+          "fixed_alert": [],
+          "stable_alert": [
+            "fuzzyfinder"
+          ],
+          "counts": {
+            "fixed": 3,
+            "fixed_alarm": 0,
+            "fixed_covered": 2,
+            "stable": 53,
+            "stable_alarm": 6,
+            "stable_covered": 50,
+            "positive_outside": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.79345
+          ]
+        }
+      },
+      "model_only": [],
+      "additional_over_auto": [],
+      "clean_static": [],
+      "clean_model_only": [],
+      "clean_static_only": [],
+      "sign_p": 1,
+      "extra_interval": [
+        0,
+        0.79345
+      ]
+    },
+    "all": {
+      "eligible": [
+        "reana-client",
+        "striprtf"
+      ],
+      "policies": {
+        "text": {
+          "n": 2,
+          "raw": [
+            "reana-client"
+          ],
+          "hits": [
+            "reana-client"
+          ],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 1,
+          "fixed_alert": [
+            "srt",
+            "pypistats",
+            "babel",
+            "asv",
+            "numbers-2-rus"
+          ],
+          "stable_alert": [
+            "darker",
+            "fuzzyfinder",
+            "srt",
+            "vpip",
+            "falcon",
+            "pypistats",
+            "eliottree",
+            "babel",
+            "reana-client",
+            "ruterstop",
+            "telegram.ongabot",
+            "asv",
+            "simulators",
+            "python-json-config",
+            "numbers-2-rus",
+            "cyrillic-transliteration"
+          ],
+          "counts": {
+            "fixed": 13,
+            "fixed_alarm": 5,
+            "fixed_covered": 6,
+            "stable": 144,
+            "stable_alarm": 82,
+            "stable_covered": 87,
+            "positive_alarm": 1,
+            "positive_defer": 1
+          },
+          "paired_hit_interval": [
+            0.09453,
+            0.90547
+          ]
+        },
+        "static": {
+          "n": 2,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 2,
+          "fixed_alert": [],
+          "stable_alert": [
+            "fuzzyfinder"
+          ],
+          "counts": {
+            "fixed": 13,
+            "fixed_alarm": 0,
+            "fixed_covered": 6,
+            "stable": 144,
+            "stable_alarm": 6,
+            "stable_covered": 86,
+            "positive_defer": 2
+          },
+          "paired_hit_interval": [
+            0,
+            0.65762
+          ]
+        },
+        "expert": {
+          "n": 2,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 2,
+          "fixed_alert": [
+            "holoviews",
+            "cyrillic-transliteration"
+          ],
+          "stable_alert": [
+            "babel",
+            "ruterstop",
+            "locust",
+            "mf2py"
+          ],
+          "counts": {
+            "fixed": 13,
+            "fixed_alarm": 2,
+            "fixed_covered": 6,
+            "stable": 144,
+            "stable_alarm": 13,
+            "stable_covered": 137,
+            "positive_outside": 1,
+            "positive_pass": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.65762
+          ]
+        },
+        "rules": {
+          "n": 2,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 2,
+          "fixed_alert": [
+            "holoviews",
+            "cyrillic-transliteration"
+          ],
+          "stable_alert": [
+            "fuzzyfinder",
+            "babel",
+            "ruterstop",
+            "locust",
+            "mf2py"
+          ],
+          "counts": {
+            "fixed": 13,
+            "fixed_alarm": 2,
+            "fixed_covered": 8,
+            "stable": 144,
+            "stable_alarm": 19,
+            "stable_covered": 139,
+            "positive_outside": 1,
+            "positive_pass": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.65762
+          ]
+        },
+        "Q7": {
+          "n": 2,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 2,
+          "fixed_alert": [
+            "pypistats"
+          ],
+          "stable_alert": [
+            "vpip",
+            "pypistats",
+            "simulators"
+          ],
+          "counts": {
+            "fixed": 13,
+            "fixed_alarm": 1,
+            "fixed_covered": 4,
+            "stable": 144,
+            "stable_alarm": 11,
+            "stable_covered": 45,
+            "positive_defer": 2
+          },
+          "paired_hit_interval": [
+            0,
+            0.65762
+          ]
+        },
+        "Q1": {
+          "n": 2,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 2,
+          "fixed_alert": [],
+          "stable_alert": [
+            "rac_aspace"
+          ],
+          "counts": {
+            "fixed": 13,
+            "fixed_alarm": 0,
+            "fixed_covered": 0,
+            "stable": 144,
+            "stable_alarm": 6,
+            "stable_covered": 6,
+            "positive_defer": 2
+          },
+          "paired_hit_interval": [
+            0,
+            0.65762
+          ]
+        },
+        "DS": {
+          "n": 2,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 2,
+          "fixed_alert": [],
+          "stable_alert": [],
+          "counts": {
+            "fixed": 13,
+            "fixed_alarm": 0,
+            "fixed_covered": 0,
+            "stable": 144,
+            "stable_alarm": 0,
+            "stable_covered": 0,
+            "positive_defer": 2
+          },
+          "paired_hit_interval": [
+            0,
+            0.65762
+          ]
+        },
+        "interface": {
+          "n": 2,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 2,
+          "fixed_alert": [
+            "holoviews",
+            "asv"
+          ],
+          "stable_alert": [
+            "darker",
+            "holoviews",
+            "asv",
+            "python-json-config",
+            "locust"
+          ],
+          "counts": {
+            "fixed": 13,
+            "fixed_alarm": 2,
+            "fixed_covered": 9,
+            "stable": 144,
+            "stable_alarm": 23,
+            "stable_covered": 93,
+            "positive_pass": 2
+          },
+          "paired_hit_interval": [
+            0,
+            0.65762
+          ]
+        },
+        "unrelated": {
+          "n": 2,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 2,
+          "fixed_alert": [],
+          "stable_alert": [
+            "python-json-config"
+          ],
+          "counts": {
+            "fixed": 13,
+            "fixed_alarm": 0,
+            "fixed_covered": 1,
+            "stable": 144,
+            "stable_alarm": 6,
+            "stable_covered": 17,
+            "positive_defer": 2
+          },
+          "paired_hit_interval": [
+            0,
+            0.65762
+          ]
+        },
+        "hybrid": {
+          "n": 2,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 2,
+          "fixed_alert": [],
+          "stable_alert": [
+            "fuzzyfinder"
+          ],
+          "counts": {
+            "fixed": 13,
+            "fixed_alarm": 0,
+            "fixed_covered": 6,
+            "stable": 144,
+            "stable_alarm": 6,
+            "stable_covered": 86,
+            "positive_defer": 2
+          },
+          "paired_hit_interval": [
+            0,
+            0.65762
+          ]
+        },
+        "union": {
+          "n": 2,
+          "raw": [],
+          "hits": [],
+          "clean": [],
+          "supported": [],
+          "novel_repeat": [],
+          "misses": 2,
+          "fixed_alert": [
+            "holoviews",
+            "cyrillic-transliteration"
+          ],
+          "stable_alert": [
+            "fuzzyfinder",
+            "babel",
+            "ruterstop",
+            "locust",
+            "mf2py"
+          ],
+          "counts": {
+            "fixed": 13,
+            "fixed_alarm": 2,
+            "fixed_covered": 8,
+            "stable": 144,
+            "stable_alarm": 19,
+            "stable_covered": 139,
+            "positive_outside": 1,
+            "positive_pass": 1
+          },
+          "paired_hit_interval": [
+            0,
+            0.65762
+          ]
+        }
+      },
+      "model_only": [],
+      "additional_over_auto": [],
+      "clean_static": [],
+      "clean_model_only": [],
+      "clean_static_only": [],
+      "sign_p": 1,
+      "extra_interval": [
+        0,
+        0.65762
+      ]
+    }
+  }
+}
