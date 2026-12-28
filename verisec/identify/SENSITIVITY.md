@@ -1,0 +1,5 @@
+# Post-result negative controls
+
+After seeing the reader decisions, two transfer successes beyond copying in Q7 involve the same literal separator. To challenge this observation, fix one surface-only rule for all twenty trials. Treat the manually pointed-out historical expected field as a string (compact JSON for nonstrings). Choose the option with the longer contiguous substring shared with this string. Require at least two characters and abstain on ties. Do not fit the threshold. Report every match and error including failures on numbers. This privileged baseline only probes whether the apparent gain admits a shallow explanation. It cannot establish which computation the model performed.
+
+Also relax the registered support logic to require just one recorded source instead of the conjunction, and report how many results change. This deliberately permissive assumption provides an upper bound within the recorded source lists, not a replacement truth. Conversely mark all three direct interpretations uncertain when requiring a literal statement about the exact input. Report the effect of excluding JS undefined and the disputed radix case.
