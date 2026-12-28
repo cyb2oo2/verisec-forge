@@ -1,5 +1,11 @@
 # Reproducing verisec
 
+[中文报告与审稿](verisec/intent/README.md) · [English](verisec/intent/ENGLISH.md) · [Tables](verisec/intent/TABLES.md) · [All projects](verisec/intent/CASES.md) · [Reproduce](verisec/intent/REPRODUCE.md)
+
+Run `python -B -S verisec/intent/verify.py` and `python -B -S verisec/intent/publish.py --check`. These operate on logged outputs. Separate instructions cover real source reconstruction, original developer tests and GPU runs.
+
+## Active evidence acquisition
+
 [Active acquisition](verisec/acquire/ENGLISH.md) · [Tables](verisec/acquire/TABLES.md) · [Reproduction](verisec/acquire/REPRODUCE.md)
 
 Run `python -B -S verisec/acquire/verify.py` and `python -B -S verisec/acquire/publish.py --check` in a clean checkout. The optional source replay and local GPU procedure are documented separately.

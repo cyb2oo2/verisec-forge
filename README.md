@@ -2,11 +2,26 @@
 
 [![CI](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml)
 
+**Can a model detect real wrong returns from evidence available before a fix?**
+
+[中文报告与审稿](verisec/intent/README.md) · [English](verisec/intent/ENGLISH.md) · [Tables](verisec/intent/TABLES.md) · [All projects](verisec/intent/CASES.md) · [Reproduce](verisec/intent/REPRODUCE.md)
+
+In 27 new projects, two historical wrong returns passed direct replay with developer assertions. The models added zero verified detections over static methods. One retrieval hit reused the right number from a different scenario. A generated one-day limit flagged a stopped job but also rejected healthy work. Neither survived counterfactual checks. Two eligible failures are insufficient to estimate a population effect.
+
+[Download the offline case explorer](verisec/intent/explore.html) to change the observation time, inspect every proposal and trace each judgment to its source.
+
+```sh
+python -B -S verisec/intent/verify.py
+python -B -S verisec/intent/publish.py --check
+```
+
+## Previous study · Active evidence acquisition
+
 **Can a model find the missing evidence, then use it to flag a wrong return?**
 
 [中文报告与审稿](verisec/acquire/README.md) · [English](verisec/acquire/ENGLISH.md) · [Tables](verisec/acquire/TABLES.md) · [Reproduce](verisec/acquire/REPRODUCE.md) · [Try the evidence checker](verisec/acquire/CHECKER.md)
 
-The new study uses 48 verified assertions or examples from 24 fresh Python projects. With two queries Qwen Coder 7B reached the 50% evidence ceiling, matching static name lookup even when the selector could see neither code nor output. It made 114 justified decisions across 384 controlled deployments. Only 18 of 120 violations were detected with evidence, including zero in the eight-project confirmation split. The profiles are experimental interventions. These rates apply to the benchmark.
+The acquisition study uses 48 verified assertions or examples from 24 fresh Python projects. With two queries Qwen Coder 7B reached the 50% evidence ceiling, matching static name lookup even when the selector could see neither code nor output. It made 114 justified decisions across 384 controlled deployments. Only 18 of 120 violations were detected with evidence, including zero in the eight-project confirmation split. The profiles are experimental interventions. These rates apply to the benchmark.
 
 Download [the single-file explorer](verisec/acquire/explore.html) to replay any case locally. The standard-library audit works offline.
 

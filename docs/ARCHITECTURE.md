@@ -1,5 +1,11 @@
 # verisec · Architecture
 
+[中文报告与审稿](../verisec/intent/README.md) · [English](../verisec/intent/ENGLISH.md) · [Tables](../verisec/intent/TABLES.md) · [All projects](../verisec/intent/CASES.md) · [Reproduce](../verisec/intent/REPRODUCE.md)
+
+Separate source selection, blind contract synthesis, anchor checks, historical replay and adjudication. The interpreter never executes generated Python. Only reviewed upstream definitions are loaded during optional source replay. Models cannot query the measured return.
+
+## Active evidence acquisition
+
 [Active acquisition](../verisec/acquire/ENGLISH.md) · [Tables](../verisec/acquire/TABLES.md) · [Reproduction](../verisec/acquire/REPRODUCE.md)
 
 The acquisition study separates the history available to the selector, a reader that sees only purchased records and the recorded execution, and an independent checker for precise claims. A separate evaluator retains all compatible deployments.

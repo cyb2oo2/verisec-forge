@@ -1,5 +1,11 @@
 # verisec · Result status
 
+[中文报告与审稿](../verisec/intent/README.md) · [English](../verisec/intent/ENGLISH.md) · [Tables](../verisec/intent/TABLES.md) · [All projects](../verisec/intent/CASES.md) · [Reproduce](../verisec/intent/REPRODUCE.md)
+
+Twenty-seven new projects yielded two direct normal-return regressions. There were no additional model detections. A retrieval hit did not survive time changes and a generated upper bound rejected valid work. The sample is too small to infer comparative effectiveness.
+
+## Active evidence acquisition
+
 [Active acquisition](../verisec/acquire/ENGLISH.md) · [Tables](../verisec/acquire/TABLES.md) · [Reproduction](../verisec/acquire/REPRODUCE.md)
 
 Compare evidence selection against exact random, nonadaptive, static and optimal routes. The study uses 24 held-out projects and controlled requirements. Results do not estimate the prevalence of defects.

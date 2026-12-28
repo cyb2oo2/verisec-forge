@@ -1,5 +1,11 @@
 # verisec · Task definition
 
+[中文报告与审稿](../verisec/intent/README.md) · [English](../verisec/intent/ENGLISH.md) · [Tables](../verisec/intent/TABLES.md) · [All projects](../verisec/intent/CASES.md) · [Reproduce](../verisec/intent/REPRODUCE.md)
+
+Recover a cited input guard and return predicate from historical sources without execution feedback. A discovery requires the same check to reject the original return and accept the correction. Count only distinct defects with supporting evidence and no alarms on within-project stability controls.
+
+## Active evidence acquisition
+
 [Active acquisition](../verisec/acquire/ENGLISH.md) · [Tables](../verisec/acquire/TABLES.md) · [Reproduction](../verisec/acquire/REPRODUCE.md)
 
 Choose two records under a hard budget. Judge only what all deployments consistent with those observations imply. Conflicts and insufficient evidence are distinct reasons to defer.

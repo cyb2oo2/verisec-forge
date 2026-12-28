@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none';form-action 'none'">
+<title>verisec · 一次报警，经得起复查吗？</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f7f2;color:#192e32;font:16px/1.6 system-ui,sans-serif}main{max-width:1050px;margin:auto;padding:30px 5% 70px}header{border-bottom:3px solid #193c42;display:flex;justify-content:space-between;align-items:center;font-family:monospace}header b{font-size:22px;letter-spacing:-1px}h1{font-size:clamp(27px,4vw,44px);margin:.7em 0 .2em;line-height:1.35}p{max-width:78ch}h2{font-size:22px;margin:1.65em 0 .5em}h3{font-size:16px}small,.dim{color:#4b6568}article{padding:18px 22px;border:1px solid #cad7d2;background:white;margin:15px 0}select,button{font:inherit;color:inherit;max-width:100%;padding:7px 10px;border:1px solid #8aa09d;background:#fff;border-radius:4px}button{cursor:pointer}button:hover,button.on{background:#135c57;color:white}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}a{color:#07645c;text-underline-offset:3px;margin-right:10px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:24px}.stats>div{padding:12px 0;border-top:1px solid #9cb9b5}.stats b{display:block;color:#0c5856;font-size:clamp(22px,4vw,36px);font-variant-numeric:tabular-nums}label{display:block}pre{overflow-wrap:anywhere;white-space:pre-wrap;font:14px/1.55 ui-monospace,monospace;margin:8px 0;background:#edf2ef;padding:12px;border-radius:3px}input{width:100%;accent-color:#0f726d}code{font-size:14px}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;border-bottom:1px solid #d5dedb;padding:6px}td.alarm,.bad{color:#a53718;font-weight:bold}td.pass{color:#07645c}summary{cursor:pointer;font-weight:bold}details{padding:10px 0;border-top:1px solid #cfd9d6}.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.split section{min-width:0}.cap{font:13px/1.6 monospace;letter-spacing:.08em;color:#496261}#unit,#test{overflow-wrap:anywhere}#verdict{font-weight:600}#clock{background:#123b40;color:#effcf6}#clock .stats b{color:#a1e5ce}#clock button{background:transparent}#clock button:hover,#clock button.on{background:#b7ecdf;color:#183940}#clock .bad{color:#ffc098}#clock input{accent-color:#a1e5ce}#clock h2{margin-top:0}#clock p:last-child{margin-bottom:4px}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #d77634} @media(max-width:620px){.split{grid-template-columns:1fr}.stats{gap:6px;font-size:13px}article{padding:15px 12px}.cap{font-size:11px}main{padding:18px 4% 40px}td,th{padding:5px 3px;font-size:12px}header b{font-size:19px}}
+</style>
+<main>
+<header><b>verisec</b><span class="cap">INTENT RECOVERY / 01</span></header>
+<h1>一次报警，经得起复查吗？</h1>
+<p>模型只看到旧文档、旧测试和调用方。先写下规则，再打开真实修复。每个项目最多记一次发现。</p>
+<div class="stats"><div><b>27</b>独立项目</div><div><b>2</b>直接错误返回</div><div><b>0</b>模型独立新增</div></div>
+<article id="clock">
+<h2>已停止的任务，耗时会继续增加吗？</h2>
+<p>实际耗时固定为 71 秒。补充实验中，模型猜测耗时必须在一天以内。移动滑块切换八次实测，观察这条规则何时报警。</p>
+<label for="age">停止后 <strong id="ageVal"></strong> 秒读取</label>
+<input id="age" type="range" min="0" max="7" value="1" step="1">
+<div class="row"><button data-i="1">1 秒后</button><button data-i="4">报警前</button><button data-i="5">首次报警</button><button data-i="7">一周后</button></div>
+<div class="stats"><div><b id="old"></b>旧版耗时（秒）</div><div><b id="new"></b>修复版（秒）</div><div><b id="alert"></b>判据输出</div></div>
+<p id="verdict" aria-live="polite"></p>
+</article>
+<p class="dim">上图是看过结果后的反例检验。一次正确命中也可能源于碰巧越过了阈值。另一个 170,001 秒的正常任务被这条规则误报。</p>
+<h2>逐案查看证据和决策</h2>
+<div class="row"><label>项目 <select id="pick"></select></label><label>输入 <select id="trial"></select></label></div>
+<article>
+<div class="cap" id="group"></div><h2 id="unit"></h2><p id="reason"></p>
+<div id="links"></div><p class="dim" id="test"></p>
+<div id="rec"><b>输入</b><pre id="input"></pre>
+<div class="split"><section><b>旧版</b><pre id="before"></pre></section><section><b>修复版</b><pre id="after"></pre></section></div>
+<table><thead><tr><th>方法</th><th>旧版</th><th>修复版</th></tr></thead><tbody id="votes"></tbody></table>
+<p class="dim">alarm 表示报警，pass 表示检查通过，defer 表示没有可用判断。outside 超出适用范围，error 检查失败，exception 被测函数抛出异常。</p></div>
+<h3>盲测原始回答与支持度</h3><div id="answers"></div>
+</article>
+<p class="dim">D 函数文档　M 手册　T 旧测试　C 调用方。点击出处可打开对应的 GitHub 历史行。其他功能均可离线使用。未收录回放的项目仍保留全部模型答案。</p>
+</main>
+<script>
+const data=/*DATA*/;
+const $=s=>document.getElementById(s);
+function put(id,t){$(id).textContent=t}
+function element(parent,tag,text){const e=document.createElement(tag);e.textContent=text;parent.append(e);return e}
+function fmt(a){return JSON.stringify(a,null,2)}
+const keys=Object.keys(data.cases).sort((a,b)=>Number(data.cases[b].audit.kind==="repair")-Number(data.cases[a].audit.kind==="repair")||a.localeCompare(b));
+for(const k of keys)$("pick").add(new Option(k+" · "+data.cases[k].audit.kind,k));
+function clock(){
+ const n=Number($("age").value),[age,a,b,v]=data.clock[n];
+ put("ageVal",age.toLocaleString("zh-CN"));put("old",a);put("new",b);put("alert",v==="alarm"?"报警":"通过");
+ put("verdict",a===b?"两个版本碰巧相同。":v==="alarm"?"超过一天才报警。错误早已发生。":"漏检。旧版已经多算 "+age+" 秒，判据依然通过。");
+ for(const btn of document.querySelectorAll("[data-i]"))btn.classList.toggle("on",+btn.dataset.i===n);
+}
+function sample(){
+ const p=data.cases[$("pick").value],i=Number($("trial").value),r=p.obs[i],d=p.decisions[i];
+ $("rec").hidden=!r;
+ if(!r)return;
+ put("input",fmt(r.args));for(const key of ["before","after"])put(key,r[key].normal?fmt(r[key].value):r[key].error);
+ $("votes").replaceChildren();
+ for(const [m,label] of Object.entries(data.methods)){
+ const tr=element($("votes"),"tr","");element(tr,"td",label);
+ for(const v of [d.old[m],d.new[m]])element(tr,"td",v).className=v;
+ }
+}
+function project(){
+ const k=$("pick").value,p=data.cases[k];
+ put("group",p.group.toUpperCase()+" / "+p.audit.kind.toUpperCase());put("unit",p.unit);put("reason",p.audit.reason);
+ $("links").replaceChildren();
+ for(const [title,url] of Object.entries({...p.links,"上游 PR":p.audit.upstream})){
+ const a=element($("links"),"a",title+" ↗");a.href=url;a.target="_blank";a.rel="noopener noreferrer";
+ }
+ put("test",p.history.length?p.history[0].test+" · "+p.history[0].mapping:"没有可核对的历史断言");
+ $("answers").replaceChildren();
+ for(const [m,text] of Object.entries(p.answers)){
+ const box=element($("answers"),"details","");box.open=m==="Q7";
+ element(box,"summary",data.methods[m]+" · "+p.support[m].support);
+ element(box,"pre",text);element(box,"div",p.support[m].reason);
+ }
+ const box=element($("answers"),"details","");element(box,"summary","补充实验 · 单段证据");
+ for(const [key,z] of Object.entries(p.probe))element(box,"pre",key+" · "+(z.rule.test||z.rule.status)+" · "+(z.support?"证据支持":"未通过支持度复核"));
+ $("trial").replaceChildren();p.obs.forEach((x,i)=>$("trial").add(new Option(x.suite==="history"?"历史断言或映射":"新输入 "+(i+1-p.history.length),i)));
+ if(!p.obs.length)$("trial").add(new Option("目标已删除",""));$("trial").disabled=!p.obs.length;sample();
+}
+for(const btn of document.querySelectorAll("[data-i]"))btn.onclick=()=>{$("age").value=btn.dataset.i;clock()};
+$("age").oninput=clock;$("pick").onchange=project;$("trial").onchange=sample;clock();project();
+</script>
+</html>

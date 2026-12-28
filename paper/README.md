@@ -1,5 +1,11 @@
 # verisec · Paper status
 
+[中文报告与审稿](../verisec/intent/README.md) · [English](../verisec/intent/ENGLISH.md) · [Tables](../verisec/intent/TABLES.md) · [All projects](../verisec/intent/CASES.md) · [Reproduce](../verisec/intent/REPRODUCE.md)
+
+The intent study is an audit with two verified counterexamples. The measurement floor and small denominator preclude a comparative capability claim. Data, thresholds, stage-by-stage self-reviews and the failed hypotheses are available.
+
+## Active evidence acquisition
+
 [Active acquisition](../verisec/acquire/ENGLISH.md) · [Tables](../verisec/acquire/TABLES.md) · [Reproduction](../verisec/acquire/REPRODUCE.md)
 
 The new study tests which evidence a model chooses under a fixed budget. Exact laboratory ceilings, sealed measurements, controls and negative results are available. Independent human validation and naturally occurring contract conflicts remain open.
