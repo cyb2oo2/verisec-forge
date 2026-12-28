@@ -1,0 +1,3438 @@
+{
+  "darker": [
+    {
+      "suite": "novel",
+      "args": [
+        [
+          [
+            "equal",
+            0,
+            2,
+            0,
+            2
+          ],
+          [
+            "replace",
+            2,
+            3,
+            2,
+            4
+          ],
+          [
+            "equal",
+            3,
+            10,
+            4,
+            11
+          ]
+        ],
+        0
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          3,
+          4
+        ],
+        "ns": 13100
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          3,
+          4
+        ],
+        "ns": 4800
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        [
+          [
+            "equal",
+            0,
+            2,
+            0,
+            2
+          ],
+          [
+            "replace",
+            2,
+            3,
+            2,
+            4
+          ],
+          [
+            "equal",
+            3,
+            10,
+            4,
+            11
+          ]
+        ],
+        1
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "ns": 3700
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "ns": 3000
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        [
+          [
+            "equal",
+            0,
+            2,
+            0,
+            2
+          ],
+          [
+            "replace",
+            2,
+            3,
+            2,
+            4
+          ],
+          [
+            "equal",
+            3,
+            10,
+            4,
+            11
+          ]
+        ],
+        3
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "ns": 2300
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "ns": 2100
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        [
+          [
+            "insert",
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            "equal",
+            0,
+            7,
+            2,
+            9
+          ]
+        ],
+        0
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          1,
+          2
+        ],
+        "ns": 1800
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          1,
+          2
+        ],
+        "ns": 1500
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        [
+          [
+            "insert",
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            "equal",
+            0,
+            7,
+            2,
+            9
+          ]
+        ],
+        1
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          1,
+          2,
+          3
+        ],
+        "ns": 1400
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          1,
+          2,
+          3
+        ],
+        "ns": 1300
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        [
+          [
+            "insert",
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            "equal",
+            0,
+            7,
+            2,
+            9
+          ]
+        ],
+        2
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "ns": 1300
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "ns": 1200
+      }
+    }
+  ],
+  "fuzzyfinder": [
+    {
+      "suite": "novel",
+      "args": [
+        "pl",
+        [
+          "polaris",
+          "APEX",
+          "plexus",
+          "plant",
+          "pelican",
+          "Sapphire"
+        ]
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          "plant",
+          "plexus",
+          "pelican",
+          "polaris"
+        ],
+        "ns": 87400
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          "plant",
+          "plexus",
+          "pelican",
+          "polaris"
+        ],
+        "ns": 13900
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "P",
+        [
+          "polaris",
+          "APEX",
+          "plexus",
+          "plant",
+          "pelican",
+          "Sapphire"
+        ]
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          "pelican",
+          "plant",
+          "plexus",
+          "polaris",
+          "APEX",
+          "Sapphire"
+        ],
+        "ns": 36500
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          "pelican",
+          "plant",
+          "plexus",
+          "polaris",
+          "APEX",
+          "Sapphire"
+        ],
+        "ns": 10100
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "pex",
+        [
+          "polaris",
+          "APEX",
+          "plexus",
+          "plant",
+          "pelican",
+          "Sapphire"
+        ]
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          "APEX",
+          "plexus"
+        ],
+        "ns": 37400
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          "APEX",
+          "plexus"
+        ],
+        "ns": 8400
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "is",
+        [
+          "polaris",
+          "APEX",
+          "plexus",
+          "plant",
+          "pelican",
+          "Sapphire"
+        ]
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          "polaris"
+        ],
+        "ns": 33900
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          "polaris"
+        ],
+        "ns": 6900
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "PLS",
+        [
+          "polaris",
+          "APEX",
+          "plexus",
+          "plant",
+          "pelican",
+          "Sapphire"
+        ]
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          "plexus",
+          "polaris"
+        ],
+        "ns": 36000
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          "plexus",
+          "polaris"
+        ],
+        "ns": 7500
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "sph",
+        [
+          "polaris",
+          "APEX",
+          "plexus",
+          "plant",
+          "pelican",
+          "Sapphire"
+        ]
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          "Sapphire"
+        ],
+        "ns": 33000
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          "Sapphire"
+        ],
+        "ns": 7300
+      }
+    }
+  ],
+  "srt": [
+    {
+      "suite": "history",
+      "args": [
+        "00:00:02,1"
+      ],
+      "before": {
+        "normal": false,
+        "error": "ValueError",
+        "ns": 4700
+      },
+      "after": {
+        "normal": true,
+        "value": 2.001,
+        "ns": 7200
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "00:01:14,750"
+      ],
+      "before": {
+        "normal": true,
+        "value": 74.75,
+        "ns": 5900
+      },
+      "after": {
+        "normal": true,
+        "value": 74.75,
+        "ns": 4000
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "06:44:21,006"
+      ],
+      "before": {
+        "normal": true,
+        "value": 24261.006,
+        "ns": 2900
+      },
+      "after": {
+        "normal": true,
+        "value": 24261.006,
+        "ns": 2100
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "00:04:19,500"
+      ],
+      "before": {
+        "normal": true,
+        "value": 259.5,
+        "ns": 1700
+      },
+      "after": {
+        "normal": true,
+        "value": 259.5,
+        "ns": 1600
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "102:11:58,023"
+      ],
+      "before": {
+        "normal": true,
+        "value": 367918.023,
+        "ns": 1800
+      },
+      "after": {
+        "normal": true,
+        "value": 367918.023,
+        "ns": 1600
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "13:09:00,057"
+      ],
+      "before": {
+        "normal": true,
+        "value": 47340.057,
+        "ns": 1600
+      },
+      "after": {
+        "normal": true,
+        "value": 47340.057,
+        "ns": 2000
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "00:00:29,042"
+      ],
+      "before": {
+        "normal": true,
+        "value": 29.042,
+        "ns": 1600
+      },
+      "after": {
+        "normal": true,
+        "value": 29.042,
+        "ns": 1400
+      }
+    }
+  ],
+  "vpip": [
+    {
+      "suite": "novel",
+      "args": [
+        "2.1.7",
+        "2.1.6"
+      ],
+      "before": {
+        "normal": true,
+        "value": true,
+        "ns": 6800
+      },
+      "after": {
+        "normal": true,
+        "value": true,
+        "ns": 4600
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "0.7.2",
+        "0.7.6"
+      ],
+      "before": {
+        "normal": true,
+        "value": true,
+        "ns": 2200
+      },
+      "after": {
+        "normal": true,
+        "value": true,
+        "ns": 3000
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "0.7.2",
+        "0.8.6"
+      ],
+      "before": {
+        "normal": true,
+        "value": false,
+        "ns": 1600
+      },
+      "after": {
+        "normal": true,
+        "value": false,
+        "ns": 1600
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "3.1.2",
+        "2.4.8"
+      ],
+      "before": {
+        "normal": true,
+        "value": false,
+        "ns": 1600
+      },
+      "after": {
+        "normal": true,
+        "value": false,
+        "ns": 1300
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "4.3.2",
+        "4.5.6"
+      ],
+      "before": {
+        "normal": true,
+        "value": true,
+        "ns": 1600
+      },
+      "after": {
+        "normal": true,
+        "value": true,
+        "ns": 1600
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "1.0.8",
+        "1.0.9"
+      ],
+      "before": {
+        "normal": true,
+        "value": true,
+        "ns": 1400
+      },
+      "after": {
+        "normal": true,
+        "value": true,
+        "ns": 1200
+      }
+    }
+  ],
+  "falcon": [
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "n": 7
+        }
+      ],
+      "before": {
+        "normal": true,
+        "value": "?n=7",
+        "ns": 2700
+      },
+      "after": {
+        "normal": true,
+        "value": "?n=7",
+        "ns": 1200
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "city": "Oslo"
+        }
+      ],
+      "before": {
+        "normal": true,
+        "value": "?city=Oslo",
+        "ns": 1700
+      },
+      "after": {
+        "normal": true,
+        "value": "?city=Oslo",
+        "ns": 900
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "go": true
+        }
+      ],
+      "before": {
+        "normal": true,
+        "value": "?go=true",
+        "ns": 800
+      },
+      "after": {
+        "normal": true,
+        "value": "?go=true",
+        "ns": 500
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "p": [
+            2,
+            9
+          ]
+        }
+      ],
+      "before": {
+        "normal": true,
+        "value": "?p=2,9",
+        "ns": 2100
+      },
+      "after": {
+        "normal": true,
+        "value": "?p=2,9",
+        "ns": 1000
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "x": "a",
+          "p": 1
+        }
+      ],
+      "before": {
+        "normal": true,
+        "value": "?x=a&p=1",
+        "ns": 1400
+      },
+      "after": {
+        "normal": true,
+        "value": "?x=a&p=1",
+        "ns": 800
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "m": false
+        }
+      ],
+      "before": {
+        "normal": true,
+        "value": "?m=false",
+        "ns": 700
+      },
+      "after": {
+        "normal": true,
+        "value": "?m=false",
+        "ns": 500
+      }
+    }
+  ],
+  "pypistats": [
+    {
+      "suite": "history",
+      "args": [
+        "2018-12"
+      ],
+      "before": {
+        "normal": false,
+        "error": "ValueError",
+        "ns": 5800
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          "2018-12-01",
+          "2018-12-31"
+        ],
+        "ns": 55700
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2019-02"
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          "2019-02-01",
+          "2019-02-28"
+        ],
+        "ns": 23200
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          "2019-02-01",
+          "2019-02-28"
+        ],
+        "ns": 15300
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2024-02"
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          "2024-02-01",
+          "2024-02-29"
+        ],
+        "ns": 8500
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          "2024-02-01",
+          "2024-02-29"
+        ],
+        "ns": 10800
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2023-09"
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          "2023-09-01",
+          "2023-09-30"
+        ],
+        "ns": 7200
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          "2023-09-01",
+          "2023-09-30"
+        ],
+        "ns": 9600
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2011-12"
+      ],
+      "before": {
+        "normal": false,
+        "error": "ValueError",
+        "ns": 2300
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          "2011-12-01",
+          "2011-12-31"
+        ],
+        "ns": 11100
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2007-12"
+      ],
+      "before": {
+        "normal": false,
+        "error": "ValueError",
+        "ns": 1100
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          "2007-12-01",
+          "2007-12-31"
+        ],
+        "ns": 9800
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2022-01"
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          "2022-01-01",
+          "2022-01-31"
+        ],
+        "ns": 7600
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          "2022-01-01",
+          "2022-01-31"
+        ],
+        "ns": 10200
+      }
+    }
+  ],
+  "eliottree": [
+    {
+      "suite": "novel",
+      "args": [
+        "strange"
+      ],
+      "before": {
+        "normal": true,
+        "value": "strange",
+        "ns": 1300
+      },
+      "after": {
+        "normal": true,
+        "value": "strange",
+        "ns": 600
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "foxtrot"
+      ],
+      "before": {
+        "normal": true,
+        "value": "foxtrot",
+        "ns": 900
+      },
+      "after": {
+        "normal": true,
+        "value": "foxtrot",
+        "ns": 300
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        17
+      ],
+      "before": {
+        "normal": true,
+        "value": "17",
+        "ns": 1400
+      },
+      "after": {
+        "normal": true,
+        "value": "17",
+        "ns": 600
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        -9
+      ],
+      "before": {
+        "normal": true,
+        "value": "-9",
+        "ns": 800
+      },
+      "after": {
+        "normal": true,
+        "value": "-9",
+        "ns": 600
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        0.625
+      ],
+      "before": {
+        "normal": true,
+        "value": "0.625",
+        "ns": 1000
+      },
+      "after": {
+        "normal": true,
+        "value": "0.625",
+        "ns": 500
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        false
+      ],
+      "before": {
+        "normal": true,
+        "value": "False",
+        "ns": 600
+      },
+      "after": {
+        "normal": true,
+        "value": "False",
+        "ns": 400
+      }
+    }
+  ],
+  "magma": [
+    {
+      "suite": "history",
+      "args": [
+        14,
+        null
+      ],
+      "before": {
+        "normal": false,
+        "error": "TypeError",
+        "ns": 9000
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          0,
+          1,
+          1,
+          1
+        ],
+        "ns": 63800
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        3,
+        5
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "ns": 3100
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "ns": 43200
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        13,
+        4
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "ns": 1000
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          1,
+          0,
+          1,
+          1
+        ],
+        "ns": 4800
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        1,
+        1
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          1
+        ],
+        "ns": 600
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          1
+        ],
+        "ns": 27100
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        0,
+        3
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          0,
+          0,
+          0
+        ],
+        "ns": 600
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          0,
+          0,
+          0
+        ],
+        "ns": 20100
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        15,
+        6
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "ns": 1000
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "ns": 17800
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        100,
+        8
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "ns": 1000
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "ns": 17100
+      }
+    }
+  ],
+  "babel": [
+    {
+      "suite": "history",
+      "args": [
+        "9:30",
+        "cs_CZ",
+        "short"
+      ],
+      "before": {
+        "normal": false,
+        "error": "ValueError",
+        "ns": 4559100
+      },
+      "after": {
+        "normal": true,
+        "value": "09:30:00",
+        "ns": 34500
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "11:46 AM",
+        "en_US",
+        "medium"
+      ],
+      "before": {
+        "normal": true,
+        "value": "11:46:00",
+        "ns": 2283300
+      },
+      "after": {
+        "normal": true,
+        "value": "11:46:00",
+        "ns": 23700
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "9:02 pm",
+        "en_US",
+        "medium"
+      ],
+      "before": {
+        "normal": true,
+        "value": "21:02:00",
+        "ns": 12300
+      },
+      "after": {
+        "normal": true,
+        "value": "21:02:00",
+        "ns": 8200
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "18:12:05",
+        "en_US",
+        "medium"
+      ],
+      "before": {
+        "normal": true,
+        "value": "18:12:05",
+        "ns": 8900
+      },
+      "after": {
+        "normal": true,
+        "value": "18:12:05",
+        "ns": 6800
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "12:17 pm",
+        "en_US",
+        "medium"
+      ],
+      "before": {
+        "normal": false,
+        "error": "ValueError",
+        "ns": 8900
+      },
+      "after": {
+        "normal": false,
+        "error": "ValueError",
+        "ns": 7000
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "12:21 am",
+        "en_US",
+        "medium"
+      ],
+      "before": {
+        "normal": true,
+        "value": "12:21:00",
+        "ns": 7100
+      },
+      "after": {
+        "normal": true,
+        "value": "12:21:00",
+        "ns": 6800
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "1:28:55 PM",
+        "en_US",
+        "medium"
+      ],
+      "before": {
+        "normal": true,
+        "value": "13:28:55",
+        "ns": 6600
+      },
+      "after": {
+        "normal": true,
+        "value": "13:28:55",
+        "ns": 5700
+      }
+    }
+  ],
+  "reana-client": [
+    {
+      "suite": "history",
+      "args": [
+        {
+          "progress": {
+            "run_started_at": "2022-06-16T14:42:11",
+            "run_stopped_at": "2022-06-16T14:43:22",
+            "run_finished_at": null
+          }
+        }
+      ],
+      "before": {
+        "normal": true,
+        "value": 61852669,
+        "ns": 1359000
+      },
+      "after": {
+        "normal": true,
+        "value": 71,
+        "ns": 25800
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "progress": {
+            "run_started_at": "2024-05-14T12:40:00",
+            "run_finished_at": "2024-05-14T12:40:00"
+          }
+        }
+      ],
+      "before": {
+        "normal": true,
+        "value": 0,
+        "ns": 30900
+      },
+      "after": {
+        "normal": true,
+        "value": 0,
+        "ns": 13200
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "progress": {
+            "run_started_at": "2024-05-14T12:40:00",
+            "run_finished_at": "2024-05-14T12:41:08"
+          }
+        }
+      ],
+      "before": {
+        "normal": true,
+        "value": 68,
+        "ns": 12300
+      },
+      "after": {
+        "normal": true,
+        "value": 68,
+        "ns": 10700
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "progress": {
+            "run_started_at": "2024-05-14T12:40:00",
+            "run_finished_at": "2024-05-14T13:38:20"
+          }
+        }
+      ],
+      "before": {
+        "normal": true,
+        "value": 3500,
+        "ns": 11300
+      },
+      "after": {
+        "normal": true,
+        "value": 3500,
+        "ns": 10200
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "progress": {
+            "run_started_at": "2024-05-14T12:40:00",
+            "run_finished_at": "2024-05-16T11:53:21"
+          }
+        }
+      ],
+      "before": {
+        "normal": true,
+        "value": 170001,
+        "ns": 10900
+      },
+      "after": {
+        "normal": true,
+        "value": 170001,
+        "ns": 10200
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "progress": {
+            "run_started_at": "2024-05-14T12:40:00",
+            "run_finished_at": "2024-05-15T12:40:00"
+          }
+        }
+      ],
+      "before": {
+        "normal": true,
+        "value": 86400,
+        "ns": 11300
+      },
+      "after": {
+        "normal": true,
+        "value": 86400,
+        "ns": 10000
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "progress": {
+            "run_started_at": "2024-05-14T12:40:00",
+            "run_finished_at": "2024-05-14T12:40:02"
+          }
+        }
+      ],
+      "before": {
+        "normal": true,
+        "value": 2,
+        "ns": 10000
+      },
+      "after": {
+        "normal": true,
+        "value": 2,
+        "ns": 10000
+      }
+    }
+  ],
+  "pelita": [],
+  "rac_aspace": [
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "id_0": "Q",
+          "id_1": "W",
+          "id_2": "E",
+          "id_3": "R"
+        },
+        ":"
+      ],
+      "before": {
+        "normal": true,
+        "value": "Q:W:E:R",
+        "ns": 5800
+      },
+      "after": {
+        "normal": true,
+        "value": "Q:W:E:R",
+        "ns": 2600
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "id_0": "5",
+          "id_1": "7",
+          "id_2": "15",
+          "id_3": "18"
+        },
+        "-"
+      ],
+      "before": {
+        "normal": true,
+        "value": "5-7-15-18",
+        "ns": 2200
+      },
+      "after": {
+        "normal": true,
+        "value": "5-7-15-18",
+        "ns": 1800
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "id_0": "CA",
+          "id_1": "A3"
+        },
+        "/"
+      ],
+      "before": {
+        "normal": true,
+        "value": "CA/A3",
+        "ns": 3400
+      },
+      "after": {
+        "normal": true,
+        "value": "CA/A3",
+        "ns": 1500
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "id_0": "2",
+          "id_1": "4",
+          "id_2": "7"
+        },
+        " "
+      ],
+      "before": {
+        "normal": true,
+        "value": "2 4 7",
+        "ns": 2500
+      },
+      "after": {
+        "normal": true,
+        "value": "2 4 7",
+        "ns": 1500
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "id_0": "M",
+          "id_1": "N",
+          "id_2": "O",
+          "id_3": "P"
+        },
+        ""
+      ],
+      "before": {
+        "normal": true,
+        "value": "MNOP",
+        "ns": 1500
+      },
+      "after": {
+        "normal": true,
+        "value": "MNOP",
+        "ns": 1200
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "id_0": "B"
+        },
+        ":"
+      ],
+      "before": {
+        "normal": true,
+        "value": "B",
+        "ns": 1300
+      },
+      "after": {
+        "normal": true,
+        "value": "B",
+        "ns": 900
+      }
+    }
+  ],
+  "holoviews": [
+    {
+      "suite": "history",
+      "args": [
+        null
+      ],
+      "before": {
+        "normal": true,
+        "value": false,
+        "ns": 30000
+      },
+      "after": {
+        "normal": true,
+        "value": true,
+        "ns": 11000
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        1.25
+      ],
+      "before": {
+        "normal": true,
+        "value": false,
+        "ns": 17000
+      },
+      "after": {
+        "normal": true,
+        "value": false,
+        "ns": 3400
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        -9
+      ],
+      "before": {
+        "normal": true,
+        "value": false,
+        "ns": 3800
+      },
+      "after": {
+        "normal": true,
+        "value": false,
+        "ns": 800
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "row"
+      ],
+      "before": {
+        "normal": true,
+        "value": false,
+        "ns": 12600
+      },
+      "after": {
+        "normal": true,
+        "value": false,
+        "ns": 400
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        false
+      ],
+      "before": {
+        "normal": true,
+        "value": false,
+        "ns": 3400
+      },
+      "after": {
+        "normal": true,
+        "value": false,
+        "ns": 700
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        [
+          1.5,
+          2.5
+        ]
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          false,
+          false
+        ],
+        "ns": 3900
+      },
+      "after": {
+        "normal": true,
+        "value": false,
+        "ns": 454700
+      }
+    }
+  ],
+  "nbgrader": [
+    {
+      "suite": "history",
+      "args": [
+        "2015-02-02 14:58:23.948203 America/Los_Angeles"
+      ],
+      "before": {
+        "normal": false,
+        "error": "ParserError",
+        "ns": 213600
+      },
+      "after": {
+        "normal": true,
+        "value": "2015-02-02T22:58:23.948203",
+        "ns": 38047300
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2021-06-08T12:05:45"
+      ],
+      "before": {
+        "normal": true,
+        "value": "2021-06-08T12:05:45",
+        "ns": 67900
+      },
+      "after": {
+        "normal": true,
+        "value": "2021-06-08T12:05:45",
+        "ns": 33100
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2021-06-08T12:05:45Z"
+      ],
+      "before": {
+        "normal": true,
+        "value": "2021-06-08T12:05:45",
+        "ns": 42700
+      },
+      "after": {
+        "normal": true,
+        "value": "2021-06-08T12:05:45",
+        "ns": 33800
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2021-06-08T12:05:45-05:00"
+      ],
+      "before": {
+        "normal": true,
+        "value": "2021-06-08T17:05:45",
+        "ns": 58800
+      },
+      "after": {
+        "normal": true,
+        "value": "2021-06-08T17:05:45",
+        "ns": 38500
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2023-07-11T01:25:47+04:00"
+      ],
+      "before": {
+        "normal": true,
+        "value": "2023-07-10T21:25:47",
+        "ns": 42900
+      },
+      "after": {
+        "normal": true,
+        "value": "2023-07-10T21:25:47",
+        "ns": 51000
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2024-01-31T16:00:00+08:00"
+      ],
+      "before": {
+        "normal": true,
+        "value": "2024-01-31T08:00:00",
+        "ns": 40700
+      },
+      "after": {
+        "normal": true,
+        "value": "2024-01-31T08:00:00",
+        "ns": 34700
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2023-12-01"
+      ],
+      "before": {
+        "normal": true,
+        "value": "2023-12-01T00:00:00",
+        "ns": 20500
+      },
+      "after": {
+        "normal": true,
+        "value": "2023-12-01T00:00:00",
+        "ns": 16200
+      }
+    }
+  ],
+  "ruterstop": [
+    {
+      "suite": "novel",
+      "args": [
+        "2024-05-14 12:40:06",
+        "2024-05-14 12:40:00"
+      ],
+      "before": {
+        "normal": true,
+        "value": "   naa",
+        "ns": 12300
+      },
+      "after": {
+        "normal": true,
+        "value": "   naa",
+        "ns": 2700
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2024-05-14 12:41:04",
+        "2024-05-14 12:40:00"
+      ],
+      "before": {
+        "normal": true,
+        "value": " 1 min",
+        "ns": 3900
+      },
+      "after": {
+        "normal": true,
+        "value": " 1 min",
+        "ns": 2000
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2024-05-14 12:45:31",
+        "2024-05-14 12:40:00"
+      ],
+      "before": {
+        "normal": true,
+        "value": " 5 min",
+        "ns": 1500
+      },
+      "after": {
+        "normal": true,
+        "value": " 5 min",
+        "ns": 1500
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2024-05-14 14:20:24",
+        "2024-05-14 12:40:00"
+      ],
+      "before": {
+        "normal": true,
+        "value": "99 min",
+        "ns": 1400
+      },
+      "after": {
+        "normal": true,
+        "value": "99 min",
+        "ns": 1000
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2024-05-15 12:40:12",
+        "2024-05-14 12:40:00"
+      ],
+      "before": {
+        "normal": true,
+        "value": "   naa",
+        "ns": 900
+      },
+      "after": {
+        "normal": true,
+        "value": "   naa",
+        "ns": 1000
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2024-05-16 12:42:56",
+        "2024-05-14 12:40:00"
+      ],
+      "before": {
+        "normal": true,
+        "value": " 2 min",
+        "ns": 1200
+      },
+      "after": {
+        "normal": true,
+        "value": " 2 min",
+        "ns": 900
+      }
+    }
+  ],
+  "telegram.ongabot": [
+    {
+      "suite": "novel",
+      "args": [
+        "2020-02-29"
+      ],
+      "before": {
+        "normal": true,
+        "value": "2020-03-04",
+        "ns": 5000
+      },
+      "after": {
+        "normal": true,
+        "value": "2020-03-04",
+        "ns": 2500
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2024-03-06"
+      ],
+      "before": {
+        "normal": true,
+        "value": "2024-03-06",
+        "ns": 1500
+      },
+      "after": {
+        "normal": true,
+        "value": "2024-03-06",
+        "ns": 1600
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2024-03-13"
+      ],
+      "before": {
+        "normal": true,
+        "value": "2024-03-13",
+        "ns": 600
+      },
+      "after": {
+        "normal": true,
+        "value": "2024-03-13",
+        "ns": 900
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2024-02-26"
+      ],
+      "before": {
+        "normal": true,
+        "value": "2024-02-28",
+        "ns": 800
+      },
+      "after": {
+        "normal": true,
+        "value": "2024-02-28",
+        "ns": 700
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2023-12-31"
+      ],
+      "before": {
+        "normal": true,
+        "value": "2024-01-03",
+        "ns": 700
+      },
+      "after": {
+        "normal": true,
+        "value": "2024-01-03",
+        "ns": 800
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2024-05-10"
+      ],
+      "before": {
+        "normal": true,
+        "value": "2024-05-15",
+        "ns": 500
+      },
+      "after": {
+        "normal": true,
+        "value": "2024-05-15",
+        "ns": 700
+      }
+    }
+  ],
+  "asv": [
+    {
+      "suite": "history",
+      "args": [
+        -1.2345,
+        1,
+        null,
+        false
+      ],
+      "before": {
+        "normal": false,
+        "error": "ValueError",
+        "ns": 4100
+      },
+      "after": {
+        "normal": true,
+        "value": "-1",
+        "ns": 10700
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        3.567e-05,
+        3,
+        null,
+        false
+      ],
+      "before": {
+        "normal": true,
+        "value": "0.0000357",
+        "ns": 6600
+      },
+      "after": {
+        "normal": true,
+        "value": "0.0000357",
+        "ns": 3900
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        12.65,
+        4,
+        null,
+        true
+      ],
+      "before": {
+        "normal": true,
+        "value": "12.65",
+        "ns": 2100
+      },
+      "after": {
+        "normal": true,
+        "value": "12.65",
+        "ns": 1600
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        0.625,
+        3,
+        null,
+        false
+      ],
+      "before": {
+        "normal": true,
+        "value": "0.625",
+        "ns": 1600
+      },
+      "after": {
+        "normal": true,
+        "value": "0.625",
+        "ns": 1100
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        10020.3,
+        3,
+        null,
+        false
+      ],
+      "before": {
+        "normal": true,
+        "value": "10000",
+        "ns": 3300
+      },
+      "after": {
+        "normal": true,
+        "value": "10000",
+        "ns": 1700
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        9.9991,
+        2,
+        null,
+        false
+      ],
+      "before": {
+        "normal": true,
+        "value": "10",
+        "ns": 2000
+      },
+      "after": {
+        "normal": true,
+        "value": "10",
+        "ns": 1200
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        0.002,
+        3,
+        1,
+        false
+      ],
+      "before": {
+        "normal": true,
+        "value": "0.002",
+        "ns": 1800
+      },
+      "after": {
+        "normal": true,
+        "value": "0.002",
+        "ns": 1100
+      }
+    }
+  ],
+  "simulators": [
+    {
+      "suite": "novel",
+      "args": [
+        "2024-12-07T06:30:05"
+      ],
+      "before": {
+        "normal": true,
+        "value": 0.27089120370370373,
+        "ns": 4900
+      },
+      "after": {
+        "normal": true,
+        "value": 0.27089120370370373,
+        "ns": 1100
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2024-12-07T23:58:45"
+      ],
+      "before": {
+        "normal": true,
+        "value": 0.9991319444444444,
+        "ns": 2300
+      },
+      "after": {
+        "normal": true,
+        "value": 0.9991319444444444,
+        "ns": 1000
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2024-12-07T00:00:01"
+      ],
+      "before": {
+        "normal": true,
+        "value": 1.1574074074074073e-05,
+        "ns": 1000
+      },
+      "after": {
+        "normal": true,
+        "value": 1.1574074074074073e-05,
+        "ns": 500
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        3605
+      ],
+      "before": {
+        "normal": true,
+        "value": 0.04172453703703704,
+        "ns": 2100
+      },
+      "after": {
+        "normal": true,
+        "value": 0.04172453703703704,
+        "ns": 700
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        94119
+      ],
+      "before": {
+        "normal": true,
+        "value": 1.0893402777777779,
+        "ns": 1100
+      },
+      "after": {
+        "normal": true,
+        "value": 1.0893402777777779,
+        "ns": 500
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        6.125
+      ],
+      "before": {
+        "normal": true,
+        "value": 7.089120370370371e-05,
+        "ns": 800
+      },
+      "after": {
+        "normal": true,
+        "value": 7.089120370370371e-05,
+        "ns": 400
+      }
+    }
+  ],
+  "conformity": [
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "q": null,
+          "t": true
+        }
+      ],
+      "before": {
+        "normal": true,
+        "value": {
+          "t": true
+        },
+        "ns": 1900
+      },
+      "after": {
+        "normal": true,
+        "value": {
+          "t": true
+        },
+        "ns": 600
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "n": 0,
+          "m": null
+        }
+      ],
+      "before": {
+        "normal": true,
+        "value": {
+          "n": 0
+        },
+        "ns": 800
+      },
+      "after": {
+        "normal": true,
+        "value": {
+          "n": 0
+        },
+        "ns": 400
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "i": null
+        }
+      ],
+      "before": {
+        "normal": true,
+        "value": {},
+        "ns": 500
+      },
+      "after": {
+        "normal": true,
+        "value": {},
+        "ns": 300
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "p": 45
+        }
+      ],
+      "before": {
+        "normal": true,
+        "value": {
+          "p": 45
+        },
+        "ns": 400
+      },
+      "after": {
+        "normal": true,
+        "value": {
+          "p": 45
+        },
+        "ns": 300
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "v": {
+            "a": null
+          }
+        }
+      ],
+      "before": {
+        "normal": true,
+        "value": {
+          "v": {
+            "a": null
+          }
+        },
+        "ns": 500
+      },
+      "after": {
+        "normal": true,
+        "value": {
+          "v": {
+            "a": null
+          }
+        },
+        "ns": 300
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "z": false,
+          "a": ""
+        }
+      ],
+      "before": {
+        "normal": true,
+        "value": {
+          "z": false,
+          "a": ""
+        },
+        "ns": 500
+      },
+      "after": {
+        "normal": true,
+        "value": {
+          "z": false,
+          "a": ""
+        },
+        "ns": 300
+      }
+    }
+  ],
+  "frictionless-py": [
+    {
+      "suite": "novel",
+      "args": [
+        [
+          [
+            "music box",
+            "sky blue"
+          ],
+          [
+            "a lot of rain",
+            "umbrella"
+          ]
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          [
+            "mu\nsi\nc\nbo\nx",
+            "sky\nblue"
+          ],
+          [
+            "a\nlo\nt\nof\nra\nin",
+            "umbrell\na"
+          ]
+        ],
+        "ns": 57000
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          [
+            "mu\nsi\nc\nbo\nx",
+            "sky\nblue"
+          ],
+          [
+            "a\nlo\nt\nof\nra\nin",
+            "umbrell\na"
+          ]
+        ],
+        "ns": 23400
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        [
+          [
+            "music box",
+            "sky blue"
+          ],
+          [
+            "a lot of rain",
+            "umbrella"
+          ]
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          [
+            "mus\nic\nbox",
+            "sky\nblue"
+          ],
+          [
+            "a\nlot\nof\nrai\nn",
+            "umbrell\na"
+          ]
+        ],
+        "ns": 19300
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          [
+            "mus\nic\nbox",
+            "sky\nblue"
+          ],
+          [
+            "a\nlot\nof\nrai\nn",
+            "umbrell\na"
+          ]
+        ],
+        "ns": 17800
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        [
+          [
+            "music box",
+            "sky blue"
+          ],
+          [
+            "a lot of rain",
+            "umbrella"
+          ]
+        ],
+        [
+          4,
+          7
+        ]
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          [
+            "musi\nc\nbox",
+            "sky\nblue"
+          ],
+          [
+            "a\nlot\nof\nrain",
+            "umbrell\na"
+          ]
+        ],
+        "ns": 18900
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          [
+            "musi\nc\nbox",
+            "sky\nblue"
+          ],
+          [
+            "a\nlot\nof\nrain",
+            "umbrell\na"
+          ]
+        ],
+        "ns": 15500
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        [
+          [
+            "music box",
+            "sky blue"
+          ],
+          [
+            "a lot of rain",
+            "umbrella"
+          ]
+        ],
+        [
+          6,
+          7
+        ]
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          [
+            "music\nbox",
+            "sky\nblue"
+          ],
+          [
+            "a lot\nof\nrain",
+            "umbrell\na"
+          ]
+        ],
+        "ns": 19200
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          [
+            "music\nbox",
+            "sky\nblue"
+          ],
+          [
+            "a lot\nof\nrain",
+            "umbrell\na"
+          ]
+        ],
+        "ns": 13900
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        [
+          [
+            "music box",
+            "sky blue"
+          ],
+          [
+            "a lot of rain",
+            "umbrella"
+          ]
+        ],
+        [
+          8,
+          7
+        ]
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          [
+            "music\nbox",
+            "sky\nblue"
+          ],
+          [
+            "a lot of\nrain",
+            "umbrell\na"
+          ]
+        ],
+        "ns": 15200
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          [
+            "music\nbox",
+            "sky\nblue"
+          ],
+          [
+            "a lot of\nrain",
+            "umbrell\na"
+          ]
+        ],
+        "ns": 14100
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        [
+          [
+            "music box",
+            "sky blue"
+          ],
+          [
+            "a lot of rain",
+            "umbrella"
+          ]
+        ],
+        [
+          13,
+          7
+        ]
+      ],
+      "before": {
+        "normal": true,
+        "value": [
+          [
+            "music box",
+            "sky\nblue"
+          ],
+          [
+            "a lot of rain",
+            "umbrell\na"
+          ]
+        ],
+        "ns": 14000
+      },
+      "after": {
+        "normal": true,
+        "value": [
+          [
+            "music box",
+            "sky\nblue"
+          ],
+          [
+            "a lot of rain",
+            "umbrell\na"
+          ]
+        ],
+        "ns": 13600
+      }
+    }
+  ],
+  "func_adl": [],
+  "python-json-config": [
+    {
+      "suite": "novel",
+      "args": [
+        "00:00:00:00:07"
+      ],
+      "before": {
+        "normal": true,
+        "value": 7.0,
+        "ns": 8300
+      },
+      "after": {
+        "normal": true,
+        "value": 7.0,
+        "ns": 2700
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "01:02:03:04"
+      ],
+      "before": {
+        "normal": true,
+        "value": 93784.0,
+        "ns": 3600
+      },
+      "after": {
+        "normal": true,
+        "value": 93784.0,
+        "ns": 1700
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "00:00:00:04:13"
+      ],
+      "before": {
+        "normal": true,
+        "value": 253.0,
+        "ns": 2000
+      },
+      "after": {
+        "normal": true,
+        "value": 253.0,
+        "ns": 1500
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "00:00:01:00:-45"
+      ],
+      "before": {
+        "normal": true,
+        "value": 3555.0,
+        "ns": 2400
+      },
+      "after": {
+        "normal": true,
+        "value": 3555.0,
+        "ns": 1600
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "7:11:41:10"
+      ],
+      "before": {
+        "normal": true,
+        "value": 646870.0,
+        "ns": 2100
+      },
+      "after": {
+        "normal": true,
+        "value": 646870.0,
+        "ns": 1400
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "0:00:00:04:77"
+      ],
+      "before": {
+        "normal": true,
+        "value": 317.0,
+        "ns": 1700
+      },
+      "after": {
+        "normal": true,
+        "value": 317.0,
+        "ns": 1500
+      }
+    }
+  ],
+  "locust": [
+    {
+      "suite": "history",
+      "args": [
+        {},
+        1,
+        0.5
+      ],
+      "before": {
+        "normal": true,
+        "value": null,
+        "ns": 4900
+      },
+      "after": {
+        "normal": true,
+        "value": 0,
+        "ns": 1600
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "17": 3,
+          "46": 4,
+          "151": 3
+        },
+        10,
+        0.1
+      ],
+      "before": {
+        "normal": true,
+        "value": 17,
+        "ns": 4600
+      },
+      "after": {
+        "normal": true,
+        "value": 17,
+        "ns": 2100
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "17": 3,
+          "46": 4,
+          "151": 3
+        },
+        10,
+        0.25
+      ],
+      "before": {
+        "normal": true,
+        "value": 17,
+        "ns": 1300
+      },
+      "after": {
+        "normal": true,
+        "value": 17,
+        "ns": 800
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "17": 3,
+          "46": 4,
+          "151": 3
+        },
+        10,
+        0.3
+      ],
+      "before": {
+        "normal": true,
+        "value": 46,
+        "ns": 800
+      },
+      "after": {
+        "normal": true,
+        "value": 46,
+        "ns": 700
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "17": 3,
+          "46": 4,
+          "151": 3
+        },
+        10,
+        0.55
+      ],
+      "before": {
+        "normal": true,
+        "value": 46,
+        "ns": 800
+      },
+      "after": {
+        "normal": true,
+        "value": 46,
+        "ns": 700
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "17": 3,
+          "46": 4,
+          "151": 3
+        },
+        10,
+        0.7
+      ],
+      "before": {
+        "normal": true,
+        "value": 151,
+        "ns": 600
+      },
+      "after": {
+        "normal": true,
+        "value": 151,
+        "ns": 700
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        {
+          "17": 3,
+          "46": 4,
+          "151": 3
+        },
+        10,
+        0.96
+      ],
+      "before": {
+        "normal": true,
+        "value": 151,
+        "ns": 600
+      },
+      "after": {
+        "normal": true,
+        "value": 151,
+        "ns": 600
+      }
+    }
+  ],
+  "mf2py": [
+    {
+      "suite": "history",
+      "args": [
+        "2014-01-01T12:00:00+00:00"
+      ],
+      "before": {
+        "normal": true,
+        "value": "2014-01-01T12:00:00+00:00",
+        "ns": 396100
+      },
+      "after": {
+        "normal": true,
+        "value": "2014-01-01T12:00:00+0000",
+        "ns": 15000
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "9:20pm"
+      ],
+      "before": {
+        "normal": true,
+        "value": "9:20pm",
+        "ns": 3700
+      },
+      "after": {
+        "normal": true,
+        "value": "9:20pm",
+        "ns": 1300
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "12:18am"
+      ],
+      "before": {
+        "normal": true,
+        "value": "12:18am",
+        "ns": 1000
+      },
+      "after": {
+        "normal": true,
+        "value": "12:18am",
+        "ns": 800
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "12:59pm"
+      ],
+      "before": {
+        "normal": true,
+        "value": "12:59pm",
+        "ns": 600
+      },
+      "after": {
+        "normal": true,
+        "value": "12:59pm",
+        "ns": 700
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "03:14AM"
+      ],
+      "before": {
+        "normal": true,
+        "value": "03:14AM",
+        "ns": 600
+      },
+      "after": {
+        "normal": true,
+        "value": "03:14AM",
+        "ns": 600
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "21:26"
+      ],
+      "before": {
+        "normal": true,
+        "value": "21:26",
+        "ns": 600
+      },
+      "after": {
+        "normal": true,
+        "value": "21:26",
+        "ns": 600
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "2024-03-25T08:55"
+      ],
+      "before": {
+        "normal": true,
+        "value": "2024-03-25T08:55",
+        "ns": 19100
+      },
+      "after": {
+        "normal": true,
+        "value": "2024-03-25T08:55",
+        "ns": 7000
+      }
+    }
+  ],
+  "striprtf": [
+    {
+      "suite": "history",
+      "args": [
+        "{\\rtf1\\fbidis\\ansi\\ansicpg1252\\deff0\\nouicompat\\deflang1033{\\fonttbl{\\f0\\fnil\\fcharset0 Microsoft Sans Serif;}{\\f1\\fswiss\\fcharset134 Microsoft YaHei;}{\\f2\\fnil Microsoft Sans Serif;}}\n{\\*\\generator Riched20 10.0.19041}\\viewkind4\\uc1 \n\\pard\\ltrpar\\f0\\fs17 \n00:00:44:22\\par\n00:00:48:05\\par\n\\f1\\'b8\\'f9\\'be\\'dd\\'d5\\'e6\\'ca\\'b5\\'b9\\'ca\\'ca\\'c2\\'b4\\'b4\\'d7\\'f7\\f0\\par"
+      ],
+      "before": {
+        "normal": true,
+        "value": "00:00:44:22\n00:00:48:05\n¸ù¾ÝÕæÊµ¹ÊÊÂ´´×÷\n",
+        "ns": 600200
+      },
+      "after": {
+        "normal": true,
+        "value": "00:00:44:22\n00:00:48:05\n根据真实故事创作\n",
+        "ns": 559600
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "{\\rtf1\\ansi Earth}"
+      ],
+      "before": {
+        "normal": true,
+        "value": "Earth",
+        "ns": 18000
+      },
+      "after": {
+        "normal": true,
+        "value": "Earth",
+        "ns": 10400
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "{\\rtf1\\ansi orange\\par}"
+      ],
+      "before": {
+        "normal": true,
+        "value": "orange\n",
+        "ns": 6600
+      },
+      "after": {
+        "normal": true,
+        "value": "orange\n",
+        "ns": 8400
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "{\\rtf1\\ansi {\\b Blue}}"
+      ],
+      "before": {
+        "normal": true,
+        "value": "Blue",
+        "ns": 32600
+      },
+      "after": {
+        "normal": true,
+        "value": "Blue",
+        "ns": 8400
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "{\\rtf1\\ansi bird\\tab tree}"
+      ],
+      "before": {
+        "normal": true,
+        "value": "bird\ttree",
+        "ns": 23800
+      },
+      "after": {
+        "normal": true,
+        "value": "bird\ttree",
+        "ns": 68600
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "{\\rtf1\\ansi 6 and 7}"
+      ],
+      "before": {
+        "normal": true,
+        "value": "6 and 7",
+        "ns": 21200
+      },
+      "after": {
+        "normal": true,
+        "value": "6 and 7",
+        "ns": 17300
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "{\\rtf1\\ansi Caf\\u233?}"
+      ],
+      "before": {
+        "normal": true,
+        "value": "Café",
+        "ns": 21200
+      },
+      "after": {
+        "normal": true,
+        "value": "Café",
+        "ns": 14400
+      }
+    }
+  ],
+  "numbers-2-rus": [
+    {
+      "suite": "history",
+      "args": [
+        20,
+        false
+      ],
+      "before": {
+        "normal": false,
+        "error": "KeyError",
+        "ns": 27500
+      },
+      "after": {
+        "normal": true,
+        "value": "двадцать рублей",
+        "ns": 10300
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        4,
+        false
+      ],
+      "before": {
+        "normal": true,
+        "value": "четыре рубля",
+        "ns": 13500
+      },
+      "after": {
+        "normal": true,
+        "value": "четыре рубля",
+        "ns": 7000
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        8,
+        false
+      ],
+      "before": {
+        "normal": true,
+        "value": "восемь рублей",
+        "ns": 5500
+      },
+      "after": {
+        "normal": true,
+        "value": "восемь рублей",
+        "ns": 4300
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        22,
+        false
+      ],
+      "before": {
+        "normal": false,
+        "error": "KeyError",
+        "ns": 4300
+      },
+      "after": {
+        "normal": true,
+        "value": "двадцать два рубля",
+        "ns": 4800
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        17.05,
+        true
+      ],
+      "before": {
+        "normal": true,
+        "value": "семнадцать рублей пять копеек",
+        "ns": 5100
+      },
+      "after": {
+        "normal": true,
+        "value": "семнадцать рублей пять копеек",
+        "ns": 3600
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        312,
+        true
+      ],
+      "before": {
+        "normal": true,
+        "value": "триста двенадцать рублей ноль копеек",
+        "ns": 13000
+      },
+      "after": {
+        "normal": true,
+        "value": "триста двенадцать рублей ноль копеек",
+        "ns": 5400
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        0.31,
+        true
+      ],
+      "before": {
+        "normal": true,
+        "value": "ноль рублей тридцать одна копейка",
+        "ns": 5700
+      },
+      "after": {
+        "normal": true,
+        "value": "ноль рублей тридцать одна копейка",
+        "ns": 3400
+      }
+    }
+  ],
+  "cyrillic-transliteration": [
+    {
+      "suite": "history",
+      "args": [
+        "AaBbVvGgDdEeYOyoZHzhZzIiJjKkLlMmNnOoPpRrSsTtUuFfXxCZczCHchSHshSHHshh''''Y'y''E'e'YUyuYAya",
+        "ru"
+      ],
+      "before": {
+        "normal": true,
+        "value": "АаБбВвГгДдЕеЁёЖжЗзИиЙйКкЛлМмНнОоПпРрСсТтУуФфХхЦЗцзЧчШшШХшхььььЫьыььЕьеьЮюЯя",
+        "ns": 40000
+      },
+      "after": {
+        "normal": true,
+        "value": "АаБбВвГгДдЕеЁёЖжЗзИиЙйКкЛлМмНнОоПпРрСсТтУуФфХхЦцЧчШшЩщъъыыьЭэЮюЯя",
+        "ns": 33400
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "planina",
+        "sr"
+      ],
+      "before": {
+        "normal": true,
+        "value": "планина",
+        "ns": 5600
+      },
+      "after": {
+        "normal": true,
+        "value": "планина",
+        "ns": 3800
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "most!",
+        "sr"
+      ],
+      "before": {
+        "normal": true,
+        "value": "мост!",
+        "ns": 2700
+      },
+      "after": {
+        "normal": true,
+        "value": "мост!",
+        "ns": 2200
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "LJubav",
+        "sr"
+      ],
+      "before": {
+        "normal": true,
+        "value": "ЛЈубав",
+        "ns": 2100
+      },
+      "after": {
+        "normal": true,
+        "value": "ЛЈубав",
+        "ns": 2200
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "njiva",
+        "sr"
+      ],
+      "before": {
+        "normal": true,
+        "value": "њива",
+        "ns": 2200
+      },
+      "after": {
+        "normal": true,
+        "value": "њива",
+        "ns": 1800
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "Grad 17",
+        "sr"
+      ],
+      "before": {
+        "normal": true,
+        "value": "Град 17",
+        "ns": 2700
+      },
+      "after": {
+        "normal": true,
+        "value": "Град 17",
+        "ns": 2600
+      }
+    },
+    {
+      "suite": "novel",
+      "args": [
+        "lav?",
+        "sr"
+      ],
+      "before": {
+        "normal": true,
+        "value": "лав?",
+        "ns": 1700
+      },
+      "after": {
+        "normal": true,
+        "value": "лав?",
+        "ns": 1700
+      }
+    }
+  ]
+}

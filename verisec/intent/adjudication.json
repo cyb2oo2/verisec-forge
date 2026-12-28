@@ -1,0 +1,218 @@
+{
+  "darker": {
+    "kind": "extension",
+    "reason": "The changed API requires new multiline ranges. An old two-argument call cannot state them. Empty range list for matched controls only.",
+    "upstream": "https://github.com/akaihola/darker/pull/300",
+    "fail_to_pass": [
+      "src/darker/tests/test_diff.py::test_diff_and_get_opcodes"
+    ]
+  },
+  "fuzzyfinder": {
+    "kind": "extension",
+    "reason": "The new test opts into case-sensitive matching, unavailable under the old signature. Old default retained.",
+    "upstream": "https://github.com/amjith/fuzzyfinder/pull/19",
+    "fail_to_pass": [
+      "tests/test_fuzzyfinder.py::test_case_sensitive_substring_match"
+    ]
+  },
+  "srt": {
+    "kind": "exception",
+    "reason": "The generated equality makes short fields valid while the old test rejected them. Short input raises. Also a domain expansion.",
+    "upstream": "https://github.com/cdown/srt/pull/53",
+    "fail_to_pass": [
+      "tests/test_srt.py::test_equal_timestamps_despite_different_fields_parsed_as_equal"
+    ]
+  },
+  "vpip": {
+    "kind": "overlap",
+    "reason": "New compatibility examples wrap the same old three version pairs in packaging objects. No fresh direct regression on the chosen interface.",
+    "upstream": "https://github.com/eight04/vpip/pull/33",
+    "fail_to_pass": [
+      "tests/test_main.py::test_global_script_folder"
+    ]
+  },
+  "falcon": {
+    "kind": "extension",
+    "reason": "Opt-out list encoding requires a new flag. The previously exposed default stays in force.",
+    "upstream": "https://github.com/falconry/falcon/pull/820",
+    "fail_to_pass": [
+      "tests/test_options.py::TestRequestOptions::test_option_defaults"
+    ]
+  },
+  "pypistats": {
+    "kind": "exception",
+    "reason": "Creating a month after December raised before the patch. Correct month end after it.",
+    "upstream": "https://github.com/hugovk/pypistats/pull/41",
+    "fail_to_pass": [
+      "tests/test_cli.py::TestCli::test__month_12"
+    ]
+  },
+  "eliottree": {
+    "kind": "extension",
+    "reason": "New human-readable and field hint arguments. No direct ordinary wrong return in the exposed scalar default.",
+    "upstream": "https://github.com/jonathanj/eliottree/pull/40",
+    "fail_to_pass": [
+      "eliottree/test/test_render.py::FormatValueTests::test_datetime_human_readable"
+    ]
+  },
+  "magma": {
+    "kind": "exception",
+    "reason": "Changing the sentinel for unspecified width from zero to None breaks old range construction on the new call.",
+    "upstream": "https://github.com/phanrahan/magma/pull/1018",
+    "fail_to_pass": [
+      "tests/test_bitutils.py::test_int2seq"
+    ]
+  },
+  "babel": {
+    "kind": "exception",
+    "reason": "New short-format assertion raises before repair. That exact test is not individually identified in FAIL_TO_PASS.",
+    "upstream": "https://github.com/python-babel/babel/pull/1132",
+    "fail_to_pass": [
+      "tests/messages/test_extract.py::ExtractPythonTestCase::test_comments_with_calls_that_spawn_multiple_lines"
+    ]
+  },
+  "reana-client": {
+    "kind": "repair",
+    "reason": "A stopped workflow kept accumulating elapsed time. The new direct assertion specifies 71 seconds. A previous finished example shares its clock values, not its endpoint key.",
+    "upstream": "https://github.com/reanahub/reana-client/pull/701",
+    "fail_to_pass": [
+      "tests/test_utils.py::test_duration_stopped_workflow"
+    ]
+  },
+  "pelita": {
+    "kind": "removed",
+    "reason": "The layout split helper is deleted. New tests check other functions. No paired target.",
+    "upstream": "https://github.com/ASPP/pelita/pull/619",
+    "fail_to_pass": [
+      "test/test_layout.py::test_duplicate_bots_forbidden"
+    ]
+  },
+  "rac_aspace": {
+    "kind": "indirect",
+    "reason": "Resource handling switches from attributes to JSON. A synthetic field adapter cannot reproduce the actual ORM object failure independently.",
+    "upstream": "https://github.com/RockefellerArchiveCenter/rac_aspace/pull/83",
+    "fail_to_pass": [
+      "tests/test_data_helpers.py::TestDataHelpers::test_format_resource_id"
+    ]
+  },
+  "holoviews": {
+    "kind": "ambiguous",
+    "reason": "A new direct test requires None to count as missing. The old NaN documentation and separate None check do not establish this policy. Include as a sensitivity case.",
+    "upstream": "https://github.com/holoviz/holoviews/pull/6290",
+    "fail_to_pass": [
+      "holoviews/tests/core/data/test_daskinterface.py::DaskClassicDatasetTest::test_dataset_1D_reduce_hm"
+    ]
+  },
+  "nbgrader": {
+    "kind": "indirect",
+    "reason": "The API test uses parse_utc as a reference for itself. The old parser raises on the new named zone. No independent ordinary-return assertion.",
+    "upstream": "https://github.com/jupyter/nbgrader/pull/1024",
+    "fail_to_pass": [
+      "nbgrader/tests/api/test_gradebook.py::test_update_or_create_assignment"
+    ]
+  },
+  "ruterstop": {
+    "kind": "extension",
+    "reason": "The long ETA display feature is controlled by the caller. The basic minute formatter moved to utils.",
+    "upstream": "https://github.com/stigok/ruterstop/pull/65",
+    "fail_to_pass": [
+      "ruterstop/tests/test_ruterstop.py::DepartureClassTestCase::test_str_representation"
+    ]
+  },
+  "telegram.ongabot": {
+    "kind": "extension",
+    "reason": "A named weekday replaces a Wednesday-only API. The Wednesday computation is unchanged.",
+    "upstream": "https://github.com/tingvarsson/telegram.ongabot/pull/48",
+    "fail_to_pass": [
+      "tests/test_helper.py::HelperTest::test_getUpcomingWednesdayDate_0_next_month_wednesday"
+    ]
+  },
+  "asv": {
+    "kind": "exception",
+    "reason": "Negative values cause a math domain exception. Nonfinite values are also exceptions and outside the stored finite input representation.",
+    "upstream": "https://github.com/airspeed-velocity/asv/pull/733",
+    "fail_to_pass": [
+      "test/test_util.py::test_human_float"
+    ]
+  },
+  "simulators": {
+    "kind": "indirect",
+    "reason": "Selected unit identical. Archive failure names concern other configuration behavior.",
+    "upstream": "https://github.com/discos/simulators/pull/144",
+    "fail_to_pass": [
+      "tests/test_if_distributor.py::TestIFDistributorUnknownType::test_unknown_type"
+    ]
+  },
+  "conformity": {
+    "kind": "indirect",
+    "reason": "Only the type comment changed for this unit. No regression assertion against it.",
+    "upstream": "https://github.com/eventbrite/conformity/pull/69",
+    "fail_to_pass": [
+      "tests/test_fields.py::FieldTests::test_temporal"
+    ]
+  },
+  "frictionless-py": {
+    "kind": "indirect",
+    "reason": "The isolated text wrapper is unchanged. New reporting behavior is elsewhere.",
+    "upstream": "https://github.com/frictionlessdata/frictionless-py/pull/1106",
+    "fail_to_pass": [
+      "tests/plugins/pandas/test_parser.py::test_pandas_parser_write_bug_1105"
+    ]
+  },
+  "func_adl": {
+    "kind": "removed",
+    "reason": "A new tokenizer replaces the helper. Parser-level tests cannot be credited to the removed target.",
+    "upstream": "https://github.com/iris-hep/func_adl/pull/114",
+    "fail_to_pass": [
+      "tests/test_util_ast.py::test_parse_continues_one_line"
+    ]
+  },
+  "python-json-config": {
+    "kind": "indirect",
+    "reason": "String quoting changed in the selected unit. The archive failure is downstream serialization.",
+    "upstream": "https://github.com/janehmueller/python-json-config/pull/41",
+    "fail_to_pass": [
+      "tests/config_node/test_serialization.py::test_to_json"
+    ]
+  },
+  "locust": {
+    "kind": "indirect",
+    "reason": "The developer assertion invokes StatsEntry after logging a null response. The histogram helper replay alone is a proxy.",
+    "upstream": "https://github.com/locustio/locust/pull/1088",
+    "fail_to_pass": [
+      "locust/test/test_runners.py::TestMasterRunner::test_master_total_stats_with_none_response_times"
+    ]
+  },
+  "mf2py": {
+    "kind": "ambiguous",
+    "reason": "The parser now expects a different timezone spelling for an existing fixture. Also an indirect helper projection.",
+    "upstream": "https://github.com/microformats/mf2py/pull/206",
+    "fail_to_pass": [
+      "test/test_parser.py::test_datetime_parsing"
+    ]
+  },
+  "striprtf": {
+    "kind": "repair",
+    "reason": "Original conversion silently decodes a Chinese text run with the wrong encoding. The new direct font table regression requires its readable text. Could also be classified as expanded format support.",
+    "upstream": "https://github.com/joshy/striprtf/pull/54",
+    "fail_to_pass": [
+      "tests/test_issue_53.py::Table::test_parse_w_fontbl"
+    ]
+  },
+  "numbers-2-rus": {
+    "kind": "exception",
+    "reason": "The first direct assertion raises KeyError, as do the nine other new integer cases checked during triage. The corrected version returns text.",
+    "upstream": "https://github.com/terean-dspd/numbers-2-rus/pull/3",
+    "fail_to_pass": [
+      "num2rus/tests.py::Testconverter::test_20"
+    ]
+  },
+  "cyrillic-transliteration": {
+    "kind": "ambiguous",
+    "reason": "Both Russian alphabet convention and expected capitalization changed. The original complaint concerns the reverse mapping. No unique pre-change intent for the new table.",
+    "upstream": "https://github.com/opendatakosovo/cyrillic-transliteration/pull/28",
+    "fail_to_pass": [
+      "tests.py::TestRussianTransliteration::test_alphabet_transliteration_cyrillic_to_latin"
+    ]
+  }
+}

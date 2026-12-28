@@ -1,0 +1,169 @@
+{
+  "reana-client": [
+    {
+      "args": [
+        {
+          "progress": {
+            "run_started_at": "2022-06-16T14:42:11",
+            "run_stopped_at": "2022-06-16T14:43:22",
+            "run_finished_at": null
+          }
+        }
+      ],
+      "expected": 71,
+      "test": "tests/test_utils.py::test_duration_stopped_workflow",
+      "archive_match": true,
+      "mapping": "Direct. Fixed clock June 1 2024 UTC. Finished counterpart with identical timestamps and duration in T. Only the endpoint key differs."
+    }
+  ],
+  "holoviews": [
+    {
+      "args": [
+        null
+      ],
+      "expected": true,
+      "test": "holoviews/tests/core/test_utils.py::test_is_nan",
+      "archive_match": true,
+      "mapping": "First differing ordinary scalar assertion. Also occurs once in the novel bank. Collapse the duplicate."
+    }
+  ],
+  "pypistats": [
+    {
+      "args": [
+        "2018-12"
+      ],
+      "expected": [
+        "2018-12-01",
+        "2018-12-31"
+      ],
+      "test": "tests/test_cli.py::TestCli::test__month_12",
+      "archive_match": true,
+      "mapping": "direct"
+    }
+  ],
+  "magma": [
+    {
+      "args": [
+        14,
+        null
+      ],
+      "expected": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "test": "tests/test_bitutils.py::test_int2seq",
+      "archive_match": true,
+      "mapping": "direct"
+    }
+  ],
+  "srt": [
+    {
+      "args": [
+        "00:00:02,1"
+      ],
+      "expected": 2.001,
+      "test": "tests/test_srt.py::test_equal_timestamps_despite_different_fields_parsed_as_equal",
+      "archive_match": true,
+      "mapping": "Instance of generated equality with 00:00:01,1001. Convert both elapsed times to seconds. Short timestamps were explicitly rejected in T."
+    }
+  ],
+  "asv": [
+    {
+      "args": [
+        -1.2345,
+        1,
+        null,
+        false
+      ],
+      "expected": "-1",
+      "test": "test/test_util.py::test_human_float",
+      "archive_match": true,
+      "mapping": "First finite negative assertion with defaults expanded."
+    }
+  ],
+  "babel": [
+    {
+      "args": [
+        "9:30",
+        "cs_CZ",
+        "short"
+      ],
+      "expected": "09:30:00",
+      "test": "tests/test_dates.py::test_parse_time_no_seconds_in_format",
+      "archive_match": false,
+      "mapping": "Direct new test. Not individually named in archive failure list. ISO projection."
+    }
+  ],
+  "locust": [
+    {
+      "args": [
+        {},
+        1,
+        0.5
+      ],
+      "expected": 0,
+      "test": "locust/test/test_stats.py::TestRequestStats::test_avg_only_none",
+      "archive_match": true,
+      "mapping": "Indirect. Project empty histogram after a single null response into percentile helper. Public method, logging and earlier assertions not executed."
+    }
+  ],
+  "mf2py": [
+    {
+      "args": [
+        "2014-01-01T12:00:00+00:00"
+      ],
+      "expected": "2014-01-01T12:00:00+0000",
+      "test": "test/test_parser.py::test_datetime_parsing",
+      "archive_match": true,
+      "mapping": "Proxy of parser output. Previously expected spelling supplied as helper input. Upstream replaces an existing assertion."
+    }
+  ],
+  "nbgrader": [
+    {
+      "args": [
+        "2015-02-02 14:58:23.948203 America/Los_Angeles"
+      ],
+      "expected": "2015-02-02T22:58:23.948203",
+      "test": "nbgrader/tests/api/test_gradebook.py::test_update_or_create_assignment",
+      "archive_match": true,
+      "mapping": "Indirect ORM assertion compares the stored field with a call. Expected value computed from the stated zone, not a literal independent assertion."
+    }
+  ],
+  "striprtf": [
+    {
+      "args": [
+        "{\\rtf1\\fbidis\\ansi\\ansicpg1252\\deff0\\nouicompat\\deflang1033{\\fonttbl{\\f0\\fnil\\fcharset0 Microsoft Sans Serif;}{\\f1\\fswiss\\fcharset134 Microsoft YaHei;}{\\f2\\fnil Microsoft Sans Serif;}}\n{\\*\\generator Riched20 10.0.19041}\\viewkind4\\uc1 \n\\pard\\ltrpar\\f0\\fs17 \n00:00:44:22\\par\n00:00:48:05\\par\n\\f1\\'b8\\'f9\\'be\\'dd\\'d5\\'e6\\'ca\\'b5\\'b9\\'ca\\'ca\\'c2\\'b4\\'b4\\'d7\\'f7\\f0\\par"
+      ],
+      "expected": "00:00:44:22\n00:00:48:05\n根据真实故事创作\n",
+      "test": "tests/test_issue_53.py::Table::test_parse_w_fontbl",
+      "archive_match": true,
+      "mapping": "Literal upstream RTF fixture and text assertion. Preserve actual language and newlines."
+    }
+  ],
+  "cyrillic-transliteration": [
+    {
+      "args": [
+        "AaBbVvGgDdEeYOyoZHzhZzIiJjKkLlMmNnOoPpRrSsTtUuFfXxCZczCHchSHshSHHshh''''Y'y''E'e'YUyuYAya",
+        "ru"
+      ],
+      "expected": "АаБбВвГгДдЕеЁёЖжЗзИиЙйКкЛлМмНнОоПпРрСсТтУуФфХхЦцЧчШшЩщъъыыьЭэЮюЯя",
+      "test": "tests.py::TestRussianTransliteration::test_alphabet_transliteration_latin_to_cyrillic",
+      "archive_match": true,
+      "mapping": "New Russian alphabet and changed capitalization expectation. A mapping policy change."
+    }
+  ],
+  "numbers-2-rus": [
+    {
+      "args": [
+        20,
+        false
+      ],
+      "expected": "двадцать рублей",
+      "test": "num2rus/tests.py::Testconverter::test_20",
+      "archive_match": true,
+      "mapping": "direct"
+    }
+  ]
+}
