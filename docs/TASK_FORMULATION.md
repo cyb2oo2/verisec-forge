@@ -1,5 +1,11 @@
 # verisec · Task definition
 
+[中文报告与审稿](../verisec/identify/README.md) · [English](../verisec/identify/ENGLISH.md) · [Tables](../verisec/identify/TABLES.md) · [All projects](../verisec/identify/CASES.md) · [Reproduce](../verisec/identify/REPRODUCE.md)
+
+Given one trigger, which pre-change constraints exclude a real competing implementation? Test the sufficiency of old checks first, then ask what retrieval and the reader can recover under a declared source interpretation.
+
+## Blind intent recovery
+
 [中文报告与审稿](../verisec/intent/README.md) · [English](../verisec/intent/ENGLISH.md) · [Tables](../verisec/intent/TABLES.md) · [All projects](../verisec/intent/CASES.md) · [Reproduce](../verisec/intent/REPRODUCE.md)
 
 Recover a cited input guard and return predicate from historical sources without execution feedback. A discovery requires the same check to reject the original return and accept the correction. Count only distinct defects with supporting evidence and no alarms on within-project stability controls.

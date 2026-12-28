@@ -1,5 +1,11 @@
 # Reproducing verisec
 
+[中文报告与审稿](verisec/identify/README.md) · [English](verisec/identify/ENGLISH.md) · [Tables](verisec/identify/TABLES.md) · [All projects](verisec/identify/CASES.md) · [Reproduce](verisec/identify/REPRODUCE.md)
+
+Run `python -B -S verisec/identify/verify.py` and `python -B -S verisec/identify/publish.py --check`. The linked guide covers optional historical replay, prompt reconstruction, GPU runs and both collection incidents.
+
+## Blind intent recovery
+
 [中文报告与审稿](verisec/intent/README.md) · [English](verisec/intent/ENGLISH.md) · [Tables](verisec/intent/TABLES.md) · [All projects](verisec/intent/CASES.md) · [Reproduce](verisec/intent/REPRODUCE.md)
 
 Run `python -B -S verisec/intent/verify.py` and `python -B -S verisec/intent/publish.py --check`. These operate on logged outputs. Separate instructions cover real source reconstruction, original developer tests and GPU runs.

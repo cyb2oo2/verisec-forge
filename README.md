@@ -2,6 +2,22 @@
 
 [![CI](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml)
 
+**Could the evidence available before a fix have distinguished the wrong answer?**
+
+[中文报告与审稿](verisec/identify/README.md) · [English](verisec/identify/ENGLISH.md) · [Tables](verisec/identify/TABLES.md) · [All projects](verisec/identify/CASES.md) · [Reproduce](verisec/identify/REPRODUCE.md)
+
+For nine historical repairs, both real implementations passed the replayed old checks but differed on a new call. Three pairs could be distinguished using predeclared interpretations of old sources. None of the automatic retrieval and reader combinations produced a supported hit. An earlier user report settled an additional case if accepted as authoritative. A separate color round-trip test found an error shared by both revisions and verified a targeted intervention on a disjoint grid.
+
+[Download the evidence explorer](verisec/identify/explore.html) to remove a source, inspect the surviving implementations and compare the reader decisions.
+
+```sh
+python -B -S verisec/identify/verify.py
+python -B -S verisec/identify/publish.py --check
+python -B -S verisec/identify/witness.py indent-string --only test.js@16
+```
+
+## Previous study · Blind intent recovery
+
 **Can a model detect real wrong returns from evidence available before a fix?**
 
 [中文报告与审稿](verisec/intent/README.md) · [English](verisec/intent/ENGLISH.md) · [Tables](verisec/intent/TABLES.md) · [All projects](verisec/intent/CASES.md) · [Reproduce](verisec/intent/REPRODUCE.md)

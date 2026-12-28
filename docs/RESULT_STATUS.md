@@ -1,5 +1,11 @@
 # verisec · Result status
 
+[中文报告与审稿](../verisec/identify/README.md) · [English](../verisec/identify/ENGLISH.md) · [Tables](../verisec/identify/TABLES.md) · [All projects](../verisec/identify/CASES.md) · [Reproduce](../verisec/identify/REPRODUCE.md)
+
+Three of nine historical repairs could be distinguished under direct parent-source constraints. No automatic path produced a supported hit. One earlier external report resolved an additional case. The three direct cases share a repository owner.
+
+## Blind intent recovery
+
 [中文报告与审稿](../verisec/intent/README.md) · [English](../verisec/intent/ENGLISH.md) · [Tables](../verisec/intent/TABLES.md) · [All projects](../verisec/intent/CASES.md) · [Reproduce](../verisec/intent/REPRODUCE.md)
 
 Twenty-seven new projects yielded two direct normal-return regressions. There were no additional model detections. A retrieval hit did not survive time changes and a generated upper bound rejected valid work. The sample is too small to infer comparative effectiveness.

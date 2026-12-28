@@ -1,5 +1,11 @@
 # verisec · Paper status
 
+[中文报告与审稿](../verisec/identify/README.md) · [English](../verisec/identify/ENGLISH.md) · [Tables](../verisec/identify/TABLES.md) · [All projects](../verisec/identify/CASES.md) · [Reproduce](../verisec/identify/REPRODUCE.md)
+
+The identifiability study offers constructive witnesses under a bounded theory. Its reader controls and single-owner concentration preclude a comparative model claim. The out-of-sample hue intervention is a separate mechanistic check.
+
+## Blind intent recovery
+
 [中文报告与审稿](../verisec/intent/README.md) · [English](../verisec/intent/ENGLISH.md) · [Tables](../verisec/intent/TABLES.md) · [All projects](../verisec/intent/CASES.md) · [Reproduce](../verisec/intent/REPRODUCE.md)
 
 The intent study is an audit with two verified counterexamples. The measurement floor and small denominator preclude a comparative capability claim. Data, thresholds, stage-by-stage self-reviews and the failed hypotheses are available.

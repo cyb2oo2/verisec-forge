@@ -1,5 +1,11 @@
 # verisec · Architecture
 
+[中文报告与审稿](../verisec/identify/README.md) · [English](../verisec/identify/ENGLISH.md) · [Tables](../verisec/identify/TABLES.md) · [All projects](../verisec/identify/CASES.md) · [Reproduce](../verisec/identify/REPRODUCE.md)
+
+Inventory both source provenance and omitted evidence. Execute competing revisions under the same old tests. Enumerate minimum sets of registered obligations and separate errors in evidence acquisition from reader failures. Keep subsequent reports and property probes separate.
+
+## Blind intent recovery
+
 [中文报告与审稿](../verisec/intent/README.md) · [English](../verisec/intent/ENGLISH.md) · [Tables](../verisec/intent/TABLES.md) · [All projects](../verisec/intent/CASES.md) · [Reproduce](../verisec/intent/REPRODUCE.md)
 
 Separate source selection, blind contract synthesis, anchor checks, historical replay and adjudication. The interpreter never executes generated Python. Only reviewed upstream definitions are loaded during optional source replay. Models cannot query the measured return.
