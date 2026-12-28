@@ -1,0 +1,1108 @@
+{
+  "darker": {
+    "repo": "akaihola/darker",
+    "base": "4b65961dcd4124104366bb65f6266f1c1a655815",
+    "id": "akaihola__darker-300",
+    "source": "test-00000-of-00002.parquet",
+    "row": 3491,
+    "target": "opcodes_to_edit_linenums",
+    "path": "src/darker/diff.py",
+    "unit": [
+      111,
+      130
+    ],
+    "interface": "opcodes as list of lists, context_lines; result materialized as a list",
+    "files": {
+      "src/darker/diff.py": "d18a7adc0630eadf025a948cbc722e1f8923e96f966209c0367bae4a85bc3b38",
+      "src/darker/tests/test_diff.py": "fbf194f8c4b32383fd5bca59d90880c91790360561fd1f5c2bd2b2be1caa6e66",
+      "src/darker/git.py": "b38802be0f6e95324b19eb7619c1533b541f51fcb506752cd408f36b440f505a"
+    },
+    "evidence": {
+      "D": {
+        "path": "src/darker/diff.py",
+        "lines": [
+          114,
+          120
+        ],
+        "sha256": "868f905d1b122500e999cbf533b68965529f001d31b85cbd3436d2ada5d946c6"
+      },
+      "T": {
+        "path": "src/darker/tests/test_diff.py",
+        "lines": [
+          182,
+          209
+        ],
+        "sha256": "5ecf5d7eae9e23ba2f14a89196442f716a34fa156e6c68833aac9adf00c51655"
+      },
+      "C": {
+        "path": "src/darker/git.py",
+        "lines": [
+          395,
+          398
+        ],
+        "sha256": "8e35f224a524bfc0aaf37ca60c376f1e3c5ee9ac183e39b6bd3b92e25ea666f6"
+      }
+    }
+  },
+  "fuzzyfinder": {
+    "repo": "amjith/fuzzyfinder",
+    "base": "43fe7676cad68e269bbace7bb2fd9b77f2e07da9",
+    "id": "amjith__fuzzyfinder-19",
+    "source": "test-00000-of-00002.parquet",
+    "row": 3681,
+    "target": "fuzzyfinder",
+    "path": "fuzzyfinder/main.py",
+    "unit": [
+      6,
+      41
+    ],
+    "interface": "input, collection of strings; default accessor and sort; result materialized as a list",
+    "files": {
+      "fuzzyfinder/main.py": "a73fdd836616ddf5ea11bcef7c76beab0326aea910d51ba1327bede9b2643bdf",
+      "README.rst": "50695b0ceaacf92a8fa4b84b0e20db55d244660de2b50a0860c0ee3e164c46f2",
+      "tests/test_fuzzyfinder.py": "66aad5e0c228bac80d90db765d3c8072443a397c1883791d250956c30d626aae"
+    },
+    "evidence": {
+      "D": {
+        "path": "fuzzyfinder/main.py",
+        "lines": [
+          7,
+          26
+        ],
+        "sha256": "044350430f675f0d3665bca73baae7054da09fd6d2768516935d8a2ea008b3ce"
+      },
+      "M": {
+        "path": "README.rst",
+        "lines": [
+          37,
+          41
+        ],
+        "sha256": "e990564ae45c3ae305d36ee519d5c5692f3e3e4adbf56b4582f1b784a90e33fd"
+      },
+      "T": {
+        "path": "tests/test_fuzzyfinder.py",
+        "lines": [
+          47,
+          71
+        ],
+        "sha256": "80371ddbbd78d8dae755fa8b589e9f62deefeb505f4fbcbe5ea4655ba202a48c"
+      }
+    }
+  },
+  "srt": {
+    "repo": "cdown/srt",
+    "base": "4709bccde76945e32793df125bdd228e3c15297c",
+    "id": "cdown__srt-53",
+    "source": "test-00000-of-00002.parquet",
+    "row": 5132,
+    "target": "srt_timestamp_to_timedelta",
+    "path": "srt.py",
+    "unit": [
+      202,
+      231
+    ],
+    "interface": "ts; timedelta result represented by total seconds",
+    "files": {
+      "srt.py": "7580443d9d12091d9460bdbbeab556ef3028d2d9f24b1b8292f264d0119ade14",
+      "tests/test_srt.py": "7c0a8a69485c99d7e59e3ecc7c050b2f91759176fcaed38e6f7f78b4302c2ecf"
+    },
+    "evidence": {
+      "D": {
+        "path": "srt.py",
+        "lines": [
+          203,
+          214
+        ],
+        "sha256": "5e5f1239fcea7ec454ec32003f4c9d0820dc4b1e78186425e872a5404736c2f3"
+      },
+      "T": {
+        "path": "tests/test_srt.py",
+        "lines": [
+          505,
+          509
+        ],
+        "sha256": "5c3e6ae77380592e179847e4d6821aff035a061992035dd5c847a9ba28308d2c"
+      },
+      "C": {
+        "path": "srt.py",
+        "lines": [
+          351,
+          354
+        ],
+        "sha256": "072e61b40e5cfb6924f34f7d277c205bdebb3708ed84b056757dca20ed3c9f32"
+      }
+    }
+  },
+  "vpip": {
+    "repo": "eight04/vpip",
+    "base": "ad6bc73ab91c2de0f180fc06eadda9b4bb21427d",
+    "id": "eight04__vpip-33",
+    "source": "test-00000-of-00002.parquet",
+    "row": 6948,
+    "target": "is_compatible",
+    "path": "vpip/pypi.py",
+    "unit": [
+      58,
+      73
+    ],
+    "interface": "version, new_version",
+    "files": {
+      "vpip/pypi.py": "217c5f532ddaea7bb6fb75dedc0f4779ee3463c4da57ac71fbd532e8d7e049cb",
+      "tests/test_main.py": "2213e9eea9a82678ce7c820c4e2aa2efd599392c5e710d9d69a821e2a5acd5cb"
+    },
+    "evidence": {
+      "D": {
+        "path": "vpip/pypi.py",
+        "lines": [
+          59,
+          65
+        ],
+        "sha256": "794b551abcc5df705f9a9b538fdf8a058775d64efa756468f3d9cec691dff217"
+      },
+      "T": {
+        "path": "tests/test_main.py",
+        "lines": [
+          1,
+          5
+        ],
+        "sha256": "794a2c0e58b26c36d866ac3954b25c0512ff8edc5aee0ae0cce822ab851206d1"
+      },
+      "C": {
+        "path": "vpip/pypi.py",
+        "lines": [
+          47,
+          50
+        ],
+        "sha256": "78ba476042e0b8164cb49b8eb712cd1a861bb768395ca676af38d9b6eab122e9"
+      }
+    }
+  },
+  "falcon": {
+    "repo": "falconry/falcon",
+    "base": "50b1759ee7f7b54a872c01c85152f8648e350399",
+    "id": "falconry__falcon-820",
+    "source": "test-00000-of-00002.parquet",
+    "row": 7587,
+    "target": "to_query_str",
+    "path": "falcon/util/misc.py",
+    "unit": [
+      151,
+      184
+    ],
+    "interface": "params dict",
+    "files": {
+      "falcon/util/misc.py": "d40211c15b71dd6cb097933610a14b98b657859d73fd29eef2f54c6bd3b8025d",
+      "tests/test_utils.py": "113a988b70e3fba2275691e7b050e663f791d86e01d9a66ab6a94ee2011d0d84"
+    },
+    "evidence": {
+      "D": {
+        "path": "falcon/util/misc.py",
+        "lines": [
+          152,
+          164
+        ],
+        "sha256": "e70456f098166037f318951085f8a334b6a4bb03108d91dc70137e68bdc44b26"
+      },
+      "T": {
+        "path": "tests/test_utils.py",
+        "lines": [
+          109,
+          130
+        ],
+        "sha256": "61a51c39e8a67cbf1ab6a5a92661add432a441612c322fdf032b3414b1d599d6"
+      }
+    }
+  },
+  "pypistats": {
+    "repo": "hugovk/pypistats",
+    "base": "f6a9e33aaf41d1b08f6490febe1f542c1e093271",
+    "id": "hugovk__pypistats-41",
+    "source": "test-00000-of-00002.parquet",
+    "row": 8996,
+    "target": "_month",
+    "path": "pypistats/cli.py",
+    "unit": [
+      242,
+      247
+    ],
+    "interface": "yyyy_mm; pair represented by a list",
+    "files": {
+      "pypistats/cli.py": "6668d1b4a7c83c9a32a2d292eeb9b1c9ce659a0bfef2539fb78c730277bfed03",
+      "tests/test_cli.py": "c1a81d3ee08a8edd2de95c9795ed3efd77c1898aabd54ce7568a8b5a88d0f02e"
+    },
+    "evidence": {
+      "D": {
+        "path": "pypistats/cli.py",
+        "lines": [
+          243,
+          243
+        ],
+        "sha256": "4422e7ff6b054e7d7965bdec6da651713b0130ac9d73394fa973fd009936c46c"
+      },
+      "T": {
+        "path": "tests/test_cli.py",
+        "lines": [
+          20,
+          29
+        ],
+        "sha256": "020cadf2ca367c9a971c59086bd7fb99f558c46fba58e59bb878f067364b5376"
+      },
+      "C": {
+        "path": "pypistats/cli.py",
+        "lines": [
+          253,
+          256
+        ],
+        "sha256": "5e06ecd292c9e43f09db512ac0f689a387ee0c1a0b58f89e89db81335e842091"
+      }
+    }
+  },
+  "eliottree": {
+    "repo": "jonathanj/eliottree",
+    "base": "4dae7890294edb4d845b00a8bb310bc08c555352",
+    "id": "jonathanj__eliottree-40",
+    "source": "test-00000-of-00002.parquet",
+    "row": 10021,
+    "target": "_format_value",
+    "path": "eliottree/render.py",
+    "unit": [
+      11,
+      28
+    ],
+    "interface": "value (scalar or text)",
+    "files": {
+      "eliottree/render.py": "41a0c1c52123b371bf92c76cdc7b0bf4f31a01ef1b474252b039af74a9d6055e",
+      "eliottree/test/test_render.py": "2b75ac2c834ff36728296f2b0eaefba2f4612ecd195066e3d2431ebf3b80afd4"
+    },
+    "evidence": {
+      "D": {
+        "path": "eliottree/render.py",
+        "lines": [
+          12,
+          14
+        ],
+        "sha256": "6f3d149329993045c3d2c56c42fd7639c7f1b0c84d2627a3609d874f9648c741"
+      },
+      "T": {
+        "path": "eliottree/test/test_render.py",
+        "lines": [
+          18,
+          52
+        ],
+        "sha256": "7371e28541fa6a3fbab6b1a515dcab05eeec5303e7b4ef4b6c73eeae11664312"
+      },
+      "C": {
+        "path": "eliottree/render.py",
+        "lines": [
+          82,
+          85
+        ],
+        "sha256": "62b24654b6507bcf3663ffb6c503f2616ab4c4bf4733f544a8e46e30fbbefd32"
+      }
+    }
+  },
+  "magma": {
+    "repo": "phanrahan/magma",
+    "base": "d509c918a3bfff6255d96699e5d342c7039060bd",
+    "id": "phanrahan__magma-1018",
+    "source": "test-00001-of-00002.parquet",
+    "row": 3133,
+    "target": "int2seq",
+    "path": "magma/bitutils.py",
+    "unit": [
+      27,
+      38
+    ],
+    "interface": "i, n",
+    "files": {
+      "magma/bitutils.py": "c979ef0370715aec8c8aacbb84a69f423d98670cc6b8ede1e03a3fdc928d245b",
+      "tests/test_simulator/test_counter.py": "2783f66f165bb73e459beb3b27e2c5a39e69bf3438f1670bcc3287fe3d2d4616",
+      "magma/array.py": "e2cc4b2b6c12a16229de72d6bcd9c38daad1f35b5dcc418c4d61e8519d546a3e"
+    },
+    "evidence": {
+      "T": {
+        "path": "tests/test_simulator/test_counter.py",
+        "lines": [
+          27,
+          35
+        ],
+        "sha256": "17768e4d16cf4aa598f8710ad08c8bb81c1e7ad30b146a46d575311ad8a3877b"
+      },
+      "C": {
+        "path": "magma/array.py",
+        "lines": [
+          303,
+          306
+        ],
+        "sha256": "edc0b8d379077ab2b5e6fca883f8e01f9b30563e1aff17c82a9cd502a7b26dbc"
+      }
+    }
+  },
+  "babel": {
+    "repo": "python-babel/babel",
+    "base": "f91754b01cb9f32b83aeaa80b74ed10b5dfccb6a",
+    "id": "python-babel__babel-1132",
+    "source": "test-00001-of-00002.parquet",
+    "row": 4722,
+    "target": "parse_time",
+    "path": "babel/dates.py",
+    "unit": [
+      1255,
+      1304
+    ],
+    "interface": "string, locale, format; time result represented by ISO string HH:MM:SS",
+    "files": {
+      "babel/dates.py": "5d43b0cb08e5b95bedf6708601f6eb7365d1c53f0162a0a270a3000d6cbb04b7",
+      "tests/test_dates.py": "9caa3820e2000a68ab35e295bc41b594cc1b70bfd6a943d83498e95103e1ca93"
+    },
+    "evidence": {
+      "D": {
+        "path": "babel/dates.py",
+        "lines": [
+          1260,
+          1273
+        ],
+        "sha256": "19d5470f963789c0409ab9536c848dbb26f7352377ae7cf668bae93e6aa3632e"
+      },
+      "T": {
+        "path": "tests/test_dates.py",
+        "lines": [
+          649,
+          666
+        ],
+        "sha256": "33da43c2f020e15ad64a91f44854fb803d4be5cff42e850ce8a8dc24f8f4889f"
+      }
+    }
+  },
+  "reana-client": {
+    "repo": "reanahub/reana-client",
+    "base": "02dc83009a6477c1ae045f4e1a6ea9f9e66640fb",
+    "id": "reanahub__reana-client-701",
+    "source": "test-00001-of-00002.parquet",
+    "row": 5531,
+    "target": "get_workflow_duration",
+    "path": "reana_client/utils.py",
+    "unit": [
+      134,
+      158
+    ],
+    "interface": "workflow dict with nested progress record",
+    "files": {
+      "reana_client/utils.py": "a9b56433478a191403de4062c94a55205ca792b1d520be92714246c6720fc245",
+      "tests/test_utils.py": "c4f6b49e078bb3c1ea5c1808e6f72655001210a174113fddde51093ce09ea6b8",
+      "reana_client/cli/workflow.py": "b7097d9344e22b2c97a7cacf9ba1f06d285349e915b8414d1d8f2042e48dfaa9"
+    },
+    "evidence": {
+      "D": {
+        "path": "reana_client/utils.py",
+        "lines": [
+          135,
+          140
+        ],
+        "sha256": "dd2726da80db40b801143dbe8b2f7569d3acb4b02d043775a3fbf7471e61c3bc"
+      },
+      "T": {
+        "path": "tests/test_utils.py",
+        "lines": [
+          16,
+          35
+        ],
+        "sha256": "07903dffdb83fd4035e6791f5db54024e12364fa08d354fd54bc2bba0c4e7ab9"
+      },
+      "C": {
+        "path": "reana_client/cli/workflow.py",
+        "lines": [
+          250,
+          253
+        ],
+        "sha256": "53b7c9965f53355cc7f5006ee45ba6bfe647899a6560f240ca0c3d1010576542"
+      }
+    }
+  },
+  "pelita": {
+    "repo": "ASPP/pelita",
+    "base": "8c4b83c5fcfd1b748af5cfe8b0b09e93ab5a6406",
+    "id": "ASPP__pelita-619",
+    "source": "test-00000-of-00002.parquet",
+    "row": 90,
+    "target": "split_layout_str",
+    "path": "pelita/player/team.py",
+    "unit": [
+      904,
+      927
+    ],
+    "interface": "layout_str",
+    "files": {
+      "pelita/player/team.py": "9262a52fc0cdb4197cfd2c03b77a0e055865c4e08e6f10c0ff5fdf7055996c30",
+      "test/test_team.py": "58ce5c2e4965f82293b080bf60eb75867575882e8b327ffa0511ac73cbcea320"
+    },
+    "evidence": {
+      "D": {
+        "path": "pelita/player/team.py",
+        "lines": [
+          905,
+          907
+        ],
+        "sha256": "38573df67a100b199959f26ad8c5f6cc30d4fec91e080e9a10cfa0ed7746739b"
+      },
+      "T": {
+        "path": "test/test_team.py",
+        "lines": [
+          29,
+          39
+        ],
+        "sha256": "310fad5da09943b38b77b4554da163dd154418753b6ef304d62799e578e0831a"
+      },
+      "C": {
+        "path": "pelita/player/team.py",
+        "lines": [
+          896,
+          899
+        ],
+        "sha256": "532d18997dad2b8cb6aa46aa41f3d90c184b1370b12bc1b404b0bf35dddf7510"
+      }
+    }
+  },
+  "rac_aspace": {
+    "repo": "RockefellerArchiveCenter/rac_aspace",
+    "base": "7d8c39cf471c548476e14d5c8bf14e36347f9d73",
+    "id": "RockefellerArchiveCenter__rac_aspace-83",
+    "source": "test-00000-of-00002.parquet",
+    "row": 2587,
+    "target": "format_resource_id",
+    "path": "rac_aspace/data_helpers.py",
+    "unit": [
+      125,
+      142
+    ],
+    "interface": "resource as a dict of fields, separator",
+    "files": {
+      "rac_aspace/data_helpers.py": "c466bddb761c09036409cf4eb4a7f7eac43d09dd11584e6facf28944f47c7a74",
+      "tests/test_data_helpers.py": "7ad51b37a6b11a08bdbdbcbbaae4740a9207164abea0f91016b1a177b7140b46"
+    },
+    "evidence": {
+      "D": {
+        "path": "rac_aspace/data_helpers.py",
+        "lines": [
+          126,
+          135
+        ],
+        "sha256": "4134eb47972e32964ca38b2c19bd6b9cdefb8353f6d07ae8490a6908a4f53a18"
+      },
+      "T": {
+        "path": "tests/test_data_helpers.py",
+        "lines": [
+          58,
+          64
+        ],
+        "sha256": "6bc0c003b948b2b5ac2cd21cb8f7f08c1abf0d3a92eb937e7e22051bbc40b581"
+      }
+    }
+  },
+  "holoviews": {
+    "repo": "holoviz/holoviews",
+    "base": "e243fe080963956d4a1bc87aa6ccfad676cea671",
+    "id": "holoviz__holoviews-6290",
+    "source": "test-00000-of-00002.parquet",
+    "row": 8941,
+    "target": "is_nan",
+    "path": "holoviews/core/util.py",
+    "unit": [
+      2029,
+      2036
+    ],
+    "interface": "x (scalar or list); arrays represented as lists",
+    "files": {
+      "holoviews/core/util.py": "5ea9842b68f739e5845b02605bcc8d5f5159e47d35d21a60773ccb01fe722b6f"
+    },
+    "evidence": {
+      "D": {
+        "path": "holoviews/core/util.py",
+        "lines": [
+          2030,
+          2032
+        ],
+        "sha256": "049e77181ffc1b147350fcf75d65cad94bdd0b973457eed70752f767ee2bdf8d"
+      },
+      "C": {
+        "path": "holoviews/core/util.py",
+        "lines": [
+          1002,
+          1005
+        ],
+        "sha256": "40b9cf74980f679d5bdc56aa8e832d0b9b51f477223bd120f3b527975ab043c8"
+      }
+    }
+  },
+  "nbgrader": {
+    "repo": "jupyter/nbgrader",
+    "base": "25878a1dcdd0e7aa1bb43794924f2e5ee9f82768",
+    "id": "jupyter__nbgrader-1024",
+    "source": "test-00000-of-00002.parquet",
+    "row": 10163,
+    "target": "parse_utc",
+    "path": "nbgrader/utils.py",
+    "unit": [
+      113,
+      121
+    ],
+    "interface": "ts string; datetime result represented by ISO string",
+    "files": {
+      "nbgrader/utils.py": "3b3a4b95424e7553cc9ea103363cf663889f0b212b5101eb212efdd39902fb90",
+      "nbgrader/tests/api/test_gradebook.py": "3fc737a875bf0eb78c216b1e40a6e6009a864bb0b7380e112e3dd9b6da50b1f2",
+      "nbgrader/api.py": "8f0dbf32b9e7b7b526055ff180fc0713857276c35b9038f38b99989e0d91ec52"
+    },
+    "evidence": {
+      "D": {
+        "path": "nbgrader/utils.py",
+        "lines": [
+          114,
+          114
+        ],
+        "sha256": "915c358d1979a28882bb78f21a8236a05a61cd080e11c011f122b4e4474bfb92"
+      },
+      "T": {
+        "path": "nbgrader/tests/api/test_gradebook.py",
+        "lines": [
+          176,
+          179
+        ],
+        "sha256": "0a74a902b0c2ee281dfa7847ee5bb4e3cad9c40ae41185f9a6222bbd7c528056"
+      },
+      "C": {
+        "path": "nbgrader/api.py",
+        "lines": [
+          1207,
+          1210
+        ],
+        "sha256": "7c5d75052401a3ea7b52b78bef6872043453c33c9fbf389afa68f059e497de98"
+      }
+    }
+  },
+  "ruterstop": {
+    "repo": "stigok/ruterstop",
+    "base": "78eca8f2fb8204199b41e87a84271dd12d7cfd5b",
+    "id": "stigok__ruterstop-65",
+    "source": "test-00001-of-00002.parquet",
+    "row": 7442,
+    "target": "human_delta",
+    "path": "ruterstop/__init__.py",
+    "unit": [
+      85,
+      109
+    ],
+    "interface": "until, since (ISO datetime strings)",
+    "files": {
+      "ruterstop/__init__.py": "e44d380560c25d720c7bc1ca87efb9bca732f2bf2181693561d3615881a42f61",
+      "ruterstop/tests/test_utils.py": "114464d0688f6dae6a27945e16600b47a993c600a3fad2bef7a0bdaa5b63df73"
+    },
+    "evidence": {
+      "D": {
+        "path": "ruterstop/__init__.py",
+        "lines": [
+          86,
+          94
+        ],
+        "sha256": "be9e49db3517edc318db9cf2dba10598909c9d8f56bb59b505d24846f3e0254d"
+      },
+      "T": {
+        "path": "ruterstop/tests/test_utils.py",
+        "lines": [
+          9,
+          24
+        ],
+        "sha256": "bc1b9611ea11766925390a246b97dcc2b0f7d4f0983d8c63179b2a3122cbccf0"
+      },
+      "C": {
+        "path": "ruterstop/__init__.py",
+        "lines": [
+          117,
+          120
+        ],
+        "sha256": "f9676515f033646a0092d23a1a962ccbb6e959c18166dcaf06ca780cd77ba9bc"
+      }
+    }
+  },
+  "telegram.ongabot": {
+    "repo": "tingvarsson/telegram.ongabot",
+    "base": "64844bff927d93625afadbc6e0f7a6606bb0d100",
+    "id": "tingvarsson__telegram.ongabot-48",
+    "source": "test-00001-of-00002.parquet",
+    "row": 8651,
+    "target": "get_upcoming_wednesday_date",
+    "path": "ongabot/utils/helper.py",
+    "unit": [
+      27,
+      32
+    ],
+    "interface": "today (ISO date string); date result represented by ISO string",
+    "files": {
+      "ongabot/utils/helper.py": "7d0e8cabbe001c359e8fcc9d34d947fa825c266349e75339e4ed18a20291b334",
+      "tests/test_helper.py": "01954304f4b83f062443a05bbbc80c9caa79de60d1a0a61ba99a76ce50105e13",
+      "ongabot/handler/neweventcommandhandler.py": "859942542147e4adbcb2999bd649ee0c09e0156e0eb75b380e17cda42227865a"
+    },
+    "evidence": {
+      "D": {
+        "path": "ongabot/utils/helper.py",
+        "lines": [
+          28,
+          28
+        ],
+        "sha256": "e2a8668371a4394b613d3588e6af20d323cce9a51b0de86aff3fbaa881e206ce"
+      },
+      "T": {
+        "path": "tests/test_helper.py",
+        "lines": [
+          8,
+          24
+        ],
+        "sha256": "3ed32c5dc4ff0cc90257a793b7c2df830d27704e5ba8ba55cdb0276f453aa292"
+      },
+      "C": {
+        "path": "ongabot/handler/neweventcommandhandler.py",
+        "lines": [
+          33,
+          36
+        ],
+        "sha256": "6b424135e17a0c2642640026927e137962a7dd0540d1a98e1f4983964957a560"
+      }
+    }
+  },
+  "asv": {
+    "repo": "airspeed-velocity/asv",
+    "base": "d069dc4a375a60402acc0bbe1b7df938768b0c16",
+    "id": "airspeed-velocity__asv-733",
+    "source": "test-00000-of-00002.parquet",
+    "row": 3475,
+    "target": "human_float",
+    "path": "asv/util.py",
+    "unit": [
+      99,
+      141
+    ],
+    "interface": "value, significant, truncate_small, significant_zeros",
+    "files": {
+      "asv/util.py": "710ea683ed875e556f7f9304c759cde3e884fddbc6251540d41f971d53a4cb88",
+      "test/test_util.py": "15b874233c3389b14024f5b152731784122390377de72e2e0e722bac0b6ea64f"
+    },
+    "evidence": {
+      "D": {
+        "path": "asv/util.py",
+        "lines": [
+          100,
+          106
+        ],
+        "sha256": "0114b565f4e5455c7a3665df97710594a3ceb6d107f455ce83bd23e01f380e83"
+      },
+      "T": {
+        "path": "test/test_util.py",
+        "lines": [
+          172,
+          200
+        ],
+        "sha256": "ff61f80a7c0743a2841b4dd634a324b97b666f3d30111a71d602ad2352a0f66c"
+      },
+      "C": {
+        "path": "asv/util.py",
+        "lines": [
+          182,
+          185
+        ],
+        "sha256": "d0911de7a4982a15ffd1569d97a690664201222f8d1aa87ecd3e46a550906ec0"
+      }
+    }
+  },
+  "simulators": {
+    "repo": "discos/simulators",
+    "base": "41d9506ba64a92ca6d5e81737180f4f7220acea9",
+    "id": "discos__simulators-144",
+    "source": "test-00000-of-00002.parquet",
+    "row": 6571,
+    "target": "day_percentage",
+    "path": "simulators/utils.py",
+    "unit": [
+      430,
+      442
+    ],
+    "interface": "date as ISO datetime string or timedelta as seconds",
+    "files": {
+      "simulators/utils.py": "6c5aeefd9693ecc72ff6a9c7fe683f77d340da436db44a86c949f40676d5949b",
+      "tests/test_utils.py": "a3cf794f1d5a9cb93c7dc403da6abbe161bc19bcb8f53801ca580e183baccd95",
+      "simulators/acu/pointing_status.py": "d243e2469c1d8aec6b8539c71bc2d0a78bc040fa921d05c7093ea6c5e4ad7886"
+    },
+    "evidence": {
+      "D": {
+        "path": "simulators/utils.py",
+        "lines": [
+          431,
+          431
+        ],
+        "sha256": "fd4e0f083b561a7e78a2f007bafd2eb1351aae4243751a60f74e26b3e9886922"
+      },
+      "T": {
+        "path": "tests/test_utils.py",
+        "lines": [
+          297,
+          315
+        ],
+        "sha256": "3e8d1452058441efc962463ad94a085f28a82e6870b2f5f761438b1ee0aa9ef6"
+      },
+      "C": {
+        "path": "simulators/acu/pointing_status.py",
+        "lines": [
+          356,
+          359
+        ],
+        "sha256": "e64e780007c0817025bb8409029943657e326612347cd84a5747ad088650e5ca"
+      }
+    }
+  },
+  "conformity": {
+    "repo": "eventbrite/conformity",
+    "base": "bf5caa6885c63c8931cb77f1dd24ac88594147c0",
+    "id": "eventbrite__conformity-69",
+    "source": "test-00000-of-00002.parquet",
+    "row": 7349,
+    "target": "strip_none",
+    "path": "conformity/utils.py",
+    "unit": [
+      13,
+      18
+    ],
+    "interface": "value dict",
+    "files": {
+      "conformity/utils.py": "acebde2a8ceaedf5c0f5889bd7a429ef7b503c65d7e8ed991780867102f86651",
+      "conformity/fields/basic.py": "a261021d8d12fa53517c3a7ebbd515e14b10657954bddf7410ee8d4c660f342e"
+    },
+    "evidence": {
+      "D": {
+        "path": "conformity/utils.py",
+        "lines": [
+          14,
+          17
+        ],
+        "sha256": "5a372908fb563590c3c50902749f9a6dc5bdcec99eed503434306b032fa7ec04"
+      },
+      "C": {
+        "path": "conformity/fields/basic.py",
+        "lines": [
+          89,
+          95
+        ],
+        "sha256": "d79537fdfaf73012dd6240d093e5c7ecc4bf7c1e7e8b5db9714c33fdb71bf099"
+      }
+    }
+  },
+  "frictionless-py": {
+    "repo": "frictionlessdata/frictionless-py",
+    "base": "b2a38de821c60ee409a828ab0696bc4c55e90fad",
+    "id": "frictionlessdata__frictionless-py-1106",
+    "source": "test-00000-of-00002.parquet",
+    "row": 7854,
+    "target": "_wrap_text_to_colwidths",
+    "path": "frictionless/program/validate.py",
+    "unit": [
+      283,
+      303
+    ],
+    "interface": "list_of_lists, colwidths",
+    "files": {
+      "frictionless/program/validate.py": "499606d033e0b591451f1bdf92f91bbcdfefeba2c0b91a11263fa5b9daab9243"
+    },
+    "evidence": {
+      "D": {
+        "path": "frictionless/program/validate.py",
+        "lines": [
+          286,
+          294
+        ],
+        "sha256": "a40eefb4718807995513dd00fac47a4b70ceceb80626fddfde9657170e592fd9"
+      },
+      "C": {
+        "path": "frictionless/program/validate.py",
+        "lines": [
+          265,
+          268
+        ],
+        "sha256": "df6a6e1989d711992d18443177fcea49f032124fa61b97b189868e1f4a77682c"
+      }
+    }
+  },
+  "func_adl": {
+    "repo": "iris-hep/func_adl",
+    "base": "e32868c2b6094606b62ecd87cadf0cf7af0e9b9b",
+    "id": "iris-hep__func_adl-114",
+    "source": "test-00000-of-00002.parquet",
+    "row": 9320,
+    "target": "_strip_comments",
+    "path": "func_adl/util_ast.py",
+    "unit": [
+      404,
+      414
+    ],
+    "interface": "s string",
+    "files": {
+      "func_adl/util_ast.py": "af2dc2b9507a89e877b516c66bfae9b36c8c9374d8f451634b04e1caf7202385"
+    },
+    "evidence": {
+      "D": {
+        "path": "func_adl/util_ast.py",
+        "lines": [
+          405,
+          412
+        ],
+        "sha256": "dfc701b8c865d14d1025903ef3b17bd33671040369807c1aba3e0124470a29d3"
+      },
+      "C": {
+        "path": "func_adl/util_ast.py",
+        "lines": [
+          430,
+          433
+        ],
+        "sha256": "da0c3556a15c679d74d2d8a780fdd3ce3851b52817257675d092abbc57040301"
+      }
+    }
+  },
+  "python-json-config": {
+    "repo": "janehmueller/python-json-config",
+    "base": "f9cb77c33ddfe80572c157448b1115a61e235ca7",
+    "id": "janehmueller__python-json-config-41",
+    "source": "test-00000-of-00002.parquet",
+    "row": 9710,
+    "target": "to_timedelta",
+    "path": "python_json_config/transformers/generic_transformers.py",
+    "unit": [
+      4,
+      33
+    ],
+    "interface": "value string; timedelta result represented by total seconds",
+    "files": {
+      "python_json_config/transformers/generic_transformers.py": "599c668d925ad7668e1ca3829815c48d650666a93cb19257318f07bfea4140b0",
+      "tests/transformers/generic_transformers_test.py": "1ef593eb6d437b4aed5077c35a37d12772cc30b98437f16c9e4b6f59e1b8c980"
+    },
+    "evidence": {
+      "D": {
+        "path": "python_json_config/transformers/generic_transformers.py",
+        "lines": [
+          5,
+          17
+        ],
+        "sha256": "73afa42ded00f128758eb9c7d5fa2cdf15ed412a0e983493f9afbb4d8ee65a9c"
+      },
+      "T": {
+        "path": "tests/transformers/generic_transformers_test.py",
+        "lines": [
+          7,
+          18
+        ],
+        "sha256": "8eb2359ace2e365f6696e7306d7f61f7fb0a12c9251d727a053312166c6a6925"
+      }
+    }
+  },
+  "locust": {
+    "repo": "locustio/locust",
+    "base": "24e0a8e797af2ef182c1cdbe65338f15543b3602",
+    "id": "locustio__locust-1088",
+    "source": "test-00001-of-00002.parquet",
+    "row": 190,
+    "target": "calculate_response_time_percentile",
+    "path": "locust/stats.py",
+    "unit": [
+      38,
+      54
+    ],
+    "interface": "response_times dict, num_requests, percent",
+    "files": {
+      "locust/stats.py": "a597ca6925b4c57f719c4a2f0aa939763e869f8c5fc696b6c3b10aaf72d5b56e"
+    },
+    "evidence": {
+      "D": {
+        "path": "locust/stats.py",
+        "lines": [
+          39,
+          47
+        ],
+        "sha256": "be3ad5df84eb3377af98f35be87cee4e15696c172647b6ecf2140cb065f40458"
+      },
+      "C": {
+        "path": "locust/stats.py",
+        "lines": [
+          420,
+          423
+        ],
+        "sha256": "831f5b9d8dfe2bdc62f13c6fb125bcbcd948c2447ef283dd15374fb10877019b"
+      }
+    }
+  },
+  "mf2py": {
+    "repo": "microformats/mf2py",
+    "base": "15553777bb4835e6331dfb2e7043b3cd0bdaf8d0",
+    "id": "microformats__mf2py-206",
+    "source": "test-00001-of-00002.parquet",
+    "row": 945,
+    "target": "normalize_datetime",
+    "path": "mf2py/datetime_helpers.py",
+    "unit": [
+      21,
+      62
+    ],
+    "interface": "dtstr",
+    "files": {
+      "mf2py/datetime_helpers.py": "6547953bc04f38bc2dbd4a2a2051745d576acc860566a55bbfb63d9fd1303322",
+      "mf2py/parse_property.py": "4284d6928324254f6c0bbbfa28318c530bc769a9909b427e453d98bae1ef10ed"
+    },
+    "evidence": {
+      "D": {
+        "path": "mf2py/datetime_helpers.py",
+        "lines": [
+          22,
+          26
+        ],
+        "sha256": "9e70f01c0fb876a1a755b7509d67b89fcc812406e3b2f6e2f4f50b99dbc5bd81"
+      },
+      "C": {
+        "path": "mf2py/parse_property.py",
+        "lines": [
+          86,
+          89
+        ],
+        "sha256": "d5e7a54af2a0fce4f6f115bd637ef9f94d0d02a54f281aeb3d1dd22cfaa7ae74"
+      }
+    }
+  },
+  "striprtf": {
+    "repo": "joshy/striprtf",
+    "base": "e68ead6986a4312648e6126a1263167bf371b5d6",
+    "id": "joshy__striprtf-54",
+    "source": "test-00000-of-00002.parquet",
+    "row": 10048,
+    "target": "rtf_to_text",
+    "path": "striprtf/striprtf.py",
+    "unit": [
+      98,
+      193
+    ],
+    "interface": "text; defaults for encoding and errors",
+    "files": {
+      "striprtf/striprtf.py": "73bb4821957e7120fc887ae8bc1d550e41f944a846f4be615f4f50953923e0b3",
+      "README.md": "c48eba20071f1d85394bb285dfc8372ba4750385b4d12918ec292863aba66d4d",
+      "tests/test_from_strings.py": "6151dcc974b0cd908ebbe4b11d276c5f064dac01974e215416da655518bdbfe0"
+    },
+    "evidence": {
+      "D": {
+        "path": "striprtf/striprtf.py",
+        "lines": [
+          99,
+          116
+        ],
+        "sha256": "297b5579504328aac5115c12dc0f5fb568e98cbf9996cf690b8c46e4e99af96c"
+      },
+      "M": {
+        "path": "README.md",
+        "lines": [
+          11,
+          15
+        ],
+        "sha256": "4bb37b678162ef3f6d949fa6b4722d930722f7aabe123eca738b9ad001b34acc"
+      },
+      "T": {
+        "path": "tests/test_from_strings.py",
+        "lines": [
+          7,
+          14
+        ],
+        "sha256": "a3cb1439299787bff5aa7c8a3bdad4b1cee2fb8d4d79cf412b88145b73ca770a"
+      }
+    }
+  },
+  "numbers-2-rus": {
+    "repo": "terean-dspd/numbers-2-rus",
+    "base": "a6ee2b20be1c34b3b306591e2fa6e1fb68771326",
+    "id": "terean-dspd__numbers-2-rus-3",
+    "source": "test-00001-of-00002.parquet",
+    "row": 8516,
+    "target": "converter",
+    "path": "num2rus/main.py",
+    "unit": [
+      149,
+      167
+    ],
+    "interface": "number, zero_on",
+    "files": {
+      "num2rus/main.py": "ce44a1218fc56bc5b4cd9150995ba8f9249395d168daaffcc2f48e4073bc1229",
+      "README.md": "9659b96a62c24647b1199034865e257c326248b3f0d539aef19c1528becdddd4",
+      "num2rus/tests.py": "18bce2725731e5d6366df68bfb6d60e013ec40e8f5783cd7be99c1ac50a949e6"
+    },
+    "evidence": {
+      "M": {
+        "path": "README.md",
+        "lines": [
+          18,
+          21
+        ],
+        "sha256": "e26611814680eede1571b295acb76d78348c142d1df778841aa9b545f96443cd"
+      },
+      "T": {
+        "path": "num2rus/tests.py",
+        "lines": [
+          10,
+          24
+        ],
+        "sha256": "7906ced98275afd4dfe8ae4670b6083a8fbc449af0ee399a5aff3f7b48229334"
+      },
+      "C": {
+        "path": "num2rus/main.py",
+        "lines": [
+          171,
+          172
+        ],
+        "sha256": "6a95d044daba7689f1ffb457e588f0ff7e6e27c7fb0660007eb7ad951874d3da"
+      }
+    }
+  },
+  "cyrillic-transliteration": {
+    "repo": "opendatakosovo/cyrillic-transliteration",
+    "base": "308ec9fba59f96c5eb8cf74371db8a3c0a3a78d8",
+    "id": "opendatakosovo__cyrillic-transliteration-28",
+    "source": "test-00001-of-00002.parquet",
+    "row": 2693,
+    "target": "to_cyrillic",
+    "path": "cyrtranslit/__init__.py",
+    "unit": [
+      62,
+      156
+    ],
+    "interface": "string_to_transliterate, lang_code",
+    "files": {
+      "cyrtranslit/__init__.py": "250576d305d3f24cb65f9a672c43d02b864a7b9e3d55b8277ac7a19cd78636f7",
+      "README.md": "3b169e25c1b3fb88c62f1eed8186bba7f9f56b7c8320a294eab87dc8353a5d1d",
+      "tests.py": "fea6193a21f71038e41dc91ab5b175db8dd4494b48b306af71cba56171033ff3"
+    },
+    "evidence": {
+      "D": {
+        "path": "cyrtranslit/__init__.py",
+        "lines": [
+          63,
+          67
+        ],
+        "sha256": "07883b077466580babf53068951378487f4087d1a67ac518f2629614afe91af6"
+      },
+      "M": {
+        "path": "README.md",
+        "lines": [
+          31,
+          35
+        ],
+        "sha256": "3cabb29d911bc938fbbe16f2beac73603599d6cc89ef09aaff34f5f7fb95eeb6"
+      },
+      "T": {
+        "path": "tests.py",
+        "lines": [
+          95,
+          109
+        ],
+        "sha256": "d98cd5d299f6cfb8863314d4e501d2b27cd35c1ee8fb11991a16933c72998a86"
+      }
+    }
+  }
+}

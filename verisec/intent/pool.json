@@ -1,0 +1,570 @@
+{
+  "dataset": "nebius/SWE-rebench",
+  "revision": "89cdfbab4ab1bd8f5a658bb212d1b63624f4f881",
+  "shards": {
+    "test-00000-of-00002.parquet": "39d4791f12cf5ee2a2e56d47eeef559642a800534ff053e1ae3acab0a0c87067",
+    "test-00001-of-00002.parquet": "c50af8bffbfe70fc3a89b2e47825f299bc04c1058318fe2263b7e4857f8193d7"
+  },
+  "seed": 617433,
+  "prior": [
+    "0115110fc7da381dfa39378ee8d8876126327fddf0b8a68cc78825ba8bb09b6b",
+    "0134098588d6c19c629bfa2c59ed746b75f8972bb9ca6ba7c8f1ec06f18a923f",
+    "02e5df16e7991aa6605112d08d8366181b366fc63a23b0bf34c6dc025f00b475",
+    "03dc642a62b9fabc06567eb4d6b996c00d8f3dc1741c92133b50097443b297c8",
+    "044d24b7b09f80099d1fdbe94e817adb662c80bad7ceccda13b57471c6b239ed",
+    "075ef620771848cc9e88cef32015629e28d181baae522187dbe0ebc2892bfba7",
+    "0f3dc4382ef37daea7413c22678e00ba8b712eae34c8fe6a41c835e3585b5d1e",
+    "12765295db4f1e7911ddb4f051191091a0432570270e1fca2076e718e61ddae0",
+    "1288c903ad75bd791c3a5d81a7dbbb1e4cbe75114d142d8bc9abfc0201c9b0e5",
+    "1b9d62846007eebcf19493761a385d3ad086990d52da0b8875039afc524e4ea5",
+    "1c506a0b0bc2b980d5613d3e1e8b43270850e37b4a9e91d73aaa48d7d14cefd0",
+    "1c7bf3708d5844a6fe448d8c09f8328e7100eb21f13613949239b80d002e0667",
+    "1e4cf2e7e4355ca79e16730d06c6cb34d79367f056d47060646e9aa5c0f51774",
+    "20e2f64f87c556c0a36485359ab5ae78352ca6caf56edb719f1b70d0c9cf2634",
+    "21dbf5d79df0186246745f56ccde08b01ef13e8ad18ebab1de85610278a31427",
+    "253835c5c1cfa07888025ec87a3c97e717f7bf0defd6bfca7a0a5907bd48e8c0",
+    "259a3ba8291916a90263f1fe7990b77d76fe0d411ed759dca7728623f2dc4f5e",
+    "2708d6a00fee7481b36e0158c55f76df3e620f80966786668e0c15c6d1e3cd96",
+    "2adef35cbce81a00f0af6697ba1f1078a7fd5598152c470f371eab5aaa446aa5",
+    "2b72317145e312ab705f056180c93d7e3c0021c69c2b5b9540bd9f597708ad1b",
+    "2cde8d18812e77ae6c37f92a9b86f1414cf1616d37809947481eec5d8ab92951",
+    "2f6aee0ecbf53b6b3760ba0a15c5cbc47898bdcdab1db521a63ad99a7bca3d98",
+    "3ab675f2b94ec6889fc354439d5f31c7278f7a7ef414645c774017e1bdac24dc",
+    "3badc5f5025e3296346a2b8a3fcbf0bb2158744298c33e6021bf7d9da58a4ec3",
+    "3c424ff7cf6f428675241fa35b15c8509c49f3db834d97a0b3b8f6b42d9305ff",
+    "3cb641be3ef80cde7d4d9b9d5f95307f840d7c4d78277f6c80a9026495d0240a",
+    "42d58222b328681b9923634991312932089876a0242f78cf488157aa24969c1a",
+    "437d89a4d5264ed82cd8103d3846a62d63dd0c65f7a4886f66bcbdaa538ba463",
+    "4778c90f03230b592d79489fa7be68348b203808be146f7fd606cbc5eafc1bea",
+    "49d4843163a72a458423d1f1b5dd9ee20224d350c1f30e3882783feae8ba2e8b",
+    "4bc2d054a0a1c90c98f3a17475ae80af0cf891c6c5b43134550966cd381332c2",
+    "4e9081d56d0de631698d4659ff65620d241aa64819d28653df815fecd12ea3d3",
+    "50da8d0605debb2aecf26dee77fea24abb415588633de19c21055aa20eb2a351",
+    "544e87ea5890cf3867c19303b7e7f20571ffe4004b589d15a0a409ac1d16db1e",
+    "55583dd7b12bdb391e6e645f22234a44f48a32f0a7a4adef282170086642ead5",
+    "563517f153ef67ff263bbc55714cdfcfde491d112a1021174265c61ee26e11fb",
+    "56d8911203122041ff8b0affcc295d20d5a96d2b4f8a51525e7ba4d4a8d3edcf",
+    "59a2136d426cdb1d815a848291743f249ee3c281eb06a17da31cc25660b6da0e",
+    "59f7ecc0a5f3361bf4db595964d614690d444d14420e617dcc618c54b8038035",
+    "5ae912222118d1eca58718414bb69596dd5c970bd84536a26b51af81e80f7d43",
+    "5b322e2cad141bd19f4d456bdb70d2ddae2f1015e8edae62c5848bc4943e3547",
+    "5b6a071c4edc258256c395f31b81fec6a78cd533f63642945e882cbc2f5eac40",
+    "5f2833745a2f2b3cfdee0fb0664e368aaf35fe91b82c94b381c4d5f1f8190d7d",
+    "5f40adcebbde4df07cbe0c8c995d6a8a2b538edb838313103acedd7ac6e68b32",
+    "61e113f7211a503f4d4e4b3d74534dd61318049c0807d07a792a0db8a19fc454",
+    "63e6ce93e1bcb5122b1419a229bb3f90726664ad1a6cc74433bb2bbf2b018135",
+    "66e11022d98ccacefb7fd99f9eedc2e877da472ad46bad0f331ead6786f76a32",
+    "6795b87b0ddfdda5275e0fd41b16fc9cd4c1313dbdf41a70eb6b1fa38ce98b48",
+    "685734491b416f51f35ede1ae6565cbd1d60a0b14740da818527510e262f0e25",
+    "6aee0e678a168eeae8df707e083a158fc23515bdd52eed77ec65b669baa82917",
+    "724abb011d42013ae5dfdf76ae6b1c8c78c87101e8ac30f66c6addf8059d51ea",
+    "72fc1c68b039c383b813199a5f336d8c0efbef39d05a4900aac3ce626f7374d9",
+    "741279c576542b58ec6e87e7eab76381d2c29a650dea59f3fce42d10cf1e45f9",
+    "746f76ead96ca3918efd851fb7299ee617999c0c6baedf9584747cb2b01bc68f",
+    "748fdf4ee317a13eb818dcd5dd93375df5c46ac9ce28f8ac3a48b6de8d96ca8f",
+    "767dec0f01f01c36aa9d6ff4d9453638a1656bbc92602c8e7338824fbf3d3214",
+    "76d1b5e940f2f4cc7eeb3a4333cfeee334095f13dc328f4820dc1fe6b201c4ed",
+    "77e512f79658013a215bafc1d6e7b480261c16722879137c53524e3ecebb93c8",
+    "7aa7092c1bbce1037d9146b0015923fe267886b72e6bbf29b6a5f60dce499d95",
+    "7d6095663c664530bbc494d24ee2e4a74a479a893c202ef628d8c029611f4095",
+    "7f930ee0859e399356040403c2f097b1439b83b5e33279e4e4460bf7a307bd31",
+    "8020fbd2a9cbef04363f11839e8cbe6c75907cd3052623f7f18dd06c58eb984b",
+    "80a36a451da12f2e5d75cfff2d0fbaea5b2374d760dfbfd90dbe50665daf9c46",
+    "82b88a429fdd7b7c1894f8e9514627014c9cc791dc66336bffe938a54149b52f",
+    "838fabbc0a67127e54ffef64ec6ebf8de5b31f3a582c053ebd7eacf4f0977337",
+    "851ad639d0323c934d08e0137e9f49c9def0c082d685e2e3c82ae5e11800aac5",
+    "8a46fd6fc3d79d419361a7043d0365b6dfeb6b92da9e376450898ff88d9cea00",
+    "8dfceed1cea6517bc9435c839b61652bc8f8758e0ca1f763386ae6a03cdd2aff",
+    "8e7e3b7ba0b890bb6c0158b2416fc0aed8b92d1c58980dfde55c5514b2d3d1f4",
+    "8ef40be5b8f24b28f247c27cce41b7c8a19e9f2eb3e3f29b3116635d70e328ef",
+    "8fad0789ce48d58c92b75e66e34c8c10cd09c26bcd74db18afad1427bade8b14",
+    "93050fe9b71d094d43acf17e359ccfa65d2509bf3922045739a0d9f28d4dfc72",
+    "964d584b85430a3ed81bcb8a0aaeaa7398324063a4f18845363b759dfc983bc0",
+    "9707dae60340b75f9b4a2e9decc79e1c0617e61cc67ac7030dccbb298c60cdd7",
+    "9c25dcf371bfe7cf51cf3232153c5248132adbf5f14e908a8d224a3231f775b7",
+    "9d9c9ab65dadccf76f6bb760bede499a7952311c445730ec3b42f8758bbf5f45",
+    "9ed5ce7a93c8e373fe7458c9cd68acf8778e202b1f0b6974719c21bf540dfd2d",
+    "a4bc153d623f19f43c3d5a8ee54fbfbaad9473f2d93aa9ac823a027d3416ab6a",
+    "a4c3ef737782061ed5da33423e10598d0685ae0d22bce65278a286af633fd445",
+    "a6e9ec11c557bfcde4c663c5b1f2a311148ae3d0c5ebd86191fdf8db11f0eebb",
+    "a7937b64b8caa58f03721bb6bacf5c78cb235febe0e70b1b84cd99541461a08e",
+    "a956fa824facd838f4fb991013fe70383562484058e4a41d4303dda282f0dd73",
+    "ab5b62081b1d305e78d0daadb2cd23470b3faeb65af7370627798b7219ea2061",
+    "b0487a1e16081a6ae2474455558300562e133ec7310db8d389b744c6008d4f5e",
+    "b5f90a96e680140d51e2ba945461716e44cc385940aee21f66020e66193647b7",
+    "bbc6ec66b42ee05127739ab395d2ef7ef3ccec637700eb70646598f463edf93a",
+    "be53e0e45c1ac9012aaa20e1a9cd54dfae64b1af3ddbac1d8829a6728981183b",
+    "bf0a902215950f951e1fd6cf23398f0de79d27b779637c5e29f24c8b930e6300",
+    "bf545fd4b4f8d3752403f9b3e9972dd9df8e6c64dd48d982c51141edeca909f9",
+    "c119c974bb732e3e246c0b4c3befed92766c7ea884d7c7c0b5ba9bb2af91ab02",
+    "c8ed0c702d1793ea3b64ae4c857fc86e60f10ee845df2286612b852f574542ba",
+    "ca8c522af0a0dfc10c8747ed205c4a650df4ccb350adbd450bbce753f6385c51",
+    "cf0b0bb15bba09ad1797b782a7aa4e3efd704a5b3beb26127a5586f5eaa5ab2e",
+    "d1b7028c414f18604fa07e28d3b46c4e9069af4640b6cd8c8e92881fbb016c40",
+    "d3b6d1162595dba503ae7d3cf7208d30b08ebd3a42a933248e3a6787d3f5e497",
+    "d3b8e75462db0b0d614ab01fbcc50eeccc4c3b1154bdfe0d7c4c221b1e497431",
+    "d3bae26f7e5b049655c0fdd8dd5d6360ce5c6347c2ecf79a16a83a0f9505c7a4",
+    "d3e5fa095b50d759df50634b61685e9b1e1abd72742d3b5bd3eed84d19124d30",
+    "d4c68db1690ed31f4fd70e6f42c528794c4f75f28c4dae006c2d912601e7a23f",
+    "d56a81462d0c0f249858d0237ed356e90a439ce261e6ab92d6128ab93716c5e4",
+    "d7c27e9af6f4e7dc1aed7e572113e232623402f68575bd83f7e9df232c6252af",
+    "db156ea2738f4f4ff5b602432f6137cd23e2384c14f708371884d94a7f837268",
+    "dc9b527c3fe09ee662f95eb0ccd1bd60382338cd05d6abff8c3dcb22d07787ce",
+    "dcbb4c34bbc7c46f93dc877e4a15143523daba0a5194fc182d2d1204d8cf8d6d",
+    "dce7cce055566bed799f788cd0048e209a27a473c0f48b956fa1f1780e80d2c1",
+    "dfc8ed34589ef8f023eb42b8615961316146b8c457a409534066491d1e559020",
+    "e23ce146f7285d84c5ce5f7181c3092df9e1ca14adb0986aa7269cb14c70f250",
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "ebb0e16545c911bd31ec33ace57dedf84c04e673d2dc28c0290868e4adf4db77",
+    "ec72420df5dfbdce4111f715c96338df3b7cb75f58e478d2449c9720e560de8c",
+    "efb5773d2405ab24b67b4ff0102cf7d18ea92f55a926a610a93cd4234f4ea284",
+    "efdcd0a9cd92de4e1bb87644000b8710fd4c028d5cbc8792aee64e995d685b2d",
+    "f3f19d6970c85e2bc582a4b1a3dfb19f1430908ca1678b809c1c985bda5ba68d",
+    "f4f558888496e5c4c1b06a3e5c4bc62a2b458ea1a511126895d9f09191f4a1e1",
+    "f8eacd228a720df42c147baf72f26c07aba0c6acbe8843126e34cde7a5a23971",
+    "fbe27792608dec9aed12d14131e6b0ad89eca29329a27a3bc7279fda019b8392",
+    "ff526286e039c3da639da43007d2b6581b1e7c703bfddf79a6240086500e2f81"
+  ],
+  "reviewed_interfaces": [
+    {
+      "id": "RockefellerArchiveCenter__rac_aspace-60",
+      "target": "format_container",
+      "sample": false
+    },
+    {
+      "id": "RockefellerArchiveCenter__rac_aspace-60",
+      "target": "format_resource_id",
+      "sample": false
+    },
+    {
+      "id": "RockefellerArchiveCenter__rac_aspace-60",
+      "target": "get_note_text",
+      "sample": false
+    },
+    {
+      "id": "RockefellerArchiveCenter__rac_aspace-60",
+      "target": "text_in_note",
+      "sample": false
+    },
+    {
+      "id": "akaihola__darker-300",
+      "target": "opcodes_to_edit_linenums",
+      "sample": true
+    },
+    {
+      "id": "allo-media__text2num-107",
+      "target": "alpha2digit",
+      "sample": false
+    },
+    {
+      "id": "amjith__fuzzyfinder-19",
+      "target": "fuzzyfinder",
+      "sample": true
+    },
+    {
+      "id": "asottile__setup-cfg-fmt-51",
+      "target": "_ver_type",
+      "sample": false
+    },
+    {
+      "id": "cdown__srt-53",
+      "target": "srt_timestamp_to_timedelta",
+      "sample": true
+    },
+    {
+      "id": "cf-natali__ntplib-22",
+      "target": "system_to_ntp_time",
+      "sample": false
+    },
+    {
+      "id": "clld__clldutils-27",
+      "target": "badge",
+      "sample": false
+    },
+    {
+      "id": "debrief__pepys-import-347",
+      "target": "convert_absolute_angle",
+      "sample": false
+    },
+    {
+      "id": "discos__simulators-103",
+      "target": "real_to_binary",
+      "sample": false
+    },
+    {
+      "id": "discos__simulators-61",
+      "target": "int_to_twos",
+      "sample": false
+    },
+    {
+      "id": "discos__srt-single-dish-tools-268",
+      "target": "product_path_from_file_name",
+      "sample": false
+    },
+    {
+      "id": "eight04__vpip-33",
+      "target": "is_compatible",
+      "sample": true
+    },
+    {
+      "id": "falconry__falcon-494",
+      "target": "http_date_to_dt",
+      "sample": false
+    },
+    {
+      "id": "falconry__falcon-820",
+      "target": "to_query_str",
+      "sample": true
+    },
+    {
+      "id": "glue-viz__glue-2214",
+      "target": "unique",
+      "sample": false
+    },
+    {
+      "id": "hugovk__pypistats-41",
+      "target": "_month",
+      "sample": true
+    },
+    {
+      "id": "janehmueller__python-json-config-41",
+      "target": "is_timedelta",
+      "sample": false
+    },
+    {
+      "id": "jonathanj__eliottree-40",
+      "target": "_format_value",
+      "sample": true
+    },
+    {
+      "id": "jonathanj__eliottree-68",
+      "target": "_default_value_formatter",
+      "sample": false
+    },
+    {
+      "id": "jonathanj__eliottree-86",
+      "target": "_default_value_formatter",
+      "sample": false
+    },
+    {
+      "id": "jonathanj__eliottree-86",
+      "target": "timestamp",
+      "sample": false
+    },
+    {
+      "id": "joshy__striprtf-54",
+      "target": "rtf_to_text",
+      "sample": true
+    },
+    {
+      "id": "kedro-org__kedro-2378",
+      "target": "_split_params",
+      "sample": false
+    },
+    {
+      "id": "mantidproject__mslice-848",
+      "target": "color_to_name",
+      "sample": false
+    },
+    {
+      "id": "mantidproject__mslice-848",
+      "target": "name_to_color",
+      "sample": false
+    },
+    {
+      "id": "peterbe__premailer-138",
+      "target": "csstext_to_pairs",
+      "sample": false
+    },
+    {
+      "id": "phanrahan__magma-1018",
+      "target": "clog2",
+      "sample": false
+    },
+    {
+      "id": "phanrahan__magma-1018",
+      "target": "clog2safe",
+      "sample": false
+    },
+    {
+      "id": "phanrahan__magma-1018",
+      "target": "int2seq",
+      "sample": true
+    },
+    {
+      "id": "phanrahan__magma-1018",
+      "target": "seq2int",
+      "sample": false
+    },
+    {
+      "id": "python-babel__babel-1015",
+      "target": "parse_keywords",
+      "sample": false
+    },
+    {
+      "id": "python-babel__babel-1132",
+      "target": "match_skeleton",
+      "sample": false
+    },
+    {
+      "id": "python-babel__babel-1132",
+      "target": "parse_date",
+      "sample": false
+    },
+    {
+      "id": "python-babel__babel-1132",
+      "target": "parse_time",
+      "sample": true
+    },
+    {
+      "id": "python-babel__babel-1163",
+      "target": "format_timedelta",
+      "sample": false
+    },
+    {
+      "id": "python-babel__babel-834",
+      "target": "parse_date",
+      "sample": false
+    },
+    {
+      "id": "python-babel__babel-834",
+      "target": "parse_time",
+      "sample": false
+    },
+    {
+      "id": "python-babel__babel-932",
+      "target": "format_compact_decimal",
+      "sample": false
+    },
+    {
+      "id": "reanahub__reana-client-701",
+      "target": "get_workflow_duration",
+      "sample": true
+    },
+    {
+      "id": "terean-dspd__numbers-2-rus-3",
+      "target": "converter",
+      "sample": true
+    },
+    {
+      "id": "wimglenn__advent-of-code-data-70",
+      "target": "numbers",
+      "sample": false
+    },
+    {
+      "id": "ASPP__pelita-619",
+      "target": "split_layout_str",
+      "sample": true
+    },
+    {
+      "id": "RockefellerArchiveCenter__rac_aspace-83",
+      "target": "format_resource_id",
+      "sample": true
+    },
+    {
+      "id": "dunossauro__splitty-22",
+      "target": "clear_list_strings",
+      "sample": false
+    },
+    {
+      "id": "falconry__falcon-494",
+      "target": "to_query_str",
+      "sample": false
+    },
+    {
+      "id": "glue-viz__glue-2214",
+      "target": "shape_to_string",
+      "sample": false
+    },
+    {
+      "id": "holoviz__holoviews-6290",
+      "target": "is_nan",
+      "sample": true
+    },
+    {
+      "id": "jupyter__nbgrader-1024",
+      "target": "parse_utc",
+      "sample": true
+    },
+    {
+      "id": "mantidproject__mslice-848",
+      "target": "pretty_name",
+      "sample": false
+    },
+    {
+      "id": "opendatakosovo__cyrillic-transliteration-28",
+      "target": "to_cyrillic",
+      "sample": true
+    },
+    {
+      "id": "rapidpro__rapidpro-python-38",
+      "target": "parse_iso8601",
+      "sample": false
+    },
+    {
+      "id": "stigok__ruterstop-65",
+      "target": "human_delta",
+      "sample": true
+    },
+    {
+      "id": "tingvarsson__telegram.ongabot-48",
+      "target": "get_upcoming_wednesday_date",
+      "sample": true
+    },
+    {
+      "id": "MontrealCorpusTools__Montreal-Forced-Aligner-624",
+      "target": "format_probability",
+      "sample": false
+    },
+    {
+      "id": "RockefellerArchiveCenter__rac_aspace-83",
+      "target": "strip_html_tags",
+      "sample": false
+    },
+    {
+      "id": "agrc__sweeper-51",
+      "target": "normalize_direction",
+      "sample": false
+    },
+    {
+      "id": "agrc__sweeper-51",
+      "target": "normalize_street_type",
+      "sample": false
+    },
+    {
+      "id": "airspeed-velocity__asv-733",
+      "target": "human_float",
+      "sample": true
+    },
+    {
+      "id": "astropy__photutils-1067",
+      "target": "_py2intround",
+      "sample": false
+    },
+    {
+      "id": "brightway-lca__brightway2-data-177",
+      "target": "keysplit",
+      "sample": false
+    },
+    {
+      "id": "datosgobar__pydatajson-126",
+      "target": "convert_iso_string_to_utc",
+      "sample": false
+    },
+    {
+      "id": "datosgobar__pydatajson-191",
+      "target": "parse_date_string",
+      "sample": false
+    },
+    {
+      "id": "discos__simulators-144",
+      "target": "day_percentage",
+      "sample": true
+    },
+    {
+      "id": "eight04__vpip-33",
+      "target": "detect_indent",
+      "sample": false
+    },
+    {
+      "id": "eventbrite__conformity-69",
+      "target": "strip_none",
+      "sample": true
+    },
+    {
+      "id": "frictionlessdata__frictionless-py-1106",
+      "target": "_wrap_text_to_colwidths",
+      "sample": true
+    },
+    {
+      "id": "frictionlessdata__frictionless-py-1166",
+      "target": "_wrap_text_to_colwidths",
+      "sample": false
+    },
+    {
+      "id": "globocom__m3u8-105",
+      "target": "string_to_lines",
+      "sample": false
+    },
+    {
+      "id": "globocom__m3u8-290",
+      "target": "string_to_lines",
+      "sample": false
+    },
+    {
+      "id": "iris-hep__func_adl-114",
+      "target": "_strip_comments",
+      "sample": true
+    },
+    {
+      "id": "pybamm-team__PyBaMM-1008",
+      "target": "split_long_string",
+      "sample": false
+    },
+    {
+      "id": "pybamm-team__PyBaMM-1055",
+      "target": "split_long_string",
+      "sample": false
+    },
+    {
+      "id": "python-babel__babel-932",
+      "target": "unquote_string",
+      "sample": false
+    },
+    {
+      "id": "pyvista__pyiges-33",
+      "target": "parse_float",
+      "sample": false
+    },
+    {
+      "id": "simonw__files-to-prompt-44",
+      "target": "add_line_numbers",
+      "sample": false
+    },
+    {
+      "id": "janehmueller__python-json-config-41",
+      "target": "to_timedelta",
+      "sample": true
+    },
+    {
+      "id": "janosh__pymatviz-120",
+      "target": "pretty_metric_label",
+      "sample": false
+    },
+    {
+      "id": "jonathanj__eliottree-40",
+      "target": "_truncate_value",
+      "sample": false
+    },
+    {
+      "id": "kivy__kivy-6798",
+      "target": "format_bytes_to_human",
+      "sample": false
+    },
+    {
+      "id": "kivy__kivy-6852",
+      "target": "format_bytes_to_human",
+      "sample": false
+    },
+    {
+      "id": "locustio__locust-1088",
+      "target": "calculate_response_time_percentile",
+      "sample": true
+    },
+    {
+      "id": "microformats__mf2py-206",
+      "target": "normalize_datetime",
+      "sample": true
+    },
+    {
+      "id": "numba__numba-5213",
+      "target": "unicode_strip_left_bound",
+      "sample": false
+    },
+    {
+      "id": "numba__numba-5213",
+      "target": "unicode_strip_right_bound",
+      "sample": false
+    }
+  ]
+}
