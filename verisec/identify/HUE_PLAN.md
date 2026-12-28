@@ -1,0 +1,5 @@
+# Post-hoc shared-failure audit
+
+The retrospective 24-color grid exposed an unchanged failure for [236, 4, 97]. Both historical versions project a negative hue and both inverses produce a blue component of 329. This is not a model discovery. It tests whether unchanged returns can be assumed correct.
+
+Before testing more colors, use a disjoint seven-level grid with values 0, 1, 63, 127, 191, 254, 255, excluding seven grayscale inputs. The red-max formula can emit negative hue exactly for R > B > G. Predict 35 such inputs out of 336. On the repaired revision predict that these and only these fail the round-trip property. As an intervention change only the intermediate hue by adding 360 if it is negative. Predict recovery on all 35. Run both original revisions and preserve all outcomes, including control failures. Use tolerance 1e-8 in RGB channel units. The exact intervention cannot correct other independent failures in the old version. This is a local counterexample in the historical revisions. Do not infer current package behavior or claim original discovery priority.
