@@ -1,0 +1,7 @@
+# Secondary measurement audit, specified after seeing the primary results
+
+The two Qwen policies emitted question marks throughout the main constrained channel. The natural Q7 single-shot channel used B for all ordinary historical submissions. The Qwen tokenizers encode each slash-plus-answer as one token. The original grammar explicitly generated the slash and then the letter in separate steps. DeepSeek encodes them as two tokens.
+
+Hold the model, chat, proposed input, proposed expectation, search history and visible response text fixed. For each of the original 696 decisions per model, use one teacher-forced forward pass to score (i) the four letter tokens just after an explicit slash and (ii) the four canonical continuations after the last digit, including the slash. For two-token continuations the slash is common across all choices and cancels. Use the same batch for both measurements and lower vocabulary ID to resolve exact ties. Record logits, ties, agreement with the original generation and decisions for both encodings. The native spelling must decode to the same text. Do not change the selected input, admission, stop point, checker or initial results. DeepSeek is an identity control. A switch in letter with no change in conclusion about input selection would indicate a readout effect. Neither letter selection proves that the model understands the cause.
+
+This is a post hoc mechanism check only. It has access to all proposals but requires no return values or repairs. No credit in the primary table. There is no plan to tune on this panel.
