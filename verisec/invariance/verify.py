@@ -104,6 +104,8 @@ if __name__=="__main__":
         for model in MODELS:
             logs(model,qs)
         if "--forecasts" not in sys.argv:
+            from recheck import audit
             check("release")
             require(read("results.json")==compute(),"analysis drift")
+            require(read("numerics.json")=={m:audit(m) for m in MODELS},"unbatched audit")
             print("Results, identity controls and paired reassignment checks passed.")

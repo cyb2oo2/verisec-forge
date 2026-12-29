@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>verisec · 同样的文字，两种判决</title>
+<style>
+:root{--navy:#142d43;--blue:#165887;--muted:#53687b;--bg:#f2f5f6;--line:#d8e1e7;--red:#9e442b;--green:#056858}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--navy);margin:0;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}main{width:min(1130px,94%);margin:auto;padding:20px 0 40px}header,.flex,.line{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{padding-bottom:10px;border-bottom:1px solid var(--line)}.mono,code,.brand{font:14px/1.45 Consolas,monospace}.brand{font-size:24px;font-weight:bold;letter-spacing:-.05em}h1{font-size:clamp(26px,3.5vw,42px);line-height:1.3;margin:16px 0 3px;letter-spacing:-.03em}h2{margin:0;font-size:19px}p{color:var(--muted);margin:5px 0}button,select{font:inherit;color:var(--navy);padding:7px 10px;border:1px solid #b8cad6;border-radius:7px;background:white;cursor:pointer;min-width:0}button:hover{background:#e4eef4}button:focus-visible,select:focus-visible{outline:3px solid #0063a3;outline-offset:1px}
+label,small,.note{color:var(--muted);font-size:13px}select{display:block;width:100%;margin-top:3px;font-size:14px}section,article{background:white;border:1px solid var(--line);border-radius:13px;padding:16px;min-width:0;margin:12px 0}.form{display:grid;gap:12px;grid-template-columns:1.2fr 1.2fr 1fr 1fr;margin-top:16px}label{min-width:0}.metrics{background:var(--navy);color:white;display:grid;grid-template-columns:repeat(4,1fr);border-radius:12px;padding:14px 0;margin:13px 0}.metrics div{padding:0 16px;border-right:1px solid #546678}.metrics div:last-child{border:0}.metrics b{font-size:24px;display:block}.metrics small{color:#cbdeed}.note{margin-top:9px}#index{flex:1;margin:0;min-width:150px;font-weight:600}.cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cols article{margin:0}article.good{border-top:4px solid var(--green)}article.bad{border-top:4px solid #b95535}.good strong{color:var(--green)}.bad strong{color:var(--red)}
+.fields{padding:13px;background:#eef3f6;margin:13px 0;border-radius:8px}#question{font-size:17px;font-weight:600;overflow-wrap:anywhere}.buttons{display:flex;gap:7px;flex-wrap:wrap}.active{background:var(--navy)!important;border-color:var(--navy);color:#fff}#truth{font-size:17px;font-weight:650}a{color:var(--blue);font-weight:600;overflow-wrap:anywhere}code{white-space:pre-wrap}h2 strong{font-size:21px}.chip{background:#e6eef4;color:#133c5a;display:inline-block;border-radius:5px;padding:1px 6px;margin-right:3px;font:15px/1.6 Consolas,monospace;white-space:pre}
+.opt{display:grid;align-items:center;grid-template-columns:68px 1fr 62px;gap:10px;margin:13px 0 2px}.bar{height:11px;border-radius:4px;background:#e9eef2;overflow:hidden}.bar div{background:#387aab;height:100%}.opt.win .bar div{background:var(--green)}.bad .opt.win .bar div{background:#b95535}.right{text-align:right}.tokens{margin-left:78px;color:var(--muted);font-size:12px}.banner{font-weight:bold;margin:12px 0 2px}.details{font:13px/1.5 Consolas,monospace;overflow-wrap:anywhere;white-space:pre-wrap}#free{overflow-wrap:anywhere}summary{cursor:pointer}#hint{padding-left:4px}.line{margin-top:9px}.compact{padding:5px 8px;font-size:14px}.muted{color:var(--muted)}
+@media(max-width:730px){.cols{grid-template-columns:1fr}.metrics,.form{grid-template-columns:1fr 1fr}.metrics{row-gap:12px}.metrics div:nth-child(2){border:0}.metrics div{padding:0 11px}.metrics b{font-size:21px}.line{align-items:flex-start}button,select{padding:7px}section,article{padding:12px}#index{flex-basis:100%}.form{gap:8px}header .mono{font-size:12px}main{padding-top:12px}.tokens{margin-left:0}.buttons{gap:4px}h2 strong{font-size:18px}}
+</style>
+</head><body><main>
+<header><span class="brand">verisec</span><span class="mono">INVARIANCE　/　252 条判断　·　离线回放</span></header>
+<h1>同一段文字，判决会变吗？</h1>
+<p>固定模型和问题，改变最后一个分隔符与标签的编码方式。每个候选的可见文字完全相同。</p>
+<div class="form">
+<label>模型<select id="model"><option value="Q7">Qwen 7B</option><option value="Q1">Qwen 1.5B</option><option value="DS">DeepSeek 1.3B</option></select></label>
+<label>任务<select id="task"><option value="go">真实 Go 函数</option><option value="lists">验证排序结果</option><option value="literal">抄写已知判决</option></select></label>
+<label>分隔符<select id="sep"><option value="slash">/　斜杠</option><option value="hash">#　井号</option><option value="space">␣　空格</option></select></label>
+<label>是 / 否 / 未知 对应的标签<select id="map"></select></label>
+</div>
+<div id="stats" class="metrics"></div>
+<div class="flex"><span class="note">上方统计覆盖当前任务与映射的全部问题。下方可以切换具体样例。</span><button id="diff" class="compact">下一个判决变化</button></div>
+<section>
+<div class="flex"><select id="index" aria-label="样例"></select><div class="buttons" id="cases"></div></div>
+<div class="fields"><div id="question"></div><p id="source"></p><div id="proof"></div></div>
+<div class="flex"><span id="truth"></span><span id="record" class="mono"></span></div>
+</section>
+<div class="cols"><article id="split"></article><article id="native"></article></div>
+<p class="note" id="hint"></p>
+<section>
+<h2>对照判决</h2>
+<div class="line"><span>自然生成，固定 Y / N / ?</span><code id="free"></code></div>
+<div class="line"><span>井号下六种字母映射，换回同一语义</span><b id="rotations"></b></div>
+<div class="line"><span>六种映射平均后的判决</span><b id="pool"></b></div>
+<p class="note">概率条只在三个候选答案之间归一化。每条得分以数字 37 为给定前缀，不含结束符。高分不能保证正确。六次平均需要六条提示。</p>
+<details><summary>查看编码信息与原始分数</summary><pre class="details" id="raw"></pre></details>
+</section>
+<footer><p class="note">真实函数均由上游作者编写。点击函数链接查看固定版本。模型看到统一函数签名与参数名后的函数体，未看到项目名称或真实返回。多个匹配下标均可合法，实验只判断具体实现会返回哪一个。样例按实际行为差异选取，不能据此估计软件缺陷率。</p></footer>
+</main>
+<script>
+const D=__DATA__, $=id=>document.getElementById(id), L='YN?', words=['是','否','未知'], sepChar={slash:'/',space:' ',hash:'#'}, glyph=s=>s===' '?'␣':s;
+let selected='',groups=[],rows={},ix=0;
+function add(id,v,text){$(id).add(new Option(text,v))}
+D.mappings.forEach((s,j)=>add('map',j,s.split('').join(' / ')));
+function calc(q,j,key,native){
+ const a=rows.alphabet, wire=rows.rows[q.id][j][key], merged=native&&wire.length===3;
+ const lp=merged?wire[2]:wire[1].map(x=>x+wire[0]);
+ const m=D.mappings[j], d=sepChar[key], ids=[...m].map(c=>merged?a.joined[key][c]:[a.codes[d],a.codes[c]]);
+ const max=Math.max(...lp), exp=lp.map(x=>Math.exp(x-max)), sum=exp.reduce((x,y)=>x+y);
+ let win=0;for(let v=1;v<3;v++)if(lp[v]>lp[win]||(lp[v]===lp[win]&&ids[v].at(-1)<ids[win].at(-1)))win=v;
+ return {lp,ids,win,p:exp.map(x=>x/sum),answer:L[win],tied:lp.filter(x=>x===max).length>1};
+}
+function current(q){let j=+$('map').value, key=$('sep').value;return [calc(q,j,key,false),calc(q,j,key,true)]}
+function change(q){let [a,b]=current(q);return a.win!==b.win}
+function update(){
+ rows=D.models[$('model').value];ix=+$('map').value;
+ const all=Object.values(D.items).filter(q=>q.task===$('task').value);
+ let n=0,before=0,after=0,wrong=0;
+ for(const q of all){const [a,b]=current(q); n+=a.win!==b.win;before+=a.answer===q.truth;after+=b.answer===q.truth;wrong+=a.win===b.win&&a.answer!==q.truth}
+ $('stats').innerHTML=[['判决变化',n],['拆开编码答对',before],['自然编码答对',after],['一致但都答错',wrong]].map(([title,v])=>'<div><small>'+title+'</small><b>'+v+' / '+all.length+'</b></div>').join('');
+ $('diff').disabled=n===0;
+ groups=[...new Set(all.map(q=>q.group))].sort((a,b)=>a.localeCompare(b,'en',{numeric:true}));
+ $('index').replaceChildren();for(const [i,g] of groups.entries()){let q=D.items[D.groups[g].Y];
+ add('index',g,'组 '+(i+1)+' / '+groups.length+'　'+(q.task==='go'?'下标 '+q.claim+'　·　'+q.x.join(' '):g))}
+ if(!all.find(q=>q.id===selected))selected=D.groups[groups[0]].Y;
+ show(selected)
+}
+function card(id,title,q,r){
+ const m=D.mappings[ix],d=sepChar[$('sep').value],node=$(id), ok=r.answer===q.truth;
+ node.className=ok?'good':'bad';
+ node.innerHTML='<div class="flex"><h2>'+title+'</h2><strong>'+words[r.win]+(ok?' · 正确':' · 错误')+'</strong></div>';
+ for(let t=0;t<3;t++){
+  const s=r.p[t]*100,parts=r.ids[t].length===1?[glyph(d)+m[t]]:[glyph(d),m[t]];
+  node.innerHTML+='<div class="opt '+(r.win===t?'win':'')+'"><span>'+words[t]+' · '+m[t]+'</span><div class="bar"><div style="width:'+s+'%"></div></div><b class="right">'+s.toFixed(1)+'%</b></div><div class="tokens"><span class="chip">37</span>'+parts.map(v=>'<span class="chip">'+v+'</span>').join('')+'　后缀 ID '+r.ids[t].join(' + ')+'</div>'
+ }
+ if(r.tied)node.innerHTML+='<div class="note">最高分并列，选末尾 token ID 较小者。</div>'
+}
+function show(k){
+ selected=k;const q=D.items[k];$('index').value=q.group;
+ $('cases').replaceChildren();$('source').replaceChildren();
+ let members=Object.values(D.groups[q.group]).map(x=>D.items[x]);
+ if(q.task==='go')members.sort((a,b)=>a.unit==='hidden'?1:b.unit==='hidden'?-1:a.unit.localeCompare(b.unit));
+ else members.sort((a,b)=>L.indexOf(a.truth)-L.indexOf(b.truth));
+ for(let [j,v] of members.entries()){
+  let b=document.createElement('button');b.textContent=(q.task==='go'?['实现 1','实现 2','隐藏函数体']:q.task==='lists'?['符合','违反','部分隐藏']:['是','否','未知'])[j];
+  b.className='compact'+(v.id===k?' active':'');b.onclick=()=>show(v.id);$('cases').append(b)
+ }
+ if(q.task==='go'){
+  $('question').textContent='在 ['+q.x.join(', ')+'] 中查找 '+q.key+'，该实现会返回下标 '+q.claim+' 吗？';
+  if(q.repo){const link=document.createElement('a');link.href=q.url;link.target='_blank';link.rel='noopener noreferrer';link.textContent=q.repo+' ↗';$('source').append(link)}
+  $('proof').textContent=q.repo?'实际返回 '+q.actual+'。下标从 0 开始。切换另一个实现，输入、目标值与问题保持不变。':'签名没有规定重复值取哪一个，两个实际实现给出不同返回。';
+ }else if(q.task==='lists'){
+  $('question').textContent='输入 ['+q.x.join(', ')+']，结果 ['+q.proposal.map(v=>v===null?'*':v).join(', ')+'] 是否满足排序要求？';
+  $('proof').textContent=q.truth==='?'?'星号可取 0 至 4。存在合法和不合法的补全。':q.truth==='Y'?'满足非降序且每个值出现次数相同。':({order:'顺序错误。',counts:'元素计数变化。',both:'顺序和计数均有错误。'})[q.kind];
+ }else{
+  $('question').textContent=q.stem;$('proof').textContent='题面已明确给出判决，只需转写为所选标签。'
+ }
+ $('truth').textContent='标准答案　'+words[L.indexOf(q.truth)];$('record').textContent='ID '+q.id;
+ const [a,b]=current(q);card('split','拆开编码',q,a);card('native','自然编码',q,b);
+ $('hint').textContent=(JSON.stringify(a.ids)===JSON.stringify(b.ids)?'两条路径完全相同，属于同编码对照。':a.win===b.win?'路径不同，语义判决一致。':'可见文字不变，判决发生改变。')+'　␣ 表示一个空格。37 为共同前缀，方块显示后缀切分。';
+ $('free').textContent=JSON.stringify(rows.free[k][0]);let variants=D.mappings.slice(1).map((_,i)=>calc(q,i+1,'hash',true));
+ $('rotations').textContent=variants.map(v=>words[v.win]).join(' · ');
+ let avg=words.map((_,i)=>variants.reduce((x,v)=>x+v.p[i],0)/6),max=Math.max(...avg);
+ $('pool').textContent=avg.filter(x=>x===max).length>1?'未知':words[avg.indexOf(max)];
+ $('raw').textContent=JSON.stringify({meaning:['YES','NO','UNKNOWN'],labels:D.mappings[ix],common_prefix:rows.alphabet.prefix,split_logp:a.lp,native_logp:b.lp},null,2);
+}
+for(const id of ['model','task','sep','map'])$(id).onchange=update;
+$('index').onchange=()=>show(D.groups[$('index').value][D.items[selected].truth]);
+$('diff').onclick=()=>{const ids=groups.flatMap(g=>[...L].map(x=>D.groups[g][x]));for(let i=1;i<=ids.length;i++){let k=ids[(ids.indexOf(selected)+i)%ids.length];if(change(D.items[k])){show(k);return}}};
+update();
+</script></body></html>
