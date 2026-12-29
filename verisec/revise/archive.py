@@ -16,9 +16,9 @@ def git(*args,data=b"",timeout=140):
 def directory(d,r):
     return d/"git"/r.replace("/","__")
 
-def get(d,r):
+def get(d,r,depth=None):
     path=directory(d,r)
-    depth=1250 if r.lower().split("/")[1] not in ("django","matplotlib","scikit-learn","numpy","mypy","networkx","yt-dlp") else 450
+    depth=depth or (1250 if r.lower().split("/")[1] not in ("django","matplotlib","scikit-learn","numpy","mypy","networkx","yt-dlp") else 450)
     try:
         if not path.exists():
             git("clone","--bare","--quiet","--no-tags","--single-branch",f"--depth={depth}",
@@ -48,10 +48,11 @@ def blobs(folder,repo,patterns):
 if __name__=="__main__":
     d=Path(sys.argv[1])
     (d/"git").mkdir(exist_ok=True,parents=True)
-    repos=(ROOT/"sources.txt").read_text().split()
+    extra="--fresh" in sys.argv
+    repos=(ROOT/("fresh.txt" if extra else "sources.txt")).read_text().split()
     require(len({norm(x) for x in repos})==len(repos) and not set(map(norm,repos))&used(),"duplicate")
     with ThreadPoolExecutor(6) as pool:
-        jobs={pool.submit(get,d,r):r for r in repos}
+        jobs={pool.submit(get,d,r,550 if extra else None):r for r in repos}
         tips={}
         for j in as_completed(jobs):
             r=jobs[j]
