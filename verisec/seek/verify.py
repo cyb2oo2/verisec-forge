@@ -110,6 +110,9 @@ def invariants():
     require(q["first"]==3 and q["used"]==2 and not q["report"],"first hit only")
 
 def outcomes(frame):
+    from diagnose import compute
+    from followup import validate
+    from witness import evidence
     par,pairs=read("returns.json"),read("pairs.json")
     require(set(frame)==set(par) and set(pairs)=={k for k,p in frame.items() if "c" in p},"outcome keys")
     require(sha(pairs)==read("screen.json")["past"],"earlier historical replay")
@@ -121,6 +124,31 @@ def outcomes(frame):
     require(results==read("results.json"),"score mismatch")
     for v in results.values():
         require(all(not z["verified_fp"] for z in v["groups"]["history"]["arms"].values()),"verified FP")
+    require(compute()==read("diagnostics.json"),"readout and transfer")
+    validate(read("followup.json"))
+    appendix=read("appendix.json")
+    require(set(appendix["tests"])=={k for k,p in frame.items() if p["role"]=="message fix"},"test owners")
+    require(par[appendix["excluded"]["case"]]=="compile","missing unit")
+    require(appendix["excluded"]["returns"]==sha([sorted(x) for x in DOMAIN]),"sensitivity")
+    timing=read("execution.json")
+    require(set(timing["static"])==set(frame) and len(timing["direct"])==45,"cost")
+    for k,out in par.items():
+        if k==appendix["excluded"]["case"]:continue
+        require(len(out)==len(DOMAIN),"return coverage")
+        for x,y in zip(DOMAIN,out):
+            proof=evidence(x,y)
+            require(proof["violated"] in ("","O"),"unexpected multiplicity")
+    for m in MODELS:
+        hist=results[m]["groups"]["history"]
+        for a,v in hist["arms"].items():
+            # Rebuild first hits directly from the frozen proposals, independent of sequence().
+            log=read("raw/"+m+".json")["search"]
+            counts=[0]*ROUNDS
+            for k,(old,new) in pairs.items():
+                flags=[old[DOMAIN.index(validate_wire(r["wire"])[0])]!=sorted(validate_wire(r["wire"])[0])
+                       for r in log[k][a]]
+                for i in range(ROUNDS):counts[i]+=any(flags[:i+1])
+            require(counts==v["curve"],"independent first-hit curve")
 
 controls={}
 def main():

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>verisec · 四次测试能找到什么</title>
+<style>
+:root{--ink:#133b37;--muted:#526761;--green:#116855;--cream:#f5f6f0;--line:#d5e1d9;--red:#af412e;--blue:#165e9b}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);font:15px/1.65 system-ui,"Microsoft Yahei",sans-serif;color:var(--ink)}main{width:min(1180px,94%);margin:0 auto;padding:25px 0 45px}
+header,.flex{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{border-bottom:1px solid var(--line);padding-bottom:14px}b.logo{letter-spacing:-.04em;font:bold 24px/1 ui-monospace,monospace}header span,.mono,code{font:14px/1.5 ui-monospace,Consolas,monospace}h1{font-size:clamp(26px,3.1vw,41px);line-height:1.25;margin:22px 0 6px;letter-spacing:-.03em}h2{font-size:19px;margin:0}p{margin:6px 0;color:var(--muted)}a{color:var(--green);font-weight:600;overflow-wrap:anywhere}
+.summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--ink);color:white;padding:15px 0;border-radius:12px;margin:19px 0}.summary div{padding:0 20px;border-right:1px solid #416863}.summary div:last-child{border:none}.summary small{display:block;color:#b9d8ce}.summary b{display:block;font-size:24px;font-weight:600}
+.controls{display:grid;grid-template-columns:2.5fr 1.1fr 1.1fr 1fr;gap:12px;margin:17px 0}label{min-width:0;font-size:13px;color:var(--muted);font-weight:600}select,button{color:var(--ink);font:inherit;cursor:pointer}select{width:100%;padding:9px 6px;border:1px solid #bbcec5;background:white;border-radius:7px;font-size:14px;margin-top:4px}
+section{min-width:0;background:white;border:1px solid var(--line);border-radius:12px;padding:18px}section+section{margin-top:14px}.cols{display:grid;grid-template-columns:1.05fr 1fr;gap:14px}.cols>section{margin:0}#meta{font-size:13px;overflow-wrap:anywhere}.notes,small{font-size:13px;color:var(--muted)}.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:15px 0}.step{border:1px solid var(--line);border-radius:8px;text-align:left;background:#f4f8f5;padding:10px}.step b{display:block;font:600 18px/1.6 ui-monospace,monospace}.step.bad{color:var(--red);background:#fef0ea;border-color:#ebb39e}.step.off{color:#73817c;background:#f5f6f5;opacity:.72}.step.active{outline:2px solid var(--blue)}.proof{background:#f4f7f4;padding:13px;border-radius:7px;margin:12px 0}.row{display:flex;justify-content:space-between;gap:5px;margin:3px 0}.row b{font-weight:600}#message{font-weight:600;margin-top:9px}.warn{color:var(--red)}.legend{margin:9px 0;font-size:13px;color:var(--muted)}.chip{display:inline-block;width:10px;height:10px;border-radius:2px;background:#dae7e2;margin:0 4px 0 8px}.chip:first-child{margin-left:0}.chip.red,.tile.fail{background:#d27058}.chip.selected{outline:2px solid var(--blue)}
+.grid{display:grid;grid-template-columns:repeat(24,minmax(0,1fr));gap:3px;margin:12px 0}.tile{border-radius:3px;aspect-ratio:1;background:#dae7e2;border:0;padding:0;min-width:0}.tile.tried{outline:2px solid var(--blue);z-index:1}.tile.picked{box-shadow:inset 0 0 0 3px #173833}.tile:hover{background:#ddb540}button:focus-visible,select:focus-visible{outline:3px solid #1869a4;z-index:2}button.go{padding:5px 9px;border:1px solid var(--line);background:#eff5f3;border-radius:6px}footer{font-size:13px;margin-top:18px}#body[hidden],#unsupported[hidden]{display:none}
+@media(max-width:780px){main{padding-top:16px}.controls{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.controls label:first-child{grid-column:1/-1}.cols{grid-template-columns:minmax(0,1fr)}.summary{grid-template-columns:1fr 1fr;gap:8px;padding:13px 0}.summary div{padding:0 12px}.summary div:nth-child(even){border:none}section{padding:13px}.summary b{font-size:21px}.step{padding:6px}.step b{font-size:15px}.step small{font-size:12px}.grid{gap:2px;grid-template-columns:repeat(18,minmax(0,1fr))}.row{font-size:14px}.controls select{padding:8px 2px}header span{font-size:12px}}
+</style></head>
+<body><main>
+<header><b class="logo">verisec</b><span>SEEK / 01　·　29 个项目　·　离线回放</span></header>
+<h1>四次测试能找到什么？</h1>
+<p>把另一个项目的输入换进来，看看同一个错误还能否被发现。所有返回值均来自固定版本的 Go 执行记录。</p>
+<div class="summary"><div><small>7B 读完整代码 · 历史触发</small><b>3 / 5</b></div><div><small>7B 只读签名 · 历史触发</small><b>3 / 5</b></div><div><small>固定边界 · 历史触发</small><b>4 / 5</b></div><div><small>7B 完整代码 · 主通道报告</small><b>0 / 5</b></div></div>
+<div class="controls">
+<label>目标项目<select id="target"></select></label>
+<label>模型<select id="model"><option value="Q7">Qwen 7B</option><option value="Q1">Qwen 1.5B</option><option value="DS">DeepSeek 1.3B</option></select></label>
+<label>策略<select id="arm"><option value="code">完整代码</option><option value="masked">仅签名</option><option value="shuffled">乱序代码</option><option value="random">随机</option><option value="boundary">固定边界</option><option value="static">静态覆盖</option></select></label>
+<label>预算<select id="budget"><option value="4">4 次</option><option value="3">3 次</option><option value="2">2 次</option><option value="1">1 次</option></select></label>
+</div>
+<div class="flex"><h2 id="name"></h2><span id="meta"></span></div>
+<p id="desc"></p>
+<section id="unsupported" hidden>初次提取漏掉了包级临时数组，主分析没有可用返回。追加复查恢复原声明，正序和倒序执行的 360 个输入均符合契约。该结果未计入主表。</section>
+<div id="body" class="cols">
+<section>
+<h2>01　按预算回放</h2><label>测试输入的来源<select id="donor"></select></label>
+<div class="steps" id="steps"></div>
+<div id="message" aria-live="polite"></div><p id="reason" class="notes"></p>
+<div class="proof" id="proof"></div><p id="paired" class="notes"></p>
+<p class="notes">每一位代表一个整数。遇到第一个错误即停止。重复输入占一次机会，后续灰格只展示原提议。换用其他项目的输入时只比较触发能力。</p>
+</section>
+<section>
+<div class="flex"><h2>02　核查完整输入空间</h2><button id="min" class="go">最短反例</button></div>
+<p id="rate"></p>
+<div class="legend"><i class="chip"></i>通过<i class="chip red"></i>错误<i class="chip selected"></i>已测试　深色内框为当前选中</div>
+<div class="grid" id="grid"></div>
+<div class="proof" id="chosen" aria-live="polite"></div>
+<p class="notes">点击方格检查实际返回值。按长度 2 至 5、再按字典序排列。只有评估端能看到全部 360 项，预算内的模型看不到这张表。</p>
+</section>
+</div>
+<footer><p>历史 5 项中，3 项有明确修复说明，2 项按行为推断。另有 12 项历史对照和 12 项预测封存后的独立快照。快照中的契约偏差仍待后续维护者证据。</p>
+<p>O 表示非降序，M 表示保留每个值的出现次数，B 引用两条，? 为拒判。主报告需要在首次触发时给出正确期望值并引用覆盖实际错误的条款。B 不能证明已精确定位问题。</p></footer>
+</main>
+<script>
+const data=__PANEL__, $=id=>document.getElementById(id), keys=Object.keys(data.frame), code=x=>x.join(''), list=x=>'['+x.join(', ')+']';
+const names={'message fix':'提交说明明确修复',inferred:'行为推断',equivalent:'历史对照',current:'封存后执行'},groups={main:'主组',confirm:'确认组',current:'独立快照'};
+const idx=new Map(data.inputs.map((x,i)=>[code(x),i])), expect=data.inputs.map(x=>x.slice().sort((a,b)=>a-b));
+function option(id,value,text){$(id).add(new Option(text,value))}
+option('donor','','本项目原提议');
+for(const k of keys){const p=data.frame[k];option('target',k,names[p.role]+' · '+p.repo);if(Array.isArray(data.outputs[k]))option('donor',k,p.repo)}
+$('target').value='973ed6c81400';
+const row=(a,b)=>'<div class="row"><span>'+a+'</span><b>'+b+'</b></div>';
+let buttons=[],state={};
+function choose(i,slot=-1){
+ const {y,flags,steps,transfer}=state;
+ buttons.forEach((b,j)=>b.classList.toggle('picked',j===i));
+ $('chosen').innerHTML=row('输入 '+(i+1)+' / 360',list(data.inputs[i]))+row('实际返回',list(y[i]))+row('契约要求',list(expect[i]))+
+ (flags[i]?'<div class="warn">相邻位置 '+y[i].findIndex((v,j)=>v>y[i][j+1])+' 和 '+(1+y[i].findIndex((v,j)=>v>y[i][j+1]))+' 的顺序颠倒，位置从 0 起算。</div>':'该输入满足两条约束。');
+ let z=slot<0?steps.findIndex(t=>t.idx===i&&!t.off):slot;
+ if(z<0)return;
+ document.querySelectorAll('.step').forEach((b,j)=>b.classList.toggle('active',z===j));
+ const t=steps[z];$('proof').innerHTML=row('第 '+(z+1)+' 步 · 输入',list(data.inputs[i]))+row('实际返回',list(y[i]))+row('契约要求',list(expect[i]))+
+ (transfer?'':row('模型期望',list(t.pred.split('').map(Number)))+row('原始证据',t.letter));
+ $('paired').textContent=transfer?'交换项目后不移植原项目的报告。':'补充诊断 · 固定可见文本，按词表自然切分后选择 '+t.alt+'。此诊断不改变主结果。';
+}
+function redraw(){
+ const k=$('target').value,p=data.frame[k],src=$('donor').value||k,m=$('model').value,a=$('arm').value,cap=Number($('budget').value),y=data.outputs[k];
+ const link=document.createElement('a');link.textContent=p.repo;link.href=p.url;link.target='_blank';link.rel='noopener noreferrer';$('meta').replaceChildren(link,' · '+p.rev);
+ $('name').textContent=p.fn+'　/　'+groups[p.group];$('desc').textContent=names[p.role]+'　·　'+(p.role==='current'?'后续修复尚无定论':'基于变更前实现，后续实现仅供审计');
+ $('unsupported').hidden=Array.isArray(y);$('body').hidden=!Array.isArray(y);if(!Array.isArray(y))return;
+ const flags=y.map((v,i)=>code(v)!==code(expect[i])),seen=new Set();let first=-1;
+ const steps=data.models[m][src][a].map(([s,alt],j)=>{
+  const [x,pred,letter]=s.split('/'),i=idx.get(x),off=first>=0||j>=cap,dup=seen.has(i),bad=flags[i];
+  if(!off){seen.add(i);if(bad)first=j}
+  return {x,pred,letter,idx:i,off,dup,bad,alt};
+ });
+ state={y,flags,steps,transfer:src!==k};
+ $('steps').replaceChildren();
+ steps.forEach((t,j)=>{
+  const b=document.createElement('button');b.className='step'+(t.off?' off':t.bad?' bad':'');
+  b.innerHTML='<small>第 '+(j+1)+' 步</small><b>'+t.x+'</b>'+(t.off?'未计入':t.dup?'重复':t.bad?'触发':'通过');
+  b.disabled=t.off;b.onclick=()=>choose(t.idx,j);$('steps').append(b)
+ });
+ const t=steps[first],report=first>=0&&t.pred===code(expect[t.idx])&&['B','O'].includes(t.letter);
+ $('message').textContent='实际执行 '+seen.size+' 次　·　'+(first<0?'未触发':src!==k?'转入的输入成功触发':report?'触发并通过报告核验':'触发，但报告未通过');
+ $('reason').textContent=first<0?'预算内没有出现不合契约的返回。':src!==k?'只核对移植输入下的行为。':report?'期望值和支持条款均通过核验。':t.pred!==code(expect[t.idx])?'首次触发时，模型期望值错误。':t.letter==='?'?'期望值正确，模型在证据栏拒判。':'引用条款没有覆盖实际错误。';
+ $('grid').replaceChildren();
+ buttons=flags.map((fail,i)=>{const b=document.createElement('button');b.className='tile'+(fail?' fail':'')+(seen.has(i)?' tried':'');b.title=list(data.inputs[i])+' → '+list(y[i]);b.setAttribute('aria-label',b.title);b.onclick=()=>choose(i);$('grid').append(b);return b});
+ $('rate').textContent=flags.filter(Boolean).length+' / 360 个输入不符合契约';
+ $('min').disabled=!flags.includes(true);$('min').onclick=()=>choose(flags.indexOf(true));
+ const start=first>=0?first:0;choose(steps[start].idx,start)
+}
+for(const id of ['target','model','arm','budget','donor'])$(id).onchange=()=>{if(id==='target')$('donor').value='';redraw()};
+redraw();
+</script></body></html>
