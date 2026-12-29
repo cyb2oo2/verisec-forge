@@ -1,6 +1,12 @@
 # verisec · Result status
 
-## Four-call counterexample search
+## Answer encoding and source dependence
+
+[中文报告与审稿](../verisec/invariance/README.md) · [English](../verisec/invariance/ENGLISH.md) · [Tables](../verisec/invariance/TABLES.md) · [Sources](../verisec/invariance/CASES.md) · [Reproduce](../verisec/invariance/REPRODUCE.md)
+
+Same-text slash segmentation changed 208 of 252 Q7 decisions. A single-example numerical replay changed 205. Of 90 correct Go judgments under the primary reader, 44 were explicit withheld-body controls. Visible-body accuracy was 46/96 against 49/96 with exchanged predictions.
+
+## Earlier study · Four-call counterexample search
 
 [中文报告与审稿](../verisec/seek/README.md) · [English](../verisec/seek/ENGLISH.md) · [Tables](../verisec/seek/TABLES.md) · [Sources](../verisec/seek/CASES.md) · [Reproduce](../verisec/seek/REPRODUCE.md)
 

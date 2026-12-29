@@ -2,6 +2,16 @@
 
 [![CI](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml)
 
+**Can an answer change when the visible text stays identical?**
+
+[中文报告与审稿](verisec/invariance/README.md) · [English](verisec/invariance/ENGLISH.md) · [Tables](verisec/invariance/TABLES.md) · [Sources](verisec/invariance/CASES.md) · [Reproduce](verisec/invariance/REPRODUCE.md)
+
+Changing only how the same visible answer was tokenized changed 208/252 Qwen2.5-Coder 7B verdicts. On 24 real Go search implementations, the primary reader got 46/96 visible judgments right and 49/96 after exchanging them between bodies. A domain-specific static rule got 72/96. The data support a narrow measurement finding. No software defect rate is inferred.
+
+[Download the decision replay](verisec/invariance/explore.html) or run `python -B -S verisec/invariance/inspect_readout.py --id 018e6ebe4cad7e` to see how the same candidate received two different scores.
+
+## Earlier study · Four-call counterexample search
+
 **Does a test depend on reading this implementation?**
 
 [中文报告与审稿](verisec/seek/README.md) · [English](verisec/seek/ENGLISH.md) · [Tables](verisec/seek/TABLES.md) · [Sources](verisec/seek/CASES.md) · [Reproduce](verisec/seek/REPRODUCE.md)

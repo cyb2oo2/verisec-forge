@@ -1,6 +1,12 @@
 # verisec · Task definition
 
-## Four-call counterexample search
+## Answer encoding and source dependence
+
+[中文报告与审稿](../verisec/invariance/README.md) · [English](../verisec/invariance/ENGLISH.md) · [Tables](../verisec/invariance/TABLES.md) · [Sources](../verisec/invariance/CASES.md) · [Reproduce](../verisec/invariance/REPRODUCE.md)
+
+How much of a measured judgment survives a change in serialization? Score identical strings under different valid tokenizations. Test whether holding the question fixed and replacing the implementation changes the verdict in the correct direction.
+
+## Earlier study · Four-call counterexample search
 
 [中文报告与审稿](../verisec/seek/README.md) · [English](../verisec/seek/ENGLISH.md) · [Tables](../verisec/seek/TABLES.md) · [Sources](../verisec/seek/CASES.md) · [Reproduce](../verisec/seek/REPRODUCE.md)
 

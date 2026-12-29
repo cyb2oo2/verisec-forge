@@ -1,6 +1,12 @@
 # verisec · Architecture
 
-## Four-call counterexample search
+## Answer encoding and source dependence
+
+[中文报告与审稿](../verisec/invariance/README.md) · [English](../verisec/invariance/ENGLISH.md) · [Tables](../verisec/invariance/TABLES.md) · [Sources](../verisec/invariance/CASES.md) · [Reproduce](../verisec/invariance/REPRODUCE.md)
+
+Paired token paths hold the visible prompt and candidate constant. A separate body exchange holds the search input and claimed return fixed across implementations with opposite judgments. Two independent executable builds check the behavior of each selected function.
+
+## Earlier study · Four-call counterexample search
 
 [中文报告与审稿](../verisec/seek/README.md) · [English](../verisec/seek/ENGLISH.md) · [Tables](../verisec/seek/TABLES.md) · [Sources](../verisec/seek/CASES.md) · [Reproduce](../verisec/seek/REPRODUCE.md)
 

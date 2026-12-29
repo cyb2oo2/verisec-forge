@@ -1,6 +1,12 @@
 # verisec · Paper status
 
-## Four-call counterexample search
+## Answer encoding and source dependence
+
+[中文报告与审稿](../verisec/invariance/README.md) · [English](../verisec/invariance/ENGLISH.md) · [Tables](../verisec/invariance/TABLES.md) · [Sources](../verisec/invariance/CASES.md) · [Reproduce](../verisec/invariance/REPRODUCE.md)
+
+An interface reliability study with 24 pinned Go implementations and a prior public commitment is available. Our internal assessment is 5/10, Reject. The measured effect is tied to a narrow evaluation format and does not establish general program comprehension.
+
+## Earlier study · Four-call counterexample search
 
 [中文报告与审稿](../verisec/seek/README.md) · [English](../verisec/seek/ENGLISH.md) · [Tables](../verisec/seek/TABLES.md) · [Sources](../verisec/seek/CASES.md) · [Reproduce](../verisec/seek/REPRODUCE.md)
 

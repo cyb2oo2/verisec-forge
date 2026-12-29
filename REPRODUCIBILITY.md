@@ -1,6 +1,12 @@
 # Reproducing verisec
 
-## Four-call counterexample search
+## Answer encoding and source dependence
+
+[中文报告与审稿](verisec/invariance/README.md) · [English](verisec/invariance/ENGLISH.md) · [Tables](verisec/invariance/TABLES.md) · [Sources](verisec/invariance/CASES.md) · [Reproduce](verisec/invariance/REPRODUCE.md)
+
+Run `python -B -S verisec/invariance/verify.py` for the offline reconstruction and `python -B -S verisec/invariance/publish.py --check` for the tables and interactive artifact. Pinned source restoration and an optional GPU numerical replay are documented separately.
+
+## Earlier study · Four-call counterexample search
 
 [中文报告与审稿](verisec/seek/README.md) · [English](verisec/seek/ENGLISH.md) · [Tables](verisec/seek/TABLES.md) · [Sources](verisec/seek/CASES.md) · [Reproduce](verisec/seek/REPRODUCE.md)
 
