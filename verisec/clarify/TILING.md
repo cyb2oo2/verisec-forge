@@ -1,0 +1,3 @@
+# Memory-only scheduling change
+
+The first Q7 process started at approximately 16:45:47 local time and was interrupted around 17:01 after GPU residency pressure and shared-memory use. It had produced no complete stage file. No model choices or scores were inspected. Retain this roughly 15-minute failed attempt separately from completed-run batch costs. The original launcher and pre-inference lock remain intact. tiled.py splits each padded batch into pieces of at most 2,500 padded tokens and releases cached allocator blocks when needed. The same prompts, grouping, padding widths, label permutations, logits reduction, checkpoints and endpoints apply. Different batch shapes may change floating-point values. No quality-based rerun.
