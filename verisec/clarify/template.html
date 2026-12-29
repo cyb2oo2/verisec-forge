@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>verisec · 只能再问两次</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5ef;color:#192f32;font:16px/1.62 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1150px;margin:auto;padding:26px 26px 42px}
+header,.bar,.hd{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+header,.hd{justify-content:space-between}header{border-bottom:1px solid #c3cecb;padding-bottom:14px}
+header b{font:700 23px monospace}header span,small,footer{color:#536461;font-size:14px}
+h1{font-size:clamp(27px,3.5vw,37px);margin:26px 0 2px}p{margin:6px 0 15px}h2{font-size:18px;margin:0}
+select,button{font:inherit;color:inherit;background:white;border:1px solid #aebeb9;border-radius:7px;padding:7px 10px;cursor:pointer;max-width:100%}
+button:hover:enabled,select:hover{border-color:#008474;background:#e7f6f0}button:disabled{cursor:auto;opacity:.64}
+button:focus-visible,select:focus-visible{outline:3px solid #ce7226}button.strong{color:#fff;background:#0c6156;border-color:#0c6156}
+button.strong:hover:enabled{background:#073d36}
+.box{background:white;border:1px solid #d8dfdb;border-radius:12px;padding:19px;min-width:0;overflow-wrap:anywhere}
+#query{background:#142e34;color:#ecfff8;margin:16px 0;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+#query small{color:#abcbc3}#query>div:first-child{flex:1 1 390px;min-width:0}#query code{display:block;font-size:17px}
+#count{font-weight:bold;border:1px solid #7fb8ac;padding:6px 13px;border-radius:6px}
+code{font:15px/1.45 Consolas,monospace;overflow-wrap:anywhere;white-space:pre-wrap}
+.grid{display:grid;grid-template-columns:1fr 1.03fr;gap:14px}
+#options{margin-top:12px;display:grid;gap:7px}.choice{display:flex;align-items:baseline;gap:10px;text-align:left;width:100%;padding:9px 12px;min-width:0}
+.choice b{color:#046a5b;font-size:14px;flex:none}.choice code{min-width:0}.choice.bought{background:#def2e9;opacity:1;border-color:#90c4b4}
+#trace{margin-top:10px}#trace div{padding:5px 0}
+a{color:#057165}section+section{margin-top:14px}#state{font-weight:bold;font-size:19px;margin:10px 0;color:#0a675d}
+table{width:100%;border-collapse:collapse;text-align:center;font-size:14px;table-layout:fixed}td,th{padding:6px 0;border-bottom:1px solid #e0e6e2}
+th{font-weight:500;color:#536461}tr.dim{opacity:.32}td:nth-child(2),th:nth-child(2){background:#f3f2e7;font-weight:bold}
+.used{background:#eaf8ef}#actual{padding:10px 0 0;overflow-wrap:anywhere}#actual b{color:#99451a}.hd small{font-size:13px}
+footer{margin-top:14px}.methods{margin-top:14px;gap:8px}.methods button{font-size:14px}
+#explanation{margin:10px 0 0;font-size:14px;color:#50625c}#error{margin:14px 0}#note{color:#4b6159;margin:10px 0}
+[hidden]{display:none!important}@media(max-width:815px){main{padding:16px 12px}.grid{grid-template-columns:1fr}.box{padding:13px}header{gap:4px}.bar{gap:7px}.choice code{font-size:14px}}
+</style>
+<main>
+<header><b>verisec</b><span>主动澄清行为规范　/　历史实验回放</span></header>
+<h1>只能再问两次，你会问哪个例子？</h1>
+<p>目标答案暂时隐藏。点击其他输入，查看开发者在测试中写下的答案，排除无法解释它的候选实现。</p>
+<div class="bar">
+<select aria-label="项目" id="pick"></select>
+<select aria-label="候选范围" id="bank"><option value="closed">候选包含修复后版本</option><option value="old">只有旧版与替代规则</option></select>
+<select aria-label="目标" id="target"><option value="1">新增测试输入</option><option value="2">旧测试对照</option></select>
+<button id="reset">重新选择</button></div>
+<div id="query" class="box"><div><small id="title"></small><code id="call"></code></div><div><small>旧程序返回</small><code id="base"></code></div><span id="count"></span></div>
+<div id="error" class="box" hidden></div>
+<div id="workspace">
+<div class="grid">
+<div class="box">
+<div class="hd"><h2>01　获取一条证据</h2><small id="budget"></small></div>
+<div id="options"></div>
+<div aria-live="polite" id="trace"></div>
+<div class="bar methods" id="methods"></div>
+<small id="way"></small>
+</div>
+<div class="box">
+<div class="hd"><h2>02　哪些实现还成立？</h2><small id="size"></small></div>
+<div id="state" aria-live="polite"></div>
+<table id="matrix"></table>
+<div id="explanation">每行代表一组预测相同的实现。同一列内，相同编号表示相同输出。不同列的编号不能互相比较。X 表示无可用预测。灰色行已被开发者答案排除。</div>
+</div></div>
+<section class="box" style="margin-top:14px">
+<div class="hd"><h2>03　核对隐藏目标</h2><button class="strong" id="reveal">揭晓开发者答案</button></div>
+<div id="actual" hidden></div></section></div>
+<p id="note"></p>
+<footer>本页使用已记录的测试和模型选择，无需联网或调用模型。菜单中的部分证据来自后续提交。只剩一种预测也可能出错，尤其当真正的行为不在候选集里。链接指向对应版本的开发者测试和提交。</footer>
+</main>
+<script>
+const data=__PAYLOAD__;
+const el=id=>document.getElementById(id), put=(id,t)=>el(id).textContent=t;
+const item=()=>data[el('pick').value],target=()=>+el('target').value,mode=()=>el('bank').value;
+const strategies={gain:'信息增益',Q7:'Qwen 7B',shape:'结构相似',Q1:'Qwen 1.5B',DS:'DeepSeek',text:'7B 只看文本'};
+let asked=[],shown=false,route='';
+function make(tag,txt,root){const n=document.createElement(tag);n.textContent=txt;root.append(n);return n}
+function link(root,title,url){const a=make('a',title,root);a.href=url;a.target='_blank';a.rel='noopener'}
+function reset(){asked=[];shown=false;route='';draw()}
+function draw(){
+ const x=item(),t=target(),off=x.reasons.length>0;
+ put("title",x.fn+"　·　"+(x.split==="main"?"主组":"确认组")+"　·　目标参数");
+ put("call",x.calls[t].x);put("base",x.baseline[t]??"不可用");
+ put("note",x.note+"　");link(el("note"),"查看变更 ↗",x.url);
+ el('workspace').hidden=off;el('error').hidden=!off;
+ if(off){put("count","未纳入评分");put("error","未通过回放条件　"+x.reasons.join(" · "));return}
+ const s=x[mode()][t],qs=s.codes.slice(1),left=s.rows.map((r,i)=>i).filter(i=>asked.every(q=>s.rows[i][s.codes.indexOf(q)]===s.y[q]));
+ const ans=Array.from(new Set(left.map(i=>s.results[i])));
+ const sure=ans.length===1&&ans[0]!==null;
+ put("count","已用 "+asked.length+" / 2 问");put("budget",shown?"已揭晓":"剩余 "+(2-asked.length)+" 次");
+ put("size","剩 "+left.length+" / "+s.rows.length+" 组");
+ put("state",left.length===0?"所有候选都被推翻":sure?"候选一致　"+ans[0]:ans.length===1?"候选无法预测":"还有 "+ans.length+" 种不同预测");
+ el("options").replaceChildren();el("trace").replaceChildren();
+ qs.forEach(q=>{
+  const b=make("button","",el("options"));b.className="choice"+(asked.includes(q)?" bought":"");b.dataset.q=q;
+  make("b","#"+q,b);make("code",x.calls[q].x,b);b.disabled=shown||asked.includes(q)||asked.length>=2;
+  b.onclick=()=>{route="";asked.push(q);draw()}
+ });
+ asked.forEach((q,i)=>{const d=make("div","",el("trace"));link(d,"第 "+(i+1)+" 问　#"+q+" ↗",x.calls[q].url);make("code","　"+x.calls[q].answer,d)});
+ el('methods').replaceChildren();
+ Object.keys(strategies).forEach(k=>{let b=make("button",strategies[k],el("methods"));b.dataset.route=k;
+   b.onclick=()=>{route=k;asked=s.paths[k].slice();shown=false;draw()}});
+ put("way",route?"已回放　"+strategies[route]+" · "+asked.map(q=>"#"+q).join(" → "):"点击策略名称，回放它实际选择的两问。");
+ const table=el('matrix');table.replaceChildren();const h=make("tr","",table);make("th","组",h);
+ s.codes.forEach((q,i)=>{const cell=make("th",i?"#"+q:"目标",h);if(asked.includes(q))cell.className="used"});
+ s.rows.forEach((r,i)=>{const tr=make("tr","",table);if(!left.includes(i))tr.className="dim";make("td",i+1,tr);
+  r.forEach((z,j)=>{const cell=make("td",z===s.na[s.codes[j]]?"X":z,tr);if(asked.includes(s.codes[j]))cell.className="used"})});
+ el("actual").hidden=!shown;el("actual").replaceChildren();el("reveal").disabled=shown;
+ if(shown){
+  const d=el("actual");link(d,"目标断言 ↗",x.calls[t].url);make("code","　"+x.calls[t].answer,d);
+  make("b",sure?(ans[0]===x.calls[t].answer?"　预测正确":"　候选一致，但预测错误"):"　证据不足，拒判",d);
+  const n=s.proof.minimum;
+  make("div",n===null?"在这套候选里，没有一组可询问的例子能独立确定正确答案。":n===0?"这套候选一开始就一致且正确。":"最少 "+n+" 问，例如 "+s.proof.paths[0].map(z=>"#"+z).join(" 和 ")+"。",d);
+  if(el("pick").value==="short-number"&&t===1)make("div","负数边界可以单独修复。询问十亿这个正数边界，才能排除只修复负数的解释。",d);
+ }
+}
+Object.keys(data).forEach(k=>el('pick').add(new Option(k,k)));el("pick").value="short-number";
+el("pick").onchange=el("bank").onchange=el("target").onchange=el("reset").onclick=reset;
+el("reveal").onclick=()=>{shown=true;draw()};reset();
+</script>
+</html>
