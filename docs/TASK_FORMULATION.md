@@ -1,5 +1,11 @@
 # verisec · Task definition
 
+[中文报告与审稿](../verisec/revise/README.md) · [English](../verisec/revise/ENGLISH.md) · [Tables](../verisec/revise/TABLES.md) · [Historical evidence](../verisec/revise/CASES.md) · [Reproduce](../verisec/revise/REPRODUCE.md)
+
+Does a model propose the triggering input and its expected output before seeing a regression? Can one more parent check refute or improve its rule? A second task supplies the triggering input and measures sensitivity to the observed return and the stated requirement.
+
+## Earlier study · Active clarification
+
 [中文报告与审稿](../verisec/clarify/README.md) · [English](../verisec/clarify/ENGLISH.md) · [Tables](../verisec/clarify/TABLES.md) · [Every assertion](../verisec/clarify/CASES.md) · [Reproduce](../verisec/clarify/REPRODUCE.md)
 
 With two opportunities to ask for the expected behavior on a different input, which questions resolve a hidden target? Evaluate both action selection and the consequences of missing the correct hypothesis.

@@ -1,5 +1,11 @@
 # verisec · Paper status
 
+[中文报告与审稿](../verisec/revise/README.md) · [English](../verisec/revise/ENGLISH.md) · [Tables](../verisec/revise/TABLES.md) · [Historical evidence](../verisec/revise/CASES.md) · [Reproduce](../verisec/revise/REPRODUCE.md)
+
+Exploratory evidence only. Four confirmation owners, observed failures of abstention and transport, and the use of an investigator-curated retrospective sample preclude claims about prospective discovery rates. The contribution is a replayable separation of test generation, contract revision and direct verdicts.
+
+## Earlier study · Active clarification
+
 [中文报告与审稿](../verisec/clarify/README.md) · [English](../verisec/clarify/ENGLISH.md) · [Tables](../verisec/clarify/TABLES.md) · [Every assertion](../verisec/clarify/CASES.md) · [Reproduce](../verisec/clarify/REPRODUCE.md)
 
 The active clarification study reports a bounded information-gain comparison and explicit counterexamples to apparent generalization. Its confirmation group has no strict historical repairs. Reader collapse and missing forecast hypotheses constrain the claims.

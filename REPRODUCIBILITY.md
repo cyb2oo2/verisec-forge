@@ -1,5 +1,11 @@
 # Reproducing verisec
 
+[中文报告与审稿](verisec/revise/README.md) · [English](verisec/revise/ENGLISH.md) · [Tables](verisec/revise/TABLES.md) · [Historical evidence](verisec/revise/CASES.md) · [Reproduce](verisec/revise/REPRODUCE.md)
+
+Run `python -B -S verisec/revise/verify.py` for offline score and integrity checks. The [source replay](verisec/revise/REPRODUCE.md) rebuilds the ten frozen histories and verifies all 3,037 prompt digests.
+
+## Earlier study · Active clarification
+
 [中文报告与审稿](verisec/clarify/README.md) · [English](verisec/clarify/ENGLISH.md) · [Tables](verisec/clarify/TABLES.md) · [Every assertion](verisec/clarify/CASES.md) · [Reproduce](verisec/clarify/REPRODUCE.md)
 
 Run `python -B -S verisec/clarify/verify.py` and `python -B -S verisec/clarify/audit.py`. Additional instructions cover historical source replay, adaptive model runs, the JSON question planner and offline explorer.

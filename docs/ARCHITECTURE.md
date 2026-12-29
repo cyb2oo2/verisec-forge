@@ -1,5 +1,11 @@
 # verisec · Architecture
 
+[中文报告与审稿](../verisec/revise/README.md) · [English](../verisec/revise/ENGLISH.md) · [Tables](../verisec/revise/TABLES.md) · [Historical evidence](../verisec/revise/CASES.md) · [Reproduce](../verisec/revise/REPRODUCE.md)
+
+Generate an executable Python expression or a test with an expected value from parent-only evidence. Keep a sealed copy before introducing held-out regression calls. Evaluate with a bounded interpreter and an independent Go driver. Keep the model's direct verdict separate from every programmatic comparison.
+
+## Earlier study · Active clarification
+
 [中文报告与审稿](../verisec/clarify/README.md) · [English](../verisec/clarify/ENGLISH.md) · [Tables](../verisec/clarify/TABLES.md) · [Every assertion](../verisec/clarify/CASES.md) · [Reproduce](../verisec/clarify/REPRODUCE.md)
 
 Separate candidate generation, adaptive query selection and the consistency check. Each answer eliminates contradicted implementations. If none survive, return a refutation and request new explanations. A conditional answer remains subject to counterexamples.

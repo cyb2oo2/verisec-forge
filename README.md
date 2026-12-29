@@ -2,6 +2,22 @@
 
 [![CI](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml)
 
+**Can a model find the failing input before seeing the regression test?**
+
+[中文报告与审稿](verisec/revise/README.md) · [English](verisec/revise/ENGLISH.md) · [Tables](verisec/revise/TABLES.md) · [Historical evidence](verisec/revise/CASES.md) · [Reproduce](verisec/revise/REPRODUCE.md)
+
+On seven historical Go repairs from seven owners, given the failing calls, Qwen2.5-Coder 7B predicted five intended values. Asked to produce its own test and expected value using only parent evidence, it earned zero independently corroborated detections with code available. No generated expression corrected all errors while preserving all stable checks. Four repairs were held out by owner for confirmation.
+
+[Download the offline case explorer](verisec/revise/explore.html) to inspect each answer and change the binding requirement for the same input. Try the [rule checker](verisec/revise/check_rule.py) on your own examples or reproduce two instructive failures.
+
+```sh
+python -B -S verisec/revise/verify.py
+python -B -S verisec/revise/check_rule.py --case Pluralize
+python -B -S verisec/revise/check_rule.py --case Ordinal --history
+```
+
+## Earlier study · Active clarification
+
 **Which two examples would you ask for to determine a program's intended behavior?**
 
 [中文报告与审稿](verisec/clarify/README.md) · [English](verisec/clarify/ENGLISH.md) · [Tables](verisec/clarify/TABLES.md) · [Every assertion](verisec/clarify/CASES.md) · [Reproduce](verisec/clarify/REPRODUCE.md)

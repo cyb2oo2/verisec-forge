@@ -1,5 +1,11 @@
 # verisec · Result status
 
+[中文报告与审稿](../verisec/revise/README.md) · [English](../verisec/revise/ENGLISH.md) · [Tables](../verisec/revise/TABLES.md) · [Historical evidence](../verisec/revise/CASES.md) · [Reproduce](../verisec/revise/REPRODUCE.md)
+
+Seven historical repairs include four confirmation owners. No full contract repair or corroborated autonomous test with source. The 7B primary word channel found three of seven supplied regressions with ten abstentions across fourteen observations. A letter average appeared stronger on known cases but missed every insufficient-evidence control.
+
+## Earlier study · Active clarification
+
 [中文报告与审稿](../verisec/clarify/README.md) · [English](../verisec/clarify/ENGLISH.md) · [Tables](../verisec/clarify/TABLES.md) · [Every assertion](../verisec/clarify/CASES.md) · [Reproduce](../verisec/clarify/REPRODUCE.md)
 
 Among 28 eligible added calls, information gain resolved 22 and Qwen 7B selection resolved 16 with the later implementation available anonymously. With the earlier family only, both resolved just two of 22 changed calls. Both nominated adapters failed wider property checks.
