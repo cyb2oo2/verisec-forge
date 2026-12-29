@@ -1,0 +1,454 @@
+{
+  "15f8fa6c6b": {
+    "fn": "Ordinal",
+    "pool": [
+      {
+        "x": [
+          3
+        ],
+        "y": "3rd"
+      },
+      {
+        "x": [
+          32
+        ],
+        "y": "32nd"
+      },
+      {
+        "x": [
+          1
+        ],
+        "y": "1st"
+      },
+      {
+        "x": [
+          101
+        ],
+        "y": "101st"
+      },
+      {
+        "x": [
+          4
+        ],
+        "y": "4th"
+      },
+      {
+        "x": [
+          212
+        ],
+        "y": "212th"
+      }
+    ],
+    "seed": [
+      {
+        "x": [
+          0
+        ],
+        "y": "0th"
+      },
+      {
+        "x": [
+          102
+        ],
+        "y": "102nd"
+      }
+    ],
+    "types": "int"
+  },
+  "1e2959957e": {
+    "fn": "UpperCamelCase",
+    "pool": [
+      {
+        "x": [
+          " foo-bar\t"
+        ],
+        "y": "FooBar"
+      },
+      {
+        "x": [
+          "FooBarBla"
+        ],
+        "y": "FooBarBla"
+      },
+      {
+        "x": [
+          "fooBar"
+        ],
+        "y": "FooBar"
+      },
+      {
+        "x": [
+          "foo_barBla"
+        ],
+        "y": "FooBarBla"
+      },
+      {
+        "x": [
+          "skip___many_underline"
+        ],
+        "y": "SkipManyUnderline"
+      },
+      {
+        "x": [
+          ""
+        ],
+        "y": ""
+      }
+    ],
+    "seed": [
+      {
+        "x": [
+          "f"
+        ],
+        "y": "F"
+      },
+      {
+        "x": [
+          " foo_bar\n"
+        ],
+        "y": "FooBar"
+      }
+    ],
+    "types": "string"
+  },
+  "2b3400cef9": {
+    "fn": "ToCamelCase",
+    "pool": [
+      {
+        "x": [
+          "GOLANG_IS_GREAT"
+        ],
+        "y": "GolangIsGreat"
+      },
+      {
+        "x": [
+          ""
+        ],
+        "y": ""
+      },
+      {
+        "x": [
+          "GOLANG"
+        ],
+        "y": "Golang"
+      },
+      {
+        "x": [
+          "all"
+        ],
+        "y": "All"
+      },
+      {
+        "x": [
+          "_camel_case"
+        ],
+        "y": "_CamelCase"
+      }
+    ],
+    "seed": [
+      {
+        "x": [
+          "http_server"
+        ],
+        "y": "HttpServer"
+      },
+      {
+        "x": [
+          "_complex__case_"
+        ],
+        "y": "_Complex_Case_"
+      }
+    ],
+    "types": "string"
+  },
+  "7a55800d44": {
+    "fn": "Fibonacci",
+    "pool": [
+      {
+        "x": [
+          1,
+          1,
+          1
+        ],
+        "y": 1
+      }
+    ],
+    "seed": [
+      {
+        "x": [
+          1,
+          1,
+          2
+        ],
+        "y": 1
+      },
+      {
+        "x": [
+          1,
+          1,
+          0
+        ],
+        "y": 0
+      }
+    ],
+    "types": "int int int"
+  },
+  "853be16789": {
+    "fn": "Ellipsis",
+    "pool": [
+      {
+        "x": [
+          "12345",
+          10
+        ],
+        "y": "12345"
+      },
+      {
+        "x": [
+          "12345",
+          5
+        ],
+        "y": "12345"
+      },
+      {
+        "x": [
+          "12",
+          3
+        ],
+        "y": "12"
+      },
+      {
+        "x": [
+          "12345",
+          3
+        ],
+        "y": "..."
+      },
+      {
+        "x": [
+          "  12345  ",
+          10
+        ],
+        "y": "12345"
+      },
+      {
+        "x": [
+          "12345",
+          4
+        ],
+        "y": "1..."
+      }
+    ],
+    "seed": [
+      {
+        "x": [
+          "12",
+          0
+        ],
+        "y": "..."
+      },
+      {
+        "x": [
+          "12",
+          1
+        ],
+        "y": "..."
+      }
+    ],
+    "types": "string int"
+  },
+  "9683528d92": {
+    "fn": "FormatBytes",
+    "pool": [
+      {
+        "x": [
+          1
+        ],
+        "y": "1B"
+      },
+      {
+        "x": [
+          1500000000000000000
+        ],
+        "y": "1500.00PB"
+      },
+      {
+        "x": [
+          1500000000000
+        ],
+        "y": "1.50TB"
+      },
+      {
+        "x": [
+          1500000
+        ],
+        "y": "1.50MB"
+      }
+    ],
+    "seed": [
+      {
+        "x": [
+          1500000000
+        ],
+        "y": "1.50GB"
+      },
+      {
+        "x": [
+          1500
+        ],
+        "y": "1.50KB"
+      }
+    ],
+    "types": "int64"
+  },
+  "ab9ef9fc37": {
+    "fn": "UpperWord",
+    "pool": [
+      {
+        "x": [
+          "hi lo"
+        ],
+        "y": "Hi Lo"
+      },
+      {
+        "x": [
+          "中文也可以upper word"
+        ],
+        "y": "中文也可以Upper Word"
+      },
+      {
+        "x": [
+          "a"
+        ],
+        "y": "A"
+      },
+      {
+        "x": [
+          "TTtest TThis...good at This"
+        ],
+        "y": "TTtest TThis...Good At This"
+      },
+      {
+        "x": [
+          "test...test...this...is..WOrk"
+        ],
+        "y": "Test...Test...This...Is..WOrk"
+      },
+      {
+        "x": [
+          ""
+        ],
+        "y": ""
+      }
+    ],
+    "seed": [
+      {
+        "x": [
+          "ab"
+        ],
+        "y": "Ab"
+      },
+      {
+        "x": [
+          "!Test it!"
+        ],
+        "y": "!Test It!"
+      }
+    ],
+    "types": "string"
+  },
+  "b8f80586d4": {
+    "fn": "ToLowerCamel",
+    "pool": [
+      {
+        "x": [
+          "AnyKind of_string"
+        ],
+        "y": "anyKindOfString"
+      },
+      {
+        "x": [
+          "foo-bar"
+        ],
+        "y": "fooBar"
+      },
+      {
+        "x": [
+          "ID"
+        ],
+        "y": "id"
+      }
+    ],
+    "seed": [
+      {
+        "x": [
+          "TestCase"
+        ],
+        "y": "testCase"
+      },
+      {
+        "x": [
+          ""
+        ],
+        "y": ""
+      }
+    ],
+    "types": "string"
+  },
+  "ddeee43860": {
+    "fn": "Pluralize",
+    "pool": [
+      {
+        "x": [
+          "move"
+        ],
+        "y": "moves"
+      },
+      {
+        "x": [
+          "child"
+        ],
+        "y": "children"
+      },
+      {
+        "x": [
+          "status"
+        ],
+        "y": "statuses"
+      },
+      {
+        "x": [
+          "roof"
+        ],
+        "y": "roofs"
+      },
+      {
+        "x": [
+          "salesperson"
+        ],
+        "y": "salespeople"
+      },
+      {
+        "x": [
+          "axis"
+        ],
+        "y": "axes"
+      }
+    ],
+    "seed": [
+      {
+        "x": [
+          "dwarf"
+        ],
+        "y": "dwarves"
+      },
+      {
+        "x": [
+          "woman"
+        ],
+        "y": "women"
+      }
+    ],
+    "types": "string"
+  }
+}
