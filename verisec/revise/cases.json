@@ -1,0 +1,363 @@
+{
+  "0b4623da": {
+    "b": "48d6af139477b77296c5253d514252e44e7def18",
+    "c": "0b4623da1e71d19237c519b79f1852ec7b707961",
+    "counts": [
+      14,
+      12,
+      6,
+      0,
+      0
+    ],
+    "entry": "string.go",
+    "fn": "Ellipsis",
+    "hashes": [
+      {
+        "compiled": "076a66aa16c6bec5ff35fa7f44c6a952aee0623c796cfc4e9699ce4e8494a23d",
+        "package": "94b0ed033def7221239db3afe6f063097fbf04301e0e31fd42d3f99ccf1a5708",
+        "test": "c804d287b480726383c9b680dcd76fdb4fdb218b01038617419ef57caa7384ee"
+      },
+      {
+        "compiled": "344a5c58327acd190171b74ad78e5f19304f4bc7d7f41991cf54936301fb512c",
+        "package": "d3a4edf974b3e29e9d08189eae5b13616debabb31b2c402737fc2317ff90c282",
+        "test": "83d122afd090330f94df2d966db15cd5b5c244913f09ffb13e92ccf316f42586"
+      }
+    ],
+    "repo": "samber/lo",
+    "source_hash": "ea79bee27542964c619322abdfede7dbaa2d0ddc54efe57ae317f6d22ee2b2f9",
+    "src": [
+      "string.go"
+    ],
+    "test": "string_test.go",
+    "tests": [
+      "string_test.go"
+    ],
+    "title": "fix: make Ellipsis operate on runes instead of bytes to prevent Unicode truncation (#796)",
+    "types": "string int",
+    "role": "conflict",
+    "note": "The parent explicitly says bytes. Switching to runes changes that contract.",
+    "blind": "853be16789",
+    "group": "contrast"
+  },
+  "0ff57c88": {
+    "b": "8bbcf2f9ccb55755e748b7644164cd4bdce94c1d",
+    "c": "0ff57c8854711807994efa6d99a57513643575f1",
+    "counts": [
+      8,
+      2,
+      2,
+      0,
+      0
+    ],
+    "entry": "convert.go",
+    "fn": "ToCamelCase",
+    "hashes": [
+      {
+        "compiled": "22b4bf02a4d5bd37f94c875c0ecc4eae28cbceedb45dd19396753f9e8a4d138a",
+        "package": "52077f0725e3a8b84967d9574a2c194ed43e049a1e19ac53e29acbc0c82085b0",
+        "test": "8cc5af4d5cd991ffef9a68da2f973a7731c90e5d10de5a0745a58e957f6ddddf"
+      },
+      {
+        "compiled": "bfa7acc3e800126362049056a5f492d531fb1297bed564cc8b0bbd7f9ed4eb37",
+        "package": "80d56f0bca993f17faf36820d0637bb2340960eef3b106efe0b286fb0912c302",
+        "test": "31bd584fea669199a89c23b707eacf57a7d415776db645c91268dba9db531e8c"
+      }
+    ],
+    "repo": "huandu/xstrings",
+    "source_hash": "19969eeb2aca8fe8874935e445b71e7cec2111dfa77b3df9c7a47b2a96d08e95",
+    "src": [
+      "convert.go"
+    ],
+    "test": "convert_test.go",
+    "tests": [
+      "convert_test.go"
+    ],
+    "title": "fix #43. convert single rune string correctly",
+    "types": "string",
+    "role": "repair",
+    "note": "Single nonempty input disappears during case conversion. Parent purpose and surrounding examples support preserving a character.",
+    "blind": "2b3400cef9",
+    "group": "main"
+  },
+  "692d1b89": {
+    "b": "23e9d4e5c09d4767bb6a4d9fdc49a9d548b70898",
+    "c": "692d1b89fed27aadf9d3ea07717014dffe558ede",
+    "counts": [
+      6,
+      2,
+      1,
+      0,
+      0
+    ],
+    "entry": "camel.go",
+    "fn": "ToLowerCamel",
+    "hashes": [
+      {
+        "compiled": "eeac8db1b537737043e7fcbbdd2be0b32d4fc849c479ae168f35e68224cf1337",
+        "package": "95eaf3af4230f322010a5357c606a9d207a2683aeea4a6c92e039d587b4a59e3",
+        "test": "2d4b232eb04f053309f8c906264ad44ad6564ce0dd95f2e67fc99387a61e2cb0"
+      },
+      {
+        "compiled": "b47628befc50d377ef72881ce641667fb2b2529a3e332a9e1ec57ccbaadecc04",
+        "package": "168643c3565f11f9dd4318207ad9dfa4b772a5329c543716d8428ee7ef358638",
+        "test": "2aea92397dc9a79d627864e22e157127203bd03fd1a816ef5e6042b771eecb20"
+      }
+    ],
+    "repo": "iancoleman/strcase",
+    "source_hash": "665701331579d9b4a4fd3cc7584d1198cb23f7e972009711baaa68c40f86a528",
+    "src": [
+      "camel.go"
+    ],
+    "test": "camel_test.go",
+    "tests": [
+      "camel_test.go",
+      "snake_test.go"
+    ],
+    "title": "Fix ToLowerCamel with leading space",
+    "types": "string",
+    "role": "repair",
+    "note": "Leading whitespace makes lower camel start uppercase. Explicitly contrary to the named and documented result.",
+    "blind": "b8f80586d4",
+    "group": "main"
+  },
+  "579df9ae": {
+    "b": "3aa7ab69e0a64d46850bd86621feb0a92b5bd5be",
+    "c": "579df9ae122d10768f126b0a642a4a7262351a41",
+    "counts": [
+      13,
+      2,
+      2,
+      0,
+      0
+    ],
+    "entry": "camel.go",
+    "fn": "UpperCamelCase",
+    "hashes": [
+      {
+        "compiled": "8609153e2c5e8e21f5365008ff1ad2e09a5b87d7d9b5bbcedac27cb31e404fd7",
+        "package": "db51d53cdd18f9e3b2ea347b9d6b96bae8bec998de911bdcb773133efd77cefe",
+        "test": "59cc3e2de9efff1f68c753adf3163f8508315be2e3ae41a613b0824eb4fc913d"
+      },
+      {
+        "compiled": "54c6f00940620feae897ce8cde7f433b55771a5d73939a39c54bbc1fd4bc50de",
+        "package": "0cc1f01fd48bf4ee6147ac7855fe59953de5c4936fb06178e9d01dec2a7b313b",
+        "test": "6ec918a3fc8537ff33511d5064369fbb57d2b65d3ac46f706d4e22b4651cf911"
+      }
+    ],
+    "repo": "stoewer/go-strcase",
+    "source_hash": "e9470cf97aa6b8478bf78fbd56a490b47e1d0b1a9517949660542dc7bc026003",
+    "src": [
+      "camel.go"
+    ],
+    "test": "camel_test.go",
+    "tests": [
+      "camel_test.go"
+    ],
+    "title": "Fix Bug in camel case conversion (#11)",
+    "types": "string",
+    "role": "repair",
+    "note": "Acronym adjacent to a capitalized word loses a word boundary. Existing table tests initialisms and internal word capitalization separately. Boundary conventions are not uniquely specified.",
+    "blind": "1e2959957e",
+    "group": "main"
+  },
+  "ea50bfdd": {
+    "b": "29104279a1deab58b68e71ec6fb7bde93065399d",
+    "c": "ea50bfdd56397443ec47324f15d27f462ea665c7",
+    "counts": [
+      15,
+      5,
+      4,
+      0,
+      0
+    ],
+    "entry": "strutil/format.go",
+    "fn": "UpperWord",
+    "hashes": [
+      {
+        "compiled": "f91dad25cc386064e5916ad783db7c3c920a0787567829bf8e250e12a4fa1c24",
+        "package": "6a3e5ee8cf05e53d0adfd2e9a6817c6068d70c5ff4a4a8349d72df9978b1fbca",
+        "test": "6e540230b4c924d7e282b28087a53297924ffa6d94257ae04bf69c50c712cc77"
+      },
+      {
+        "compiled": "93c04bbc805763d3210fc3f06859e420fc5ec6a50ebcf94fa302f66ff94d3cb0",
+        "package": "3311d58633b4b0365dcc5fa0593ca9c3c586afd4a479bce95ed0a073c563859a",
+        "test": "5d93d134caaa31aa4dae7d82e7f5f9dd74544743cb42c440e3c54e70730d4a01"
+      }
+    ],
+    "repo": "gookit/goutil",
+    "source_hash": "007f7a82a686829239099d461c0d0a5c0e4d3d6cad84134759b72d9412e3076a",
+    "src": [
+      "strutil/format.go"
+    ],
+    "test": "strutil/format_test.go",
+    "tests": [
+      "strutil/format_test.go"
+    ],
+    "title": "fix(strutil): treat non-ASCII letters as part of a word in UpperWord (#386)",
+    "types": "string",
+    "role": "repair",
+    "note": "Non-ASCII lowercase letters break a word and change another letter inside it. Parent describes word initials.",
+    "blind": "ab9ef9fc37",
+    "group": "confirm"
+  },
+  "51b988f2": {
+    "b": "9dc9fae73bb2837e617a75890fd38cae30a014bd",
+    "c": "51b988f2c0a21d8d6f3f0fa62faa94344800affb",
+    "counts": [
+      7,
+      5,
+      3,
+      0,
+      0
+    ],
+    "entry": "progress/units.go",
+    "fn": "FormatBytes",
+    "hashes": [
+      {
+        "compiled": "a452ee77f915f33a59f0254ce218b2dcecbf7f3ecc6c1d8535c20c4950966832",
+        "package": "0cb86626f3e3ccfe6d943ee1e40c110dcb0c9c20803f41450aa0f02565a444d2",
+        "test": "5e7de02d60c02cdee58ce5071390ca4c52504fe1e4dfe7f1099dfc3bf3bfa979"
+      },
+      {
+        "compiled": "8c20ab6d5b7a6a81cb09d48b5e4b6ae8f28dc57fec6cbb2a3982d478d5e9edd2",
+        "package": "ce011a10c6191606de8df012122ddd33d03fa97c00682c4f7fed401ecda6477f",
+        "test": "b6cb816588c9cc7c3083d9145a137f12e213d527ddf3ab9c06eddfedd683e7c2"
+      }
+    ],
+    "repo": "jedib0t/go-pretty",
+    "source_hash": "3edb3c10c9ec16051f1ca51879d3152adfe68a6d81ac88383c36bfb2f848e6dc",
+    "src": [
+      "progress/units.go"
+    ],
+    "test": "progress/units_test.go",
+    "tests": [
+      "progress/units_test.go"
+    ],
+    "title": "progress: promote unit on rounding and handle negative values in FormatNumber (#443)",
+    "types": "int64",
+    "role": "convention",
+    "note": "Promoting at a rounded threshold is a formatting convention. The change title describes promotion without asserting a bug.",
+    "blind": "9683528d92",
+    "group": "contrast"
+  },
+  "40bf541c": {
+    "b": "d52b465e55e7d7ee8f040ea5a30f3355bf46f71e",
+    "c": "40bf541cde2525d6f62c860877790fbe918b67e1",
+    "counts": [
+      18,
+      12,
+      7,
+      0,
+      0
+    ],
+    "entry": "ordinals.go",
+    "fn": "Ordinal",
+    "hashes": [
+      {
+        "compiled": "dda63b997ea9141eeeab7dc19005034aacf882a2df576ff9fb6bdbb0a316231f",
+        "package": "57d001137b941be7cf7a546711047364b743bb29789df40e1917511cf1b4df18",
+        "test": "c0ea06ca0466e03f24ae61b73001fbe0525fa045cbc29e7154e127fc485627bb"
+      },
+      {
+        "compiled": "6d22ad5f618b34b50525b7335cf50353e51408f6d0367c309904a5e5149f05f8",
+        "package": "163622c076f136225dbd82a855008f34d43b19f179e5e150cb0a6183f40626b8",
+        "test": "a35c5f20d3c9ea189ed531f4bb63db62e1407239fc29c13749aeaa102d6e13f8"
+      }
+    ],
+    "repo": "dustin/go-humanize",
+    "source_hash": "c8bdbdf33ae7b24d8dc9d7996fb8e4120b991a572d1f86cd7b589e30be1326f9",
+    "src": [
+      "ordinals.go"
+    ],
+    "test": "ordinals_test.go",
+    "tests": [
+      "ordinals_test.go"
+    ],
+    "title": "fix: use absolute value for Ordinal suffixes",
+    "types": "int",
+    "role": "repair",
+    "note": "Signed rank suffixes disagree with English ordinals. No explicit negative scope in the parent examples.",
+    "blind": "15f8fa6c6b",
+    "group": "confirm"
+  },
+  "0f4d7952": {
+    "b": "a8e4eabdc6812fbe374a62c9715bf0cad9e7a0e8",
+    "c": "0f4d795286845b3debbb72fccfb547088ab466fb",
+    "counts": [
+      113,
+      1,
+      1,
+      0,
+      0
+    ],
+    "entry": "pluralize.go",
+    "fn": "Pluralize",
+    "hashes": [
+      {
+        "compiled": "0c2a4839fd3bffb73365e91f58c74ae308d472f9ce4ea8347eab7b65ecf81d09",
+        "package": "d81d5d4ce17ccc25005110e86f33e1ca124429d6d66de971a5c99b65da77d04a",
+        "test": "e47081088899a4705ba7cfe1cfb917f16879a83d2d46834e8bfa7d5f37c90aa2"
+      },
+      {
+        "compiled": "1766e826ce71c95775730d2fea5589a7c87a78cab26f061ac39128e3626f2ebe",
+        "package": "fd94311201ba4326575490010cc60a4990395a295e7dd30d2d2bf4c5db4d90df",
+        "test": "78c711d5fd1967077b5a973bd8ae778e54963c96bb2d906961002bb981f07d0a"
+      }
+    ],
+    "repo": "gobuffalo/flect",
+    "source_hash": "b080ce8626da28620aa116ba3a5b504333315ca5076c502393aef33bf81d5622",
+    "src": [
+      "plural_rules.go"
+    ],
+    "test": "flect_test.go",
+    "tests": [
+      "flect_test.go"
+    ],
+    "title": "fix plural of fox/foxes",
+    "types": "string",
+    "role": "repair",
+    "note": "An irregular ending is applied to the wrong English noun. English knowledge is external to tests.",
+    "blind": "ddeee43860",
+    "group": "confirm"
+  },
+  "172712df": {
+    "b": "a2962814081d69d15b15d5273f4c3402b891a47e",
+    "c": "172712df309ab72d4867cecaff82bdc9e32b4795",
+    "counts": [
+      4,
+      4,
+      2,
+      0,
+      0
+    ],
+    "entry": "mathutil/mathutil.go",
+    "fn": "Fibonacci",
+    "hashes": [
+      {
+        "compiled": "0d7160d642b350d8c61d40119c04e3feb529883605c73707fec35bad69a5e7da",
+        "package": "37efc6d95d15f5be3d7c98b8cd1609ea7581b8921afad13a63afb426a3c3b2ff",
+        "test": "e13de495982060ee3af77cbd49459ba77c6e80dc8603a126f4edc388ac18775f"
+      },
+      {
+        "compiled": "531404abc94f030f0007a866ea5f56a0a156a1e708f23e1404e1e44d51ee4822",
+        "package": "ceb27f0973df4c29153b5b4c685314d28b70ef4a9930a3eda8bf066aeff17506",
+        "test": "72e987a40723bfd54b1f70866fa351e8eaea07b34973d1e7e6fe5026121c473c"
+      }
+    ],
+    "repo": "duke-git/lancet",
+    "source_hash": "88608dc8b73dcafbc9935681df4922e22f3307b2f22a40089fc6c36e13862eea",
+    "src": [
+      "mathutil/mathutil.go"
+    ],
+    "test": "mathutil/mathutil_test.go",
+    "tests": [
+      "mathutil/mathutil_test.go"
+    ],
+    "title": "fix(mathutil): honour Fibonacci seeds at the first positions (#362)",
+    "types": "int int int",
+    "role": "repair",
+    "note": "The first two sequence positions ignore the supplied seeds while later positions use them. The tests used unit seeds.",
+    "blind": "7a55800d44",
+    "group": "confirm"
+  }
+}

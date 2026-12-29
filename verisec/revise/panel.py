@@ -42,6 +42,11 @@ def snapshot(d,p,rev,k):
     raw={f:data[rev+":"+f].decode("utf8").replace("\r\n","\n") for f in files}
     text=raw[entry]
     evidence=decl(text,fn,True)
+    if fn=="ToLowerCamel":evidence+="\n"+decl(text,"toCamelInitCase")
+    if fn=="UpperCamelCase":evidence+="\n"+decl(text,"camelCase")
+    if fn=="Pluralize":evidence+="\n"+decl(text[text.index("func (i Ident)"):],fn)
+    # Keep a one-line purpose and implementation. Strip documentation examples.
+    evidence="\n".join(l for j,l in enumerate(evidence.splitlines()) if j==0 or not l.lstrip().startswith("//"))
     if fn in ("Ellipsis","Fibonacci","UpperWord"):
         prefix='package main\n'
         if fn=="Ellipsis":prefix+='import "strings"\n'
@@ -77,7 +82,7 @@ def extract(k,text):
             if m:x,y=[int(m[1])],json.loads(m[2])
         if fn in ("Ellipsis","UpperWord","FormatBytes","Fibonacci"):
             m=re.search(r"(?:Eq|Equal)\((?:t, )?("+Q+r"|-?\d+), (?:strutil\.)?"+fn+r"\((.*?)\)\)",line)
-            if m:x,y=json.loads("["+m[2]+"]"),json.loads(m[1])
+            if m:x,y=json.loads("["+m[2]+"]",strict=False),json.loads(m[1])
         if x is not None:
             require(len(x)==len(types.split()),line)
             yield dict(x=x,y=y,line=n,digest=sha(line))
@@ -171,7 +176,7 @@ def collect(d):
         try:return curate(d,k,frame[k])
         except Exception as e:
             print(k,str(e),flush=True)
-            return dict(reason=str(e))
+            return dict(reason=str(e).splitlines()[0])
     with ThreadPoolExecutor(3) as pool:return dict(zip(LIST,pool.map(get,LIST)))
 
 if __name__=="__main__":
