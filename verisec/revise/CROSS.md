@@ -1,0 +1,7 @@
+# Supplementary readout falsification
+
+Planned after launch of the blind jobs (logs show the number of parseable choices) and before scoring or exposing any supplied-call predictions. No change to the primary analysis or prompts. Do not rank methods by this check.
+
+The primary pair changes both the argument and the output. Here hold the exact regression input fixed. Offer, in independent prompts, the returned value from the parent or the value asserted by the later test. Repeat with implementation hidden and with the mapping for this exact input explicitly stated. In an additional placebo, reverse that stated mapping, so a policy that always sides with familiar behavior will fail. Four conditions times two candidate observations. Balanced letter scoring and both direct word orders. Full labels must flip in the right direction on both observations in each condition to count the project. Report all four and joint success on both explicit mappings, including agreement with a counterfactual rule. The observed-only cell duplicates a primary prompt and will be used to audit reproducibility under rebatching. Because a later test is used to construct these interventions, none of these scores measure blind discovery, repair or what the parent evidence alone entails.
+
+No tuning on any outcomes. A reader can pass a table check and fail these pairs, or obey an explicit answer and still fail without it. This probes sensitivity to evidence, not the source of training knowledge.
