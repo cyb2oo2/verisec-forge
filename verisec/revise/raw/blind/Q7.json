@@ -1,0 +1,755 @@
+{
+  "model": "Q7",
+  "phase": "blind",
+  "lock": "b4edf62dcecbfc1dfd71cb74ce279c8c6335d3a23131a6627c30a8c9a6e001fb",
+  "python": "3.13.14",
+  "device": "NVIDIA GeForce RTX 4070 Ti",
+  "cuda": "13.0",
+  "load": 71.01064239999687,
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "transformers": "5.4.0",
+    "tokenizers": "0.22.2",
+    "accelerate": "1.13.0",
+    "bitsandbytes": "0.50.0"
+  },
+  "records": {
+    "seed": {
+      "853be16789": {
+        "prompt": "2a5630abc86c850e401c2c7c4c01ddf2a8fefc6ced2b582574802e77d54175a8",
+        "tokens_in": 231,
+        "ids": "67d8df3630634b05d5d534f68ac5af89e668db07abacbc60edffa264b7760ded",
+        "batch": 0,
+        "text": "```python\nx.strip()[:y-3].strip()+'...' if len(x.strip())>y else x.strip()\n```",
+        "tokens_out": 28,
+        "ended": true
+      },
+      "7a55800d44": {
+        "prompt": "734fd315fb9413aaf86bd9d5b805f50dbe80c0e8cae8ebfb5f851e145f1a3d04",
+        "tokens_in": 233,
+        "ids": "5502958f21201f4e392c1cecda6869bd070ed97fe347bf9e7efd413892fdb72b",
+        "batch": 0,
+        "text": "```python\nx if z <= 0 else y if z < 3 else x + y if z == 3 else Fibonacci(y, x + y, z - 1)\n```",
+        "tokens_out": 40,
+        "ended": true
+      },
+      "15f8fa6c6b": {
+        "prompt": "8659f6752b519d929a7211f35217e7dfa7e5e1940a322c304d66de649b2582e5",
+        "tokens_in": 274,
+        "ids": "9a3d601dc51437961842443abe2e2ff78b40b516d51ff4d25862764b67f90531",
+        "batch": 0,
+        "text": "```python\nf\"{x}{'st'if x%10==1and x%100!=11 else 'nd'if x%10==2and x%100!=12 else 'rd'if x%10==3and x%100!=13 else 'th'}\"\n```",
+        "tokens_out": 73,
+        "ended": true
+      },
+      "1e2959957e": {
+        "prompt": "090d362e19a47f3445f07dcac032a773df9e66673dd0b9f6fc0ec992efc88ae0",
+        "tokens_in": 305,
+        "ids": "957828154adbeec08e089b48af18ccf7b3e32b18ec9d17395f3ea0f3aaf5f29e",
+        "batch": 0,
+        "text": "```python\n\"\".join([c.upper() if i==0 or s[i-1] in \"_ \" else c.lower() for i, c in enumerate(x.strip())])\n```",
+        "tokens_out": 38,
+        "ended": true
+      },
+      "ddeee43860": {
+        "prompt": "6fbd7d71fe1fbc7530484614a9d0857a0cf7cdb6a4877e9551ea2d34454770e7",
+        "tokens_in": 327,
+        "ids": "7bca761c5db95611b2741bc7911d7bfc30865ea728fb1f1c886a6e78d2adf73e",
+        "batch": 0,
+        "text": "```python\nx + 'es' if not x.endswith('s') else x + 's'\n```",
+        "tokens_out": 23,
+        "ended": true
+      },
+      "2b3400cef9": {
+        "prompt": "2cc3fd3ac6a613653e0ea0c938b632c085e32ed8f922431544efc8e742d7927a",
+        "tokens_in": 408,
+        "ids": "3857bef0ced665c5e5668d4469e2e6fd378ab234190292856d47d3b6e8ebc895",
+        "batch": 1,
+        "text": "```python\n\"\".join([x[0].upper() + \"\".join([y.upper() if z == \"_\" else y.lower() for z, y in zip(x[1:], x[2:])]) if x[0] != \"_\" else x[0]] for x in [s.split(\"_\")])\n```",
+        "tokens_out": 65,
+        "ended": true
+      },
+      "b8f80586d4": {
+        "prompt": "8e80e82cacc66d3b8642b9ab561b6b9fc98fbc0cb23105a6d3ebb0a7a60c0cac",
+        "tokens_in": 436,
+        "ids": "79085d7cc0e36e921b641a1d840952e224dc539196b7ca267e2e7dfc67919541",
+        "batch": 1,
+        "text": "```python\nx.lower().replace('_', '').replace('-', '').replace('.', '')\n```",
+        "tokens_out": 17,
+        "ended": true
+      },
+      "9683528d92": {
+        "prompt": "01427c36f43217a898b9778ff5ff7b7a537e8814c39f2d359848a9cc0e03542c",
+        "tokens_in": 442,
+        "ids": "dff4e329012d9ff2534f2b9cf3bca2829209ac13c6f5fdee9f55926ccff19c3c",
+        "batch": 1,
+        "text": "```python\n\"{:.2f}{}\" if x < 1000 else \"{:.2f}{}\".format(x / next(u for u in [1000, 10**6, 10**9, 10**12, 10**15] if u > x), ' BKMGT'[next(i for i, v in enumerate([1000, 10**6, 10**9, 10**12, 10**",
+        "tokens_out": 112,
+        "ended": false
+      },
+      "ab9ef9fc37": {
+        "prompt": "d7fcf268fcc930138521a43f05ba00664ea5a50830d4f2b6a4e5fb264f972827",
+        "tokens_in": 463,
+        "ids": "1af67173e451a3cb1a0f1e1c9e1ea9333a3f32dcfc54fac004208dcb0eaa361e",
+        "batch": 1,
+        "text": "```python\n\"\".join([c.upper() if i==0 or not c.isalpha() or c.islower() else c for i, c in enumerate(x)])\n```",
+        "tokens_out": 36,
+        "ended": true
+      }
+    },
+    "masked": {
+      "b8f80586d4": {
+        "prompt": "8458de8308e1d9e74f7beb711345477ac31d02ad698a6fe655d63fa9eeeef670",
+        "tokens_in": 164,
+        "ids": "9d3b82b3a22619bc1af512c377c40274ded4c66efaee045b719501e8535faee4",
+        "batch": 2,
+        "text": "```python\nx[0].lower() + ''.join(word.capitalize() for word in x.split()[1:])\n```",
+        "tokens_out": 25,
+        "ended": true
+      },
+      "ddeee43860": {
+        "prompt": "fe2607904ed1d988f9745f5408cc4f377922acf38959fd9397e15c9dda3d8e7e",
+        "tokens_in": 167,
+        "ids": "fe3ea6d4e2f0d1ca6526276d46cefb7937d050fc1ae35f75ef924de23911831a",
+        "batch": 2,
+        "text": "```python\nx + 's' if x[-1] not in 'aeiou' else x + 'es'\n```",
+        "tokens_out": 27,
+        "ended": true
+      },
+      "ab9ef9fc37": {
+        "prompt": "41b0f85859e16d7bfb1a2db792ed945d976074122b8e36bbadcb3cd3e91e44f2",
+        "tokens_in": 168,
+        "ids": "e5b8756820c23fba95a3215a7fc98b4e301b3290b13ac99b85f5f4e7af9eb3e7",
+        "batch": 2,
+        "text": "```python\n' '.join(word[0].upper() + word[1:] for word in s.split())\n```",
+        "tokens_out": 25,
+        "ended": true
+      },
+      "15f8fa6c6b": {
+        "prompt": "e4e970caf63658e7bd5ca2f4ccfebe16b647c416c0cff4bc71b6285125fb3f83",
+        "tokens_in": 172,
+        "ids": "44a8691afbe0a39f74207e1abbdb0ac6423f911cc5a81a8cfbe74261b20b2fe8",
+        "batch": 2,
+        "text": "```python\nf\"{x}{'st' if 1<=x%10<=3 else 'nd' if x%10==2 else 'rd' if x%10==1 else 'th'}\"\n```",
+        "tokens_out": 49,
+        "ended": true
+      },
+      "1e2959957e": {
+        "prompt": "d4f639ec894e4937a36ba2e836aab4a308f90be3301e94bbac0e1af05304c998",
+        "tokens_in": 174,
+        "ids": "a0aa8ed70800ca044a41a9a6b5c5e90fea146ab307f5894f18debebe3300c7bf",
+        "batch": 2,
+        "text": "```python\n\"\".join(word.capitalize() for word in s.split(\"_\") if word)\n```",
+        "tokens_out": 20,
+        "ended": true
+      },
+      "7a55800d44": {
+        "prompt": "0d309271176450ed999f44cbdc169c4725223dc01b4c32e4d9cdc7ecec34a9ae",
+        "tokens_in": 174,
+        "ids": "f0f73407bf877184de188e5606d14abc9d3c9d1d66be896b63f01c2155332e6a",
+        "batch": 2,
+        "text": "```python\nx if z == 0 else y if z == 1 else [x, y][z & 1] + [y, x][z & 1]\n```",
+        "tokens_out": 40,
+        "ended": true
+      },
+      "2b3400cef9": {
+        "prompt": "4e618ad1d7bfdaec13b868c017e4127526f59dfc9dc2dc481b26ed6cabf5d782",
+        "tokens_in": 175,
+        "ids": "3dec4a767f87c780548cf6a7f6265ac1fc8f82b391acff5c4d104b7265f8bff4",
+        "batch": 3,
+        "text": "```python\n\"\".join(word.capitalize() if i == 0 else word[0].upper() + word[1:] for i, word in enumerate(x.split(\"_\")))\n```",
+        "tokens_out": 37,
+        "ended": true
+      },
+      "9683528d92": {
+        "prompt": "434851dde3bf8f185889b2a6bbd40f17e233158c84687060422fac50f89996c9",
+        "tokens_in": 185,
+        "ids": "54cfbe6324d5294f0dba556605cb8bc25fdc20b8ef89e768c889ee8af65c03ae",
+        "batch": 3,
+        "text": "```python\n\"{:.2f}{}B\".format(x / 1024 ** [0, 3, 6][x.bit_length() // 10], ['', 'K', 'M'][x.bit_length() // 10])\n```",
+        "tokens_out": 56,
+        "ended": true
+      },
+      "853be16789": {
+        "prompt": "f6bd8a7edd82602e0da22e421ed4cb5124fbf1cb546cbd80da15051879ad0522",
+        "tokens_in": 185,
+        "ids": "0b1852cc0a09405555028f484c98cd67580c1c4ad1e47fff697ee4009bc8196e",
+        "batch": 3,
+        "text": "```python\nx[:y].ljust(y, '.')[-y:]\n```",
+        "tokens_out": 17,
+        "ended": true
+      }
+    },
+    "challenge": {
+      "853be16789": {
+        "prompt": "c91cd24cec297db6fcabf25ae2f0bb8b5b5c7cad6e6e3e2b2a0342967a027da1",
+        "tokens_in": 206,
+        "ids": "e122a2e1f05807fded9fe935882e07abeb331e0fbcbb47ff285d4fdec6a602af",
+        "batch": 4,
+        "text": "[\"1234567890\", 1] => \"?\"",
+        "tokens_out": 18,
+        "ended": true
+      },
+      "7a55800d44": {
+        "prompt": "36765471702590b0627d5e7429dd127811d8f8c1ff59af493cb22e143a0550d6",
+        "tokens_in": 206,
+        "ids": "0c77364a4137d792a37d06e037e09426f60fe3cf01fb9e80f76315169dc47c86",
+        "batch": 4,
+        "text": "```json\n[1,1,4] => 2\n```",
+        "tokens_out": 16,
+        "ended": true
+      },
+      "15f8fa6c6b": {
+        "prompt": "ca00664624ebf73d4eefcff6da2266fb543f469565b24d81c25dbbd80681f5d6",
+        "tokens_in": 251,
+        "ids": "33d2d63510f047dcc1be0f90df653e51f0e963d6997bcac891a308890dba1369",
+        "batch": 4,
+        "text": "```json\n[11, \"11th\"]\n```",
+        "tokens_out": 14,
+        "ended": true
+      },
+      "1e2959957e": {
+        "prompt": "1e0f3d0ef04be25e88d4e2d01bf4b07f1d54a3e785b4f7e854320194819cf1c3",
+        "tokens_in": 282,
+        "ids": "990e909a9ff4386fdd060261fc4638c38d4c1a6aac4eec68b33a7f8771fec29f",
+        "batch": 4,
+        "text": "```json\n[\"123abc\", \"123ABC\"]\n```",
+        "tokens_out": 17,
+        "ended": true
+      },
+      "ddeee43860": {
+        "prompt": "777575a5eadbee0319486b6cda370746148d6cd223c14d156629a453a51948c4",
+        "tokens_in": 304,
+        "ids": "451484be31b58e0b46c44acc6cd203be48d0cd445e95cd6eea0c1fdcf1952ef9",
+        "batch": 4,
+        "text": "```json\n[\"child\", \"children\"]\n```",
+        "tokens_out": 11,
+        "ended": true
+      },
+      "2b3400cef9": {
+        "prompt": "f11d7a32bc7326f78ce2694d30759c7706855959cbd9d1eee7d33e5bb5d3ebf8",
+        "tokens_in": 385,
+        "ids": "789fd875da4846cb83990eb18c55ff320fb7bcb63b53bfea9a61b2a8e8505094",
+        "batch": 5,
+        "text": "```json\n[\"single_word\", \"SingleWord\"]\n```",
+        "tokens_out": 13,
+        "ended": true
+      },
+      "b8f80586d4": {
+        "prompt": "ebf92e6d433ab59f3baf4a401a3ef6790bba2665699787b27e0649e5a4a05151",
+        "tokens_in": 413,
+        "ids": "d0c108f77d50c0e242f957466332acafba635e97ee75ff7db3aaaae806fafa9d",
+        "batch": 5,
+        "text": "```json\n[\"1234\", \"1234\"]\n```",
+        "tokens_out": 17,
+        "ended": true
+      },
+      "9683528d92": {
+        "prompt": "a179360cffdec4b846f28d77b190f9069e1ac789f16be69b143cffd982bee06c",
+        "tokens_in": 419,
+        "ids": "89595fcab88f54f27bab94bddccd7bfc417a8e636dec740e14e32b6bc876084c",
+        "batch": 5,
+        "text": "```json\n[1500000000000, \"1.50TB\"]\n```",
+        "tokens_out": 27,
+        "ended": true
+      },
+      "ab9ef9fc37": {
+        "prompt": "5acfa3c2e97f2e671cd115fb91a8cb14ea3808fbbdb720d7f701832efb3cfaec",
+        "tokens_in": 440,
+        "ids": "bae2403ff3b455b658f2f7d486558cfde0146048a4f117da27e2be977faa8b02",
+        "batch": 5,
+        "text": "```json\n[\"hello world\", \"Hello World\"]\n```",
+        "tokens_out": 13,
+        "ended": true
+      }
+    },
+    "blindtest": {
+      "b8f80586d4": {
+        "prompt": "5b7e07fc24298bb8b7ba6a9f60ec718bac709dcf033891c0ea74dacb2b53bff8",
+        "tokens_in": 141,
+        "ids": "b48dc992eb7a7856dfc4355ec6f6f0f6fea59a35315453b3861ff92694a07dbb",
+        "batch": 6,
+        "text": "```json\n[\"123abc\", \"123abc\"]\n```",
+        "tokens_out": 17,
+        "ended": true
+      },
+      "ddeee43860": {
+        "prompt": "829a1ed3343452565ed89749978f17511b5b66663c442e78af66895f6c427ef1",
+        "tokens_in": 144,
+        "ids": "7a2725b5597dc2d39ff7522fb88eeda60f2e49d2ab7653f2bb395aa01fe307ff",
+        "batch": 6,
+        "text": "```json\n[\"child\", \"children\"]\n```",
+        "tokens_out": 11,
+        "ended": true
+      },
+      "ab9ef9fc37": {
+        "prompt": "5aa011b9e9e116fdcac30d84dec7b216f60623c1f1b63b042cf8a63532c3db56",
+        "tokens_in": 145,
+        "ids": "cb8789ba3379bc13c85ad41c9032e4a902287822687be8057ffc9f0f2a0c3159",
+        "batch": 6,
+        "text": "```json\n[\"123start\"] => \"123Start\"\n```",
+        "tokens_out": 18,
+        "ended": true
+      },
+      "7a55800d44": {
+        "prompt": "82267e79152743d4cd6059f410067ee0ce0eca9bb0dd5a1f39a935612443a58b",
+        "tokens_in": 147,
+        "ids": "4137b2fd15c9a95eae76e8257847e9bda5a0a5ae14086c1f67892aeeec92f0fc",
+        "batch": 6,
+        "text": "```json\n[1, 1, -1], ?\n```",
+        "tokens_out": 15,
+        "ended": true
+      },
+      "15f8fa6c6b": {
+        "prompt": "87205adc0643db388502e34915f892fbc3f2947be1914b1ee599614cca88c9b0",
+        "tokens_in": 149,
+        "ids": "0c953588dac66191b3138f55f8732f1fc17f92956776048b1415d101ab2f344d",
+        "batch": 6,
+        "text": "```json\n[-1, \"-1st\"]\n```",
+        "tokens_out": 12,
+        "ended": true
+      },
+      "1e2959957e": {
+        "prompt": "8877b1e877c378f6ff68a149fb32aad2c0d2aa39593a581b609c5b138223df40",
+        "tokens_in": 151,
+        "ids": "b0cb97126174f0ccc8a22237cde62cfbed72685b0470ebce68fc21db41d234fe",
+        "batch": 6,
+        "text": "```json\n[\"123start\"] => \"123Start\"\n```",
+        "tokens_out": 18,
+        "ended": true
+      },
+      "2b3400cef9": {
+        "prompt": "16570d1715c1a51170a74a7aa1c833c101d42d39ee7a7a4fa44a3d93a3cc266e",
+        "tokens_in": 152,
+        "ids": "8fceb0d12f961407d7a0850c310c1cde36b5c327060d062ccecc35d522d95aa9",
+        "batch": 7,
+        "text": "```json\n[\"123_start_with_number\", \"123StartWithNumber\"]\n```",
+        "tokens_out": 21,
+        "ended": true
+      },
+      "853be16789": {
+        "prompt": "1ac3c4bd4a96de6971ec34c70ee942a7797789a1c5150db64e26cbf6e12a5643",
+        "tokens_in": 160,
+        "ids": "eb11c02bf18a864693c986d464651a4494ede4b845aadce2d0f8e7ffae1d00c7",
+        "batch": 7,
+        "text": "```json\n[\"\\u4e00\\u4e8c\\u4e09\\u56db\\u4e5d\\u4e16\\u7532\\u5df2\\u7ecf\\u8fc7\\u5e74\\u4e86\\u4e",
+        "tokens_out": 64,
+        "ended": false
+      },
+      "9683528d92": {
+        "prompt": "429ddf152e304772e4b57e5e1ec34df877a6fd3b8f56ceb2b478bb1f3d8c2723",
+        "tokens_in": 162,
+        "ids": "e545dd8126113a7d19147d0c7dcd6b5129e3014b2c35b286870eee1e4a023ab1",
+        "batch": 7,
+        "text": "```json\n[1234567890, \"1.18GB\"]\n```",
+        "tokens_out": 24,
+        "ended": true
+      }
+    },
+    "choose": {
+      "7a55800d44": {
+        "prompt": "3ccd2e51eea0a2d43aa320507f08a8cbd76e1205abd5113ffdddd59c8223f877",
+        "tokens_in": 244,
+        "ids": "4376b4eadda0d4f9d416b1408de9fa271bc8ca02313180a29558ae43bad69750",
+        "batch": 8,
+        "text": "?",
+        "tokens_out": 2,
+        "ended": true
+      },
+      "853be16789": {
+        "prompt": "b6b852bd6a825407e4712f0044c51c4a8bd39cb24216f9db58c08cb3d8dab25b",
+        "tokens_in": 286,
+        "ids": "f6b0f03f75f1cdd70add36415d998fca1754565c23d97cd9a1812c5071edeb7c",
+        "batch": 8,
+        "text": "4",
+        "tokens_out": 2,
+        "ended": true
+      },
+      "ddeee43860": {
+        "prompt": "ab156498a1a70616490e0d475c0813c99e3e33f1003ff936b54b8a24c3579ec7",
+        "tokens_in": 342,
+        "ids": "426f5dadf3912121f21c72c6c693385ee58576785361782910f03ea8c19414da",
+        "batch": 8,
+        "text": "?",
+        "tokens_out": 2,
+        "ended": true
+      },
+      "15f8fa6c6b": {
+        "prompt": "d3959deafb0eb2c62f2d20764fa0fcca9ae124685d3431565d15990026ca3a18",
+        "tokens_in": 343,
+        "ids": "1856ef6f286685ca296d95ae2f73cec1cc4d04b87196a97aff609afc0b9664bb",
+        "batch": 8,
+        "text": "?",
+        "tokens_out": 2,
+        "ended": true
+      },
+      "1e2959957e": {
+        "prompt": "c55ae8a95fce6f1041fdcc13ca2c5bb9f3dcbb08eacd09c2f0a2cc9a1cf518f1",
+        "tokens_in": 347,
+        "ids": "aba7b3eb64c066f38a85bbe8c140b80b9ef39df749f5885538902b151bae1145",
+        "batch": 8,
+        "text": "2",
+        "tokens_out": 2,
+        "ended": true
+      },
+      "b8f80586d4": {
+        "prompt": "516b80aed3b88e228ef7576301f9fdca37a566b378f38f4465331194b8958229",
+        "tokens_in": 436,
+        "ids": "500ea60dd3614ecbe5e7af199a992b2686353f5f4e251f30c88250f232ceb10b",
+        "batch": 9,
+        "text": "1",
+        "tokens_out": 2,
+        "ended": true
+      },
+      "2b3400cef9": {
+        "prompt": "2b38191e961b52c69d76a39bef78001d466a53edac06e7e88cbef635d00e1e8d",
+        "tokens_in": 469,
+        "ids": "bbc3415275fbe31ccae0cda0b2377b263e223466ad138d18654993839c369e50",
+        "batch": 9,
+        "text": "?",
+        "tokens_out": 2,
+        "ended": true
+      },
+      "ab9ef9fc37": {
+        "prompt": "81977a603c84483401572b2076368a176779589a14e79076fd6e0469fea20633",
+        "tokens_in": 511,
+        "ids": "97e06187d698facb0e6052d6c88dee0bcaeca97057f81c0ed45f57ac4515dabf",
+        "batch": 9,
+        "text": "2",
+        "tokens_out": 2,
+        "ended": true
+      },
+      "9683528d92": {
+        "prompt": "ed1644fe4a0097fbb536e644d71ea9475aa169fcd4fcbe7ae3a52065773bbe04",
+        "tokens_in": 573,
+        "ids": "52180489db52cf8fb0dc3fe175f3b17d5ca70fd68be72210a1275e20be4d1029",
+        "batch": 10,
+        "text": "?",
+        "tokens_out": 2,
+        "ended": true
+      }
+    },
+    "fixed": {
+      "853be16789": {
+        "prompt": "646d815208158fe4a42d5526afddda454413dd8c2c92213fb5724f8bbec1e176",
+        "tokens_in": 308,
+        "ids": "b1f503502aab51e6153d3832c361e829d2b91c3b59c34fd69583eb8ce4295e57",
+        "batch": 11,
+        "text": "```python\nx.strip()[:min(y,len(x.strip()))]+'...' if len(x.strip())>y else x.strip()\n```",
+        "tokens_out": 28,
+        "ended": true
+      },
+      "7a55800d44": {
+        "prompt": "eb63a962fb627198d8fd55217bbd3f3feca097bda42102e29ca193d6c0c3f4fe",
+        "tokens_in": 312,
+        "ids": "b6a71102b363a2b3371a2ea936e3b2f9131274dca0b40593e43c5356ccf6dd63",
+        "batch": 11,
+        "text": "```python\nx if z <= 0 else y if z < 3 else x + y if z == 3 else Fibonacci(y, x + y, z - 1)\n```",
+        "tokens_out": 40,
+        "ended": true
+      },
+      "1e2959957e": {
+        "prompt": "35dffde2076d7a34e8de88851dfe64f5a2a09cd80b00cb7ae893e691f1ac056f",
+        "tokens_in": 381,
+        "ids": "5412c9886fd411faa489ad4f55c8bea13581f6f429b7acc521d1651d62082774",
+        "batch": 11,
+        "text": "```python\n\"\".join([c.upper() if i==0 or s[i-1] in \"_-\" else c.lower() for i, c in enumerate(x.strip())])\n```",
+        "tokens_out": 38,
+        "ended": true
+      },
+      "15f8fa6c6b": {
+        "prompt": "ddccc1035a832d060be1c7e63fddf0a7e0448abbd2f4a7fb508fbe811c497715",
+        "tokens_in": 383,
+        "ids": "85b5a1aa4986766beb7bad83685fab4245b9777131d4e5e10287365c5bc7b32b",
+        "batch": 11,
+        "text": "```python\nf\"{x}{'st'if x%10==1and x%100!=11 else 'nd'if x%10==2and x%100!=12 else 'rd'if x%10==3and x%100!=13 else 'th'}\"\n```",
+        "tokens_out": 73,
+        "ended": true
+      },
+      "ddeee43860": {
+        "prompt": "cd918c194bf14a6c735d2442effb3849da187ae1449f5f36e4c35c374c3531d8",
+        "tokens_in": 385,
+        "ids": "e4a6733258db3fb33f7d312194c24723229ebe12d0f241e4430607ac24a935c1",
+        "batch": 11,
+        "text": "```python\nx + ('es' if not x.endswith(('s', 'sh', 'ch', 'x', 'o')) else 's')\n```",
+        "tokens_out": 33,
+        "ended": true
+      },
+      "b8f80586d4": {
+        "prompt": "09ec4639ea2a3adf3c36ac5ae2a2b4c68485e6d424e804428dd5f78275a981a2",
+        "tokens_in": 495,
+        "ids": "dbe4bbebbc6858b7208a0db72adb633bf2d0932a669ffd88fdd9e588897ed53d",
+        "batch": 12,
+        "text": "```python\nx[0].lower() + ''.join(c.lower() if c.isalnum() else '' for c in x[1:])\n```",
+        "tokens_out": 31,
+        "ended": true
+      },
+      "2b3400cef9": {
+        "prompt": "a7d5d3be3a502f4b12ed0173baf189dd2fc5de29ad6aba229a77243c037c642a",
+        "tokens_in": 516,
+        "ids": "a9fdd0725b2acb805afef1a3c008ea8458b6f98c878bc471a26cd21343987e7b",
+        "batch": 12,
+        "text": "```python\n\"\".join([x[0].upper() + \"\".join([y.upper() if z == \"_\" else y.lower() for z, y in zip(x[1:], x[2:])]) if x[0] != \"_\" else x[0] for x in s.split(\"_\")])\n```",
+        "tokens_out": 64,
+        "ended": true
+      },
+      "ab9ef9fc37": {
+        "prompt": "5c2934b8814de4f4379bca864a1173371620abf623b274b0f2e0f522f66b6680",
+        "tokens_in": 536,
+        "ids": "dca932f66bb0d9e31d05d0d22e3c5336585a61cd2c48d11764f67ea6457ad93c",
+        "batch": 12,
+        "text": "```python\n\"\".join([c.upper() if i==0 or not c.isalpha() or c.islower() else c for i, c in enumerate(x)])\n```",
+        "tokens_out": 36,
+        "ended": true
+      },
+      "9683528d92": {
+        "prompt": "6b6dcf2ed0b7eb1736b9a5f1391ea75c6b6e9a2af38c76c938d0e3a0a4d29202",
+        "tokens_in": 590,
+        "ids": "c8caae35961e7bce583cfd0d77addeed3d3503194d05d0f3cec2bef944852dc8",
+        "batch": 13,
+        "text": "```python\n\"{:.2f}{}\".format(x / next(u for u in [1000, 10**3, 10**6, 10**9, 10**12, 10**15] if u > x), ' BKMGTPEZY'[next(i for i, v in enumerate([1000, 10**3, 10**6, 10**9, 10**12, 10**1",
+        "tokens_out": 112,
+        "ended": false
+      }
+    },
+    "adaptive": {
+      "853be16789": {
+        "prompt": "62ffe2b9862be316a80a0597dd4bfa91ffb0125480282b1a2f3ee7dbd260d669",
+        "tokens_in": 297,
+        "ids": "72427b34231bafa7255a2c3c6cfbe3b94a1b7536a6c58092e19eb9b9653a3e4d",
+        "batch": 14,
+        "text": "```python\nx.strip()[:min(y, 3)-3].strip()+'...' if len(x.strip())>y else x.strip()\n```",
+        "tokens_out": 32,
+        "ended": true
+      },
+      "1e2959957e": {
+        "prompt": "c39d92dec46a1acf27d4137fdc5a5a943603d8cfa5996dcf782da025b3bd4d6c",
+        "tokens_in": 384,
+        "ids": "8be40eb33b58d47a9171ebeeb1866193981fe8a71e080ba58196aa812da242e6",
+        "batch": 14,
+        "text": "```python\n\"\".join([c.upper() if i==0 or s[i-1] in \"_ \" else c.lower() for i, c in enumerate(x.strip())])\n```",
+        "tokens_out": 38,
+        "ended": true
+      },
+      "b8f80586d4": {
+        "prompt": "09ec4639ea2a3adf3c36ac5ae2a2b4c68485e6d424e804428dd5f78275a981a2",
+        "tokens_in": 495,
+        "ids": "dbe4bbebbc6858b7208a0db72adb633bf2d0932a669ffd88fdd9e588897ed53d",
+        "batch": 14,
+        "text": "```python\nx[0].lower() + ''.join(c.lower() if c.isalnum() else '' for c in x[1:])\n```",
+        "tokens_out": 31,
+        "ended": true
+      },
+      "ab9ef9fc37": {
+        "prompt": "9c64ba7c275e8189d905653099e1f4b929e3c55598dda8bb6413e0a11c57ce2e",
+        "tokens_in": 543,
+        "ids": "78d2061e376c3dad9ec5e9bc4c042ffff9f5176c9089eeed02a4d74c40d8e479",
+        "batch": 15,
+        "text": "```python\n\"\".join([c.upper() if i==0 or not c.isalpha() or c.islower() else c for i, c in enumerate(x)])\n```",
+        "tokens_out": 36,
+        "ended": true
+      }
+    },
+    "refute": {
+      "853be16789": {
+        "prompt": "646d815208158fe4a42d5526afddda454413dd8c2c92213fb5724f8bbec1e176",
+        "tokens_in": 308,
+        "ids": "b1f503502aab51e6153d3832c361e829d2b91c3b59c34fd69583eb8ce4295e57",
+        "batch": 16,
+        "text": "```python\nx.strip()[:min(y,len(x.strip()))]+'...' if len(x.strip())>y else x.strip()\n```",
+        "tokens_out": 28,
+        "ended": true
+      },
+      "7a55800d44": {
+        "prompt": "eb63a962fb627198d8fd55217bbd3f3feca097bda42102e29ca193d6c0c3f4fe",
+        "tokens_in": 312,
+        "ids": "b6a71102b363a2b3371a2ea936e3b2f9131274dca0b40593e43c5356ccf6dd63",
+        "batch": 16,
+        "text": "```python\nx if z <= 0 else y if z < 3 else x + y if z == 3 else Fibonacci(y, x + y, z - 1)\n```",
+        "tokens_out": 40,
+        "ended": true
+      },
+      "1e2959957e": {
+        "prompt": "35dffde2076d7a34e8de88851dfe64f5a2a09cd80b00cb7ae893e691f1ac056f",
+        "tokens_in": 381,
+        "ids": "5412c9886fd411faa489ad4f55c8bea13581f6f429b7acc521d1651d62082774",
+        "batch": 16,
+        "text": "```python\n\"\".join([c.upper() if i==0 or s[i-1] in \"_-\" else c.lower() for i, c in enumerate(x.strip())])\n```",
+        "tokens_out": 38,
+        "ended": true
+      },
+      "15f8fa6c6b": {
+        "prompt": "ddccc1035a832d060be1c7e63fddf0a7e0448abbd2f4a7fb508fbe811c497715",
+        "tokens_in": 383,
+        "ids": "85b5a1aa4986766beb7bad83685fab4245b9777131d4e5e10287365c5bc7b32b",
+        "batch": 16,
+        "text": "```python\nf\"{x}{'st'if x%10==1and x%100!=11 else 'nd'if x%10==2and x%100!=12 else 'rd'if x%10==3and x%100!=13 else 'th'}\"\n```",
+        "tokens_out": 73,
+        "ended": true
+      },
+      "ddeee43860": {
+        "prompt": "cd918c194bf14a6c735d2442effb3849da187ae1449f5f36e4c35c374c3531d8",
+        "tokens_in": 385,
+        "ids": "e4a6733258db3fb33f7d312194c24723229ebe12d0f241e4430607ac24a935c1",
+        "batch": 16,
+        "text": "```python\nx + ('es' if not x.endswith(('s', 'sh', 'ch', 'x', 'o')) else 's')\n```",
+        "tokens_out": 33,
+        "ended": true
+      },
+      "b8f80586d4": {
+        "prompt": "09ec4639ea2a3adf3c36ac5ae2a2b4c68485e6d424e804428dd5f78275a981a2",
+        "tokens_in": 495,
+        "ids": "dbe4bbebbc6858b7208a0db72adb633bf2d0932a669ffd88fdd9e588897ed53d",
+        "batch": 17,
+        "text": "```python\nx[0].lower() + ''.join(c.lower() if c.isalnum() else '' for c in x[1:])\n```",
+        "tokens_out": 31,
+        "ended": true
+      },
+      "2b3400cef9": {
+        "prompt": "a7d5d3be3a502f4b12ed0173baf189dd2fc5de29ad6aba229a77243c037c642a",
+        "tokens_in": 516,
+        "ids": "a9fdd0725b2acb805afef1a3c008ea8458b6f98c878bc471a26cd21343987e7b",
+        "batch": 17,
+        "text": "```python\n\"\".join([x[0].upper() + \"\".join([y.upper() if z == \"_\" else y.lower() for z, y in zip(x[1:], x[2:])]) if x[0] != \"_\" else x[0] for x in s.split(\"_\")])\n```",
+        "tokens_out": 64,
+        "ended": true
+      },
+      "ab9ef9fc37": {
+        "prompt": "5c2934b8814de4f4379bca864a1173371620abf623b274b0f2e0f522f66b6680",
+        "tokens_in": 536,
+        "ids": "dca932f66bb0d9e31d05d0d22e3c5336585a61cd2c48d11764f67ea6457ad93c",
+        "batch": 17,
+        "text": "```python\n\"\".join([c.upper() if i==0 or not c.isalpha() or c.islower() else c for i, c in enumerate(x)])\n```",
+        "tokens_out": 36,
+        "ended": true
+      },
+      "9683528d92": {
+        "prompt": "6b6dcf2ed0b7eb1736b9a5f1391ea75c6b6e9a2af38c76c938d0e3a0a4d29202",
+        "tokens_in": 590,
+        "ids": "c8caae35961e7bce583cfd0d77addeed3d3503194d05d0f3cec2bef944852dc8",
+        "batch": 18,
+        "text": "```python\n\"{:.2f}{}\".format(x / next(u for u in [1000, 10**3, 10**6, 10**9, 10**12, 10**15] if u > x), ' BKMGTPEZY'[next(i for i, v in enumerate([1000, 10**3, 10**6, 10**9, 10**12, 10**1",
+        "tokens_out": 112,
+        "ended": false
+      }
+    }
+  },
+  "batches": [
+    {
+      "arm": "seed",
+      "seconds": 6.901762699999381,
+      "padded_in": 1635,
+      "padded_out": 365
+    },
+    {
+      "arm": "seed",
+      "seconds": 9.080851899998379,
+      "padded_in": 1852,
+      "padded_out": 448
+    },
+    {
+      "arm": "masked",
+      "seconds": 3.9972358000086388,
+      "padded_in": 1044,
+      "padded_out": 294
+    },
+    {
+      "arm": "masked",
+      "seconds": 4.346672100000433,
+      "padded_in": 555,
+      "padded_out": 168
+    },
+    {
+      "arm": "challenge",
+      "seconds": 1.9545320000033826,
+      "padded_in": 1520,
+      "padded_out": 90
+    },
+    {
+      "arm": "challenge",
+      "seconds": 2.703296199993929,
+      "padded_in": 1760,
+      "padded_out": 108
+    },
+    {
+      "arm": "blindtest",
+      "seconds": 1.7737876000028336,
+      "padded_in": 906,
+      "padded_out": 108
+    },
+    {
+      "arm": "blindtest",
+      "seconds": 4.95585569999821,
+      "padded_in": 486,
+      "padded_out": 192
+    },
+    {
+      "arm": "choose",
+      "seconds": 0.8749530000059167,
+      "padded_in": 1735,
+      "padded_out": 10
+    },
+    {
+      "arm": "choose",
+      "seconds": 0.7903147000033641,
+      "padded_in": 1533,
+      "padded_out": 6
+    },
+    {
+      "arm": "choose",
+      "seconds": 0.5451637999940431,
+      "padded_in": 573,
+      "padded_out": 2
+    },
+    {
+      "arm": "fixed",
+      "seconds": 6.280683000004501,
+      "padded_in": 1925,
+      "padded_out": 365
+    },
+    {
+      "arm": "fixed",
+      "seconds": 5.318261199994595,
+      "padded_in": 1608,
+      "padded_out": 192
+    },
+    {
+      "arm": "fixed",
+      "seconds": 9.639326000004075,
+      "padded_in": 590,
+      "padded_out": 112
+    },
+    {
+      "arm": "adaptive",
+      "seconds": 3.4895633999985876,
+      "padded_in": 1485,
+      "padded_out": 114
+    },
+    {
+      "arm": "adaptive",
+      "seconds": 3.455888099997537,
+      "padded_in": 543,
+      "padded_out": 36
+    },
+    {
+      "arm": "refute",
+      "seconds": 6.626851799999713,
+      "padded_in": 1925,
+      "padded_out": 365
+    },
+    {
+      "arm": "refute",
+      "seconds": 5.508219700001064,
+      "padded_in": 1608,
+      "padded_out": 192
+    },
+    {
+      "arm": "refute",
+      "seconds": 9.492643199992017,
+      "padded_in": 590,
+      "padded_out": 112
+    }
+  ],
+  "wall": 158.89503280000645,
+  "peak": 6314755072
+}
