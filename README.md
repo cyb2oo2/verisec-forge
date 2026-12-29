@@ -2,6 +2,16 @@
 
 [![CI](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml)
 
+**Does a test depend on reading this implementation?**
+
+[中文报告与审稿](verisec/seek/README.md) · [English](verisec/seek/ENGLISH.md) · [Tables](verisec/seek/TABLES.md) · [Sources](verisec/seek/CASES.md) · [Reproduce](verisec/seek/REPRODUCE.md)
+
+Qwen2.5-Coder 7B triggered the same 3 of 5 historical discrepancies with source or just the signature. Transferring four-probe sequences across all 17 historical projects preserved those same hits under every assignment. The original constrained reader abstained throughout. Changing the tokenization of identical visible answers changed 688 of its 696 citation choices. Twelve separate snapshots were first executed after a public prediction commit. Future repairs remain unconfirmed.
+
+Open the [offline explorer](verisec/seek/explore.html) locally or run `python -B -S verisec/seek/witness.py --case jpoirier/algorithms` to inspect a test, the observed return and the shortest counterexample.
+
+## Earlier study · Blind contract revision
+
 **Can a model find the failing input before seeing the regression test?**
 
 [中文报告与审稿](verisec/revise/README.md) · [English](verisec/revise/ENGLISH.md) · [Tables](verisec/revise/TABLES.md) · [Historical evidence](verisec/revise/CASES.md) · [Reproduce](verisec/revise/REPRODUCE.md)

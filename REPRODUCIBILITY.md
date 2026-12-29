@@ -1,5 +1,13 @@
 # Reproducing verisec
 
+## Four-call counterexample search
+
+[中文报告与审稿](verisec/seek/README.md) · [English](verisec/seek/ENGLISH.md) · [Tables](verisec/seek/TABLES.md) · [Sources](verisec/seek/CASES.md) · [Reproduce](verisec/seek/REPRODUCE.md)
+
+Recompute the predictions ledger and outcome tables offline with `python -B -S verisec/seek/verify.py` and `python -B -S verisec/seek/publish.py --check`. The source replay, individual upstream tests and paired tokenization intervention have separate instructions.
+
+## Earlier study · Blind contract revision
+
 [中文报告与审稿](verisec/revise/README.md) · [English](verisec/revise/ENGLISH.md) · [Tables](verisec/revise/TABLES.md) · [Historical evidence](verisec/revise/CASES.md) · [Reproduce](verisec/revise/REPRODUCE.md)
 
 Run `python -B -S verisec/revise/verify.py` for offline score and integrity checks. The [source replay](verisec/revise/REPRODUCE.md) rebuilds the ten frozen histories and verifies all 3,037 prompt digests.

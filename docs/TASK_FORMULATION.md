@@ -1,5 +1,13 @@
 # verisec · Task definition
 
+## Four-call counterexample search
+
+[中文报告与审稿](../verisec/seek/README.md) · [English](../verisec/seek/ENGLISH.md) · [Tables](../verisec/seek/TABLES.md) · [Sources](../verisec/seek/CASES.md) · [Reproduce](../verisec/seek/REPRODUCE.md)
+
+Does a test exploit information about its particular implementation? Given the same executable requirement across projects, compare probes from the target with probes from a signature-only policy, unrelated projects and fixed selectors. Score at the first violation and measure the effect of answer tokenization independently.
+
+## Earlier study · Blind contract revision
+
 [中文报告与审稿](../verisec/revise/README.md) · [English](../verisec/revise/ENGLISH.md) · [Tables](../verisec/revise/TABLES.md) · [Historical evidence](../verisec/revise/CASES.md) · [Reproduce](../verisec/revise/REPRODUCE.md)
 
 Does a model propose the triggering input and its expected output before seeing a regression? Can one more parent check refute or improve its rule? A second task supplies the triggering input and measures sensitivity to the observed return and the stated requirement.

@@ -1,5 +1,13 @@
 # verisec · Result status
 
+## Four-call counterexample search
+
+[中文报告与审稿](../verisec/seek/README.md) · [English](../verisec/seek/ENGLISH.md) · [Tables](../verisec/seek/TABLES.md) · [Sources](../verisec/seek/CASES.md) · [Reproduce](../verisec/seek/REPRODUCE.md)
+
+In a bounded integer sorting study, the source and signature policies hit the same 3/5 historical discrepancies. Only one change had a discriminating new upstream test. Every four-slot donor assignment preserved all three hits. Twelve separate snapshots remain censored for any later confirmed upstream repair.
+
+## Earlier study · Blind contract revision
+
 [中文报告与审稿](../verisec/revise/README.md) · [English](../verisec/revise/ENGLISH.md) · [Tables](../verisec/revise/TABLES.md) · [Historical evidence](../verisec/revise/CASES.md) · [Reproduce](../verisec/revise/REPRODUCE.md)
 
 Seven historical repairs include four confirmation owners. No full contract repair or corroborated autonomous test with source. The 7B primary word channel found three of seven supplied regressions with ten abstentions across fourteen observations. A letter average appeared stronger on known cases but missed every insufficient-evidence control.

@@ -1,5 +1,13 @@
 # verisec · Paper status
 
+## Four-call counterexample search
+
+[中文报告与审稿](../verisec/seek/README.md) · [English](../verisec/seek/ENGLISH.md) · [Tables](../verisec/seek/TABLES.md) · [Sources](../verisec/seek/CASES.md) · [Reproduce](../verisec/seek/REPRODUCE.md)
+
+An offline replication package isolates counterexample search, cross-project probe transfer and a tokenization artifact. Only one historical change has an independently discriminating new upstream test. The internal review remains 4/10, Reject. There is no general model-size or deployment claim.
+
+## Earlier study · Blind contract revision
+
 [中文报告与审稿](../verisec/revise/README.md) · [English](../verisec/revise/ENGLISH.md) · [Tables](../verisec/revise/TABLES.md) · [Historical evidence](../verisec/revise/CASES.md) · [Reproduce](../verisec/revise/REPRODUCE.md)
 
 Exploratory evidence only. Four confirmation owners, observed failures of abstention and transport, and the use of an investigator-curated retrospective sample preclude claims about prospective discovery rates. The contribution is a replayable separation of test generation, contract revision and direct verdicts.

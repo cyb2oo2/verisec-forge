@@ -1,5 +1,13 @@
 # verisec · Architecture
 
+## Four-call counterexample search
+
+[中文报告与审稿](../verisec/seek/README.md) · [English](../verisec/seek/ENGLISH.md) · [Tables](../verisec/seek/TABLES.md) · [Sources](../verisec/seek/CASES.md) · [Reproduce](../verisec/seek/REPRODUCE.md)
+
+The proposal model has no execution access. Four contingent probes, forced-input comparators, instrumented and independent native execution, a deterministic proof checker and a separate paired logit replay make it possible to test whether a probe actually depends on the target.
+
+## Earlier study · Blind contract revision
+
 [中文报告与审稿](../verisec/revise/README.md) · [English](../verisec/revise/ENGLISH.md) · [Tables](../verisec/revise/TABLES.md) · [Historical evidence](../verisec/revise/CASES.md) · [Reproduce](../verisec/revise/REPRODUCE.md)
 
 Generate an executable Python expression or a test with an expected value from parent-only evidence. Keep a sealed copy before introducing held-out regression calls. Evaluate with a bounded interpreter and an independent Go driver. Keep the model's direct verdict separate from every programmatic comparison.
