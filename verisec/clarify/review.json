@@ -1,0 +1,129 @@
+{
+  "human-format": {
+    "label": "uncertain",
+    "note": "Parsing changes mention units and exponents. This exact call is stable."
+  },
+  "javascript-number-formatter": {
+    "label": "repair",
+    "note": "Upstream identifies placeholder behavior as incorrect. The chosen value is stable."
+  },
+  "format-thousands": {
+    "label": "repair",
+    "note": "Upstream explicitly corrects formatting of negative numbers."
+  },
+  "string-similarity": {
+    "label": "uncertain",
+    "note": "Additional tests of identity and letter case. No established failure here."
+  },
+  "just": {
+    "label": "uncertain",
+    "note": "Removal of terminal hyphens can be a normalization policy change."
+  },
+  "filesize.js": {
+    "label": "repair",
+    "note": "An existing forced exponent must still be honored at zero."
+  },
+  "short-number": {
+    "label": "repair",
+    "note": "Linked issue 5 names the precise one-million boundary.",
+    "issue": 5
+  },
+  "pretty-number": {
+    "label": "uncertain",
+    "note": "Generic fix title does not distinguish a new precision policy from an old requirement."
+  },
+  "runes": {
+    "label": "uncertain",
+    "note": "The change extends grapheme support. Issue 2 names Tamil, whereas the locked case is Thai.",
+    "issue": 2
+  },
+  "zero-fill": {
+    "label": "feature",
+    "note": "Introduces a custom padding character."
+  },
+  "is-iterable": {
+    "label": "uncertain",
+    "note": "Scope of the previous interface for primitive strings is not clear from the change."
+  },
+  "shallow-equals": {
+    "label": "repair",
+    "note": "The change specifically rejects equating a null operand with an object."
+  },
+  "is-empty": {
+    "label": "repair",
+    "note": "Linked issue 8 identifies the nonempty literal Error being classified as empty.",
+    "issue": 8
+  },
+  "kebab-case": {
+    "label": "repair",
+    "note": "The cited flag handling corresponds to this lowercase initial letter. The old run is unavailable."
+  },
+  "snakecase": {
+    "label": "feature",
+    "note": "Adds an uppercase option."
+  },
+  "eastasianwidth": {
+    "label": "repair",
+    "note": "The change references correct handling of surrogate pairs. The chosen target is stable."
+  },
+  "word-count": {
+    "label": "repair",
+    "note": "Upstream identifies incorrect Cyrillic word counting. A truthiness assertion does not establish the exact number."
+  },
+  "is-numeric": {
+    "label": "feature",
+    "note": "Adds a whitespace-trimming option."
+  },
+  "timestring": {
+    "label": "repair",
+    "note": "The change names number conversion. The old selected return is unavailable."
+  },
+  "to-boolean": {
+    "label": "uncertain",
+    "note": "A new truth policy for numeric strings is ambiguous."
+  },
+  "from-exponential": {
+    "label": "repair",
+    "note": "Explicit fix to negative scientific exponents."
+  },
+  "has-flag": {
+    "label": "feature",
+    "note": "Adds short flag support."
+  },
+  "hex-rgb": {
+    "label": "feature",
+    "note": "Adds alpha override."
+  },
+  "leven": {
+    "label": "feature",
+    "note": "Introduces the early termination distance option."
+  },
+  "plur": {
+    "label": "feature",
+    "note": "Adds irregular plural support. Prior coverage is unclear."
+  },
+  "replace-string": {
+    "label": "feature",
+    "note": "Introduces the fromIndex option."
+  },
+  "rgb-hex": {
+    "label": "feature",
+    "note": "Adds an alpha channel."
+  },
+  "round-to": {
+    "label": "feature",
+    "note": "Rounding rule configuration is a feature. The locked default remains unchanged."
+  },
+  "pluralize-fr": {
+    "label": "repair",
+    "note": "The change specifically corrects multiple plural forms. This is upstream policy, not a language standard."
+  },
+  "es-toolkit": {
+    "label": "repair",
+    "note": "The change targets decimal rounding. This exact call agrees across revisions."
+  },
+  "trim-trailing-lines": {
+    "label": "feature",
+    "note": "Adds CR and CRLF support."
+  }
+}
