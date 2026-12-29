@@ -1,5 +1,11 @@
 # verisec · Paper status
 
+[中文报告与审稿](../verisec/clarify/README.md) · [English](../verisec/clarify/ENGLISH.md) · [Tables](../verisec/clarify/TABLES.md) · [Every assertion](../verisec/clarify/CASES.md) · [Reproduce](../verisec/clarify/REPRODUCE.md)
+
+The active clarification study reports a bounded information-gain comparison and explicit counterexamples to apparent generalization. Its confirmation group has no strict historical repairs. Reader collapse and missing forecast hypotheses constrain the claims.
+
+## Which failures were identifiable?
+
 [中文报告与审稿](../verisec/identify/README.md) · [English](../verisec/identify/ENGLISH.md) · [Tables](../verisec/identify/TABLES.md) · [All projects](../verisec/identify/CASES.md) · [Reproduce](../verisec/identify/REPRODUCE.md)
 
 The identifiability study offers constructive witnesses under a bounded theory. Its reader controls and single-owner concentration preclude a comparative model claim. The out-of-sample hue intervention is a separate mechanistic check.

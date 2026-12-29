@@ -1,5 +1,11 @@
 # Reproducing verisec
 
+[中文报告与审稿](verisec/clarify/README.md) · [English](verisec/clarify/ENGLISH.md) · [Tables](verisec/clarify/TABLES.md) · [Every assertion](verisec/clarify/CASES.md) · [Reproduce](verisec/clarify/REPRODUCE.md)
+
+Run `python -B -S verisec/clarify/verify.py` and `python -B -S verisec/clarify/audit.py`. Additional instructions cover historical source replay, adaptive model runs, the JSON question planner and offline explorer.
+
+## Which failures were identifiable?
+
 [中文报告与审稿](verisec/identify/README.md) · [English](verisec/identify/ENGLISH.md) · [Tables](verisec/identify/TABLES.md) · [All projects](verisec/identify/CASES.md) · [Reproduce](verisec/identify/REPRODUCE.md)
 
 Run `python -B -S verisec/identify/verify.py` and `python -B -S verisec/identify/publish.py --check`. The linked guide covers optional historical replay, prompt reconstruction, GPU runs and both collection incidents.

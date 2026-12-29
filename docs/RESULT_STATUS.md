@@ -1,5 +1,11 @@
 # verisec · Result status
 
+[中文报告与审稿](../verisec/clarify/README.md) · [English](../verisec/clarify/ENGLISH.md) · [Tables](../verisec/clarify/TABLES.md) · [Every assertion](../verisec/clarify/CASES.md) · [Reproduce](../verisec/clarify/REPRODUCE.md)
+
+Among 28 eligible added calls, information gain resolved 22 and Qwen 7B selection resolved 16 with the later implementation available anonymously. With the earlier family only, both resolved just two of 22 changed calls. Both nominated adapters failed wider property checks.
+
+## Which failures were identifiable?
+
 [中文报告与审稿](../verisec/identify/README.md) · [English](../verisec/identify/ENGLISH.md) · [Tables](../verisec/identify/TABLES.md) · [All projects](../verisec/identify/CASES.md) · [Reproduce](../verisec/identify/REPRODUCE.md)
 
 Three of nine historical repairs could be distinguished under direct parent-source constraints. No automatic path produced a supported hit. One earlier external report resolved an additional case. The three direct cases share a repository owner.

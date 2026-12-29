@@ -2,6 +2,22 @@
 
 [![CI](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml)
 
+**Which two examples would you ask for to determine a program's intended behavior?**
+
+[中文报告与审稿](verisec/clarify/README.md) · [English](verisec/clarify/ENGLISH.md) · [Tables](verisec/clarify/TABLES.md) · [Every assertion](verisec/clarify/CASES.md) · [Reproduce](verisec/clarify/REPRODUCE.md)
+
+On 28 historical library changes, greedy information gain resolved 22 added inputs and a 7B question selector resolved 16 when both revisions were in the candidate family. Without the later implementation, only three of 22 changed targets had any correct candidate. The same evidence can settle a question or refute an entire family, depending on which explanations are available.
+
+[Download the interactive experiment](verisec/clarify/explore.html) to spend two questions, compare model choices and remove the later version. The [standalone planner](verisec/clarify/ask.py) also accepts your own JSON forecasts.
+
+```sh
+python -B -S verisec/clarify/verify.py
+python -B -S verisec/clarify/audit.py
+python -B -S verisec/clarify/ask.py --file verisec/clarify/example.json
+```
+
+## Previous study · Which failures were identifiable?
+
 **Could the evidence available before a fix have distinguished the wrong answer?**
 
 [中文报告与审稿](verisec/identify/README.md) · [English](verisec/identify/ENGLISH.md) · [Tables](verisec/identify/TABLES.md) · [All projects](verisec/identify/CASES.md) · [Reproduce](verisec/identify/REPRODUCE.md)

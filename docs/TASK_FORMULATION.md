@@ -1,5 +1,11 @@
 # verisec · Task definition
 
+[中文报告与审稿](../verisec/clarify/README.md) · [English](../verisec/clarify/ENGLISH.md) · [Tables](../verisec/clarify/TABLES.md) · [Every assertion](../verisec/clarify/CASES.md) · [Reproduce](../verisec/clarify/REPRODUCE.md)
+
+With two opportunities to ask for the expected behavior on a different input, which questions resolve a hidden target? Evaluate both action selection and the consequences of missing the correct hypothesis.
+
+## Which failures were identifiable?
+
 [中文报告与审稿](../verisec/identify/README.md) · [English](../verisec/identify/ENGLISH.md) · [Tables](../verisec/identify/TABLES.md) · [All projects](../verisec/identify/CASES.md) · [Reproduce](../verisec/identify/REPRODUCE.md)
 
 Given one trigger, which pre-change constraints exclude a real competing implementation? Test the sufficiency of old checks first, then ask what retrieval and the reader can recover under a declared source interpretation.
