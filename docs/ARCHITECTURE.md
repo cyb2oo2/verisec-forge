@@ -1,6 +1,12 @@
 # verisec · Architecture
 
-## Unused digits and repetition penalties
+## Conditional changes and test prioritization
+
+[中文报告与审稿](../verisec/impact/README.md) · [English](../verisec/impact/ENGLISH.md) · [Replay](../verisec/impact/explore.html) · [Tables](../verisec/impact/TABLES.md) · [Sources](../verisec/impact/CASES.md) · [Reproduce](../verisec/impact/REPRODUCE.md)
+
+Two operator tokens trade places at fixed input. A matched permutation gives the same original return and a different sensitivity to that same edit. Compare exact answers and independent constrained test selection. An instrumented original run measures whether the alternate primitive changes a local value without propagating it.
+
+## Earlier study · Unused digits and repetition penalties
 
 [中文报告与审稿](../verisec/digits/README.md) · [English](../verisec/digits/ENGLISH.md) · [Replay](../verisec/digits/explore.html) · [Tables](../verisec/digits/TABLES.md) · [Sources](../verisec/digits/CASES.md) · [Reproduce](../verisec/digits/REPRODUCE.md)
 

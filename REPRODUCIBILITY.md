@@ -1,6 +1,12 @@
 # Reproducing verisec
 
-## Unused digits and repetition penalties
+## Conditional changes and test prioritization
+
+[中文报告与审稿](verisec/impact/README.md) · [English](verisec/impact/ENGLISH.md) · [Replay](verisec/impact/explore.html) · [Tables](verisec/impact/TABLES.md) · [Sources](verisec/impact/CASES.md) · [Reproduce](verisec/impact/REPRODUCE.md)
+
+Run `python -B -S verisec/impact/verify.py` and `python -B -S verisec/impact/publish.py --check` from the root. Use `python -B -S verisec/impact/budget.py verisec/impact/backtest.jsonl -k 4` for CPU-only policy evaluation. The archive includes all 10,800 main completions and a separate prefill replay.
+
+## Earlier study · Unused digits and repetition penalties
 
 [中文报告与审稿](verisec/digits/README.md) · [English](verisec/digits/ENGLISH.md) · [Replay](verisec/digits/explore.html) · [Tables](verisec/digits/TABLES.md) · [Sources](verisec/digits/CASES.md) · [Reproduce](verisec/digits/REPRODUCE.md)
 

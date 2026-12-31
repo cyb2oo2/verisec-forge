@@ -1,6 +1,12 @@
 # verisec · Result status
 
-## Unused digits and repetition penalties
+## Conditional changes and test prioritization
+
+[中文报告与审稿](../verisec/impact/README.md) · [English](../verisec/impact/ENGLISH.md) · [Replay](../verisec/impact/explore.html) · [Tables](../verisec/impact/TABLES.md) · [Sources](../verisec/impact/CASES.md) · [Reproduce](../verisec/impact/REPRODUCE.md)
+
+In 120 matched blocks the primary checkpoint had +2.92 percentage points of version alignment advantage. In a separate input pool it gained 1.77 points of precision over an old-only local probe, reversing sign between cohorts. Neither claim passed. These are controlled return changes on short algorithms.
+
+## Earlier study · Unused digits and repetition penalties
 
 [中文报告与审稿](../verisec/digits/README.md) · [English](../verisec/digits/ENGLISH.md) · [Replay](../verisec/digits/explore.html) · [Tables](../verisec/digits/TABLES.md) · [Sources](../verisec/digits/CASES.md) · [Reproduce](../verisec/digits/REPRODUCE.md)
 

@@ -2,6 +2,14 @@
 
 [![CI](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml)
 
+**When does a code change matter, and which tests should run?**
+
+[中文报告与审稿](verisec/impact/README.md) · [English](verisec/impact/ENGLISH.md) · [Replay](verisec/impact/explore.html) · [Tables](verisec/impact/TABLES.md) · [Sources](verisec/impact/CASES.md) · [Reproduce](verisec/impact/REPRODUCE.md)
+
+On 30 new Python exercise projects with controlled edits, Qwen2.5-Coder 7B changed 43/120 answers when the return changed and 43/120 when it stayed fixed. Only 2/120 four-call blocks were fully correct. With 4 tests per project it found 101 changed returns against 98.87 expected for an old-program probe. Neither primary claim replicated. Running all of these short functions directly was much cheaper.
+
+## Earlier study · Unused digits and repetition penalties
+
 **Can an unused digit change the answer?**
 
 [中文报告与审稿](verisec/digits/README.md) · [English](verisec/digits/ENGLISH.md) · [Replay](verisec/digits/explore.html) · [Tables](verisec/digits/TABLES.md) · [Sources](verisec/digits/CASES.md) · [Reproduce](verisec/digits/REPRODUCE.md)

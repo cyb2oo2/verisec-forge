@@ -1,6 +1,12 @@
 # verisec · Paper status
 
-## Unused digits and repetition penalties
+## Conditional changes and test prioritization
+
+[中文报告与审稿](../verisec/impact/README.md) · [English](../verisec/impact/ENGLISH.md) · [Replay](../verisec/impact/explore.html) · [Tables](../verisec/impact/TABLES.md) · [Sources](../verisec/impact/CASES.md) · [Reproduce](../verisec/impact/REPRODUCE.md)
+
+Internal assessment 4/10, Reject. Equally frequent answer switches on changing and stable inputs, two successful blocks in 120, saturated test pools, and a ranking advantage that reversed across cohorts. The deployment conclusion for short calls is to run the full suite. The release includes a reusable budget backtest.
+
+## Earlier study · Unused digits and repetition penalties
 
 [中文报告与审稿](../verisec/digits/README.md) · [English](../verisec/digits/ENGLISH.md) · [Replay](../verisec/digits/explore.html) · [Tables](../verisec/digits/TABLES.md) · [Sources](../verisec/digits/CASES.md) · [Reproduce](../verisec/digits/REPRODUCE.md)
 

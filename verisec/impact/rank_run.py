@@ -1,5 +1,6 @@
 """Practical prefill-only test selector. The supplied code is tokenized as text, never executed."""
 import argparse
+import json
 from reader import *
 from prioritize import shift
 

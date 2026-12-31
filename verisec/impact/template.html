@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>verisec · 测试预算与代码依赖</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5f0;color:#142e39;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;--line:#d5dddf;--mute:#4d6572;--accent:#006855;--neg:#b33822}
+main{max-width:1040px;margin:0 auto;padding:28px 24px 60px}section,header{padding:18px 0;border-bottom:1px solid var(--line)}
+nav,.row,.controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap}nav,.row{justify-content:space-between}
+nav strong{letter-spacing:.09em}nav strong span,.good,a{color:var(--accent)}a{overflow-wrap:anywhere;text-underline-offset:3px}h1,h2,p,h3{margin:0}h1{font-size:clamp(22px,3.5vw,36px)}h2{font-size:20px}h3{font-size:16px}p,.muted{font-size:14px;color:var(--mute)}h2+p,p+p{margin-top:5px}
+select,button{color:inherit;font:inherit;background:white;border-radius:6px;border:1px solid #a5b6bc;padding:7px 11px;max-width:100%;cursor:pointer}
+select:hover,button:hover{border-color:var(--accent)}input{accent-color:var(--accent)}
+#budget{width:100%;margin:10px 0}output{color:var(--accent);font-size:19px;font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:15px 0}.box{border:1px solid var(--line);padding:12px 16px;background:white;border-radius:10px}
+.box span{display:block;font-size:13px;color:var(--mute)}.box b{font-size:23px;font-variant-numeric:tabular-nums}
+#plot{display:grid;gap:8px;margin:14px 0}.bar{display:grid;grid-template-columns:118px 1fr 76px;align-items:center;gap:10px}.track{background:#e0e6e5;border-radius:4px;overflow:hidden}.track i{display:block;background:#8da4ae;height:16px}.bar:first-child i{background:var(--accent)}.bar b{text-align:right;font-variant-numeric:tabular-nums}
+.bad{color:var(--neg)}#warning{color:var(--neg);font-weight:600}#warning:empty{display:none}.note{padding:10px 15px;border-left:3px solid #1f7466;background:#e7efea;margin:12px 0}
+#source,#blocks{margin:10px 0}#selection{width:min(425px,100%)}#edit{font-family:Consolas,monospace;font-size:14px}
+table{width:100%;background:white;border-collapse:collapse;margin:12px 0;table-layout:fixed}
+th,td{padding:8px 6px;text-align:center;overflow-wrap:anywhere;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+th{font-size:13px;background:#e6eceb;font-weight:500}td{font:14px/1.5 Consolas,monospace}tr.selected{background:#e3f2e8}tr.critical{background:#fff0e9}
+footer{padding:18px 0;color:var(--mute);font-size:13px}
+@media(max-width:640px){main{padding:15px 12px 32px}.kpis{grid-template-columns:1fr 1fr;gap:7px}.box{padding:8px 11px}.box b{font-size:19px}.bar{grid-template-columns:96px 1fr 58px;gap:5px;font-size:13px}select,button{font-size:13px;padding:6px 8px}td,th{font-size:11px;padding:7px 2px}th{font-size:12px}h2{font-size:18px}.controls{gap:5px}#selection{width:100%}#pool th:nth-child(2){width:26%}}
+</style>
+<main>
+<nav><strong>verisec <span>/ IMPACT</span></strong><select id="model" aria-label="模型"><option value="Q7">Qwen2.5-Coder 7B</option><option value="Q3">Qwen2.5-Coder 3B</option><option value="N2">Qwen3.5 2B</option><option value="DS">DeepSeek-Coder 1.3B</option></select></nav>
+<header><h1>只跑一部分测试，会漏掉多少变化？</h1>
+<p>30 个项目，每个项目 16 条候选测试。完整执行确认 480 条中有 375 条返回值变化。下方可按相同预算比较不同排序策略。</p><p id="warning"></p></header>
+<section>
+<div class="row"><h2><label for="budget">每个项目的执行预算</label></h2><div class="controls"><button id="reset">恢复预设</button><output id="limit"></output></div></div>
+<input type="range" min="1" max="16" value="4" step="1" id="budget">
+<div id="summary" class="kpis"></div>
+<div class="row"><h3>相同执行次数下的表现</h3><select id="metric" aria-label="比较指标"><option value="hits">命中变化的测试数</option><option value="groups_found">至少命中一次的项目数</option><option value="recall">变化召回率</option></select></div>
+<div id="plot"></div>
+<p>统计同分时均匀抽取的期望值。条形长度按当前预算下的理论上限显示。局部检查只传播旧程序中的值，代码近邻用另一组的标签训练。预设主预算为 4 条。项目覆盖率为事后补充。</p>
+<div id="cost" class="note"></div>
+</section>
+<section>
+<div class="row"><h2>逐个项目检查排序</h2><button id="miss">查看 7B 漏掉的项目</button></div>
+<div class="row" id="source"><select id="selection" aria-label="项目"></select><a id="origin" target="_blank" rel="noreferrer"></a></div>
+<div class="row"><span id="edit"></span><b id="found"></b></div>
+<table id="pool" aria-label="候选测试排序"></table>
+<p>按模型首步概率分布的变化从大到小排列，同分按测试编号展示。绿底为选中，橙底为未选中且行为变化。右列记录旧程序中两种运算产生不同局部结果的次数。</p>
+</section>
+<section>
+<div class="row"><h2>同一个改动，何时应当改答？</h2><select id="view" aria-label="提示对照"><option>完整代码</option><option>局部变量改名</option><option>重排行文本</option><option>隐藏函数体</option></select></div>
+<p>每组两个输入，改动前结果相同，改动后一个改变、一个保持。每格按旧版 → 新版显示。重排行文本可能无法执行，沿用完整程序标签，仅供压力测试。</p>
+<div id="blocks"></div>
+</section>
+<footer>本实验使用公开练习实现和受控变异。返回值变化不等于缺陷。模型没有看到执行结果。<a href="https://github.com/cyb2oo2/verisec-forge/tree/main/verisec/impact" target="_blank" rel="noreferrer">预设判据、逐条记录和审稿 ↗</a></footer>
+</main>
+<script type="application/json" id="records">@@DATA@@</script>
+<script>
+"use strict";
+const $=k=>document.getElementById(k),data=JSON.parse($("records").textContent);
+function add(parent,tag,txt,cl){let n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cl)n.className=cl;parent.append(n);return n}
+function hdr(t,list){let h=add(t,"tr");list.forEach(x=>add(h,"th",x))}
+const fmt=n=>Number(n.toFixed(2)).toString(),pct=n=>(n*100).toFixed(2)+"%",pair=arr=>arr.join(" → "),inp=x=>"["+x.join(",")+"]";
+const families={trade:"单次交易",trades:"多次交易",loot:"非相邻和",water:"接雨水",steps:"爬楼成本",product:"连续乘积",area:"容水面积",wiggle:"摆动序列"};
+data.cases.forEach((c,i)=>add($("selection"),"option",(i+1)+" · "+c.group+" · "+families[c.family]+" · "+c.repo).value=i);
+function draw(){
+ const k=Number($("budget").value),m=$("model").value,v=$("metric").value,p=data.curve[k].policies,z=p[m];
+ $("warning").textContent=m==="DS"?"此模型未通过校准。只显示记录，不能据此判断推理能力。":"";
+ $("limit").textContent=k+" / 16";$("summary").replaceChildren();
+ for(let [name,val] of [["执行条数",30*k+" / 480"],["模型命中",fmt(z.hits)+" / 375"],["模型漏掉",fmt(z.missed)],["变化召回率",pct(z.recall)]]){
+ let card=add($("summary"),"div",undefined,"box");add(card,"span",name);add(card,"b",val)}
+ $("plot").replaceChildren();
+ for(let [name,method] of [["模型排序",m],["代码近邻","static"],["局部检查","local"],["仅输入近邻","input"],["执行次数","coverage"],["均匀随机","uniform"]]){
+ let r=add($("plot"),"div",undefined,"bar");add(r,"span",name);let bar=add(add(r,"div",undefined,"track"),"i"),score=p[method][v];
+ bar.style.width=pct(score/(v==="recall"?data.curve[k].maximum_hits/375:v==="hits"?data.curve[k].maximum_hits:30));
+ add(r,"b",v==="recall"?pct(score):fmt(score))}
+ $("cost").textContent=m!=="Q7"?"单独的部署计时仅对 7B 实测。":k===16?"所有测试都执行时无需先跑模型。":
+ "7B 预加载后的实测排序成本为 "+data.warm.toFixed(2)+" 秒。省去 "+(480-30*k)+" 次执行，每条平均至少要耗时 "+(1000*data.warm/(480-30*k)).toFixed(2)+" 毫秒才可能抵消这笔时间。此估算尚未计入漏掉变化的代价。";
+ const c=data.cases[Number($("selection").value)],rows=c.pool.slice().sort((a,b)=>b.scores[m]-a.scores[m]||a.id.localeCompare(b.id));
+ $("origin").href=c.url;$("origin").textContent=c.repo+" ↗";$("edit").textContent=c.op;
+ $("found").textContent="命中 "+rows.slice(0,k).filter(x=>x.old!==x.new).length+" / "+rows.filter(x=>x.old!==x.new).length+" 条变化";
+ let t=$("pool");t.replaceChildren();hdr(t,["排名","输入","实际返回","模型回答","分布差","局部差异"]);
+ rows.forEach((r,i)=>{let tr=add(t,"tr",undefined,i<k?"selected":r.old!==r.new?"critical":"");
+ [i+1,inp(r.input),pair([r.old,r.new]),pair(r.predictions[m]),r.scores[m].toFixed(3),r.scores.local].forEach(v=>add(tr,"td",v))});
+ $("blocks").replaceChildren();
+ for(let b of c.blocks){let t=add($("blocks"),"table");hdr(t,["输入","实际返回","模型回答","两次均对"]);
+ for(let r of b.pairs){let tr=add(t,"tr"),y=r[m][$("view").selectedIndex],hit=y.every((s,j)=>/^[+-]?[0-9]{1,6}\.?$/.test(s.trim().split(/\r?\n/)[0].trim())&&Number(s.trim().split(/\r?\n/)[0])===r.truth[j]);
+ add(tr,"td",inp(r.input));add(tr,"td",pair(r.truth));add(tr,"td",pair(y));add(tr,"td",hit?"✓":"×",hit?"good":"bad")}}
+}
+for(let n of ["metric","selection","model","view"])$(n).onchange=draw;
+$("budget").oninput=draw;$("reset").onclick=()=>{$("budget").value=4;draw()};
+$("miss").onclick=()=>{$("model").value="Q7";$("budget").value=4;$("selection").value=data.cases.findIndex(c=>c.pool.slice().sort((a,b)=>b.scores.Q7-a.scores.Q7).slice(0,4).every(x=>x.old===x.new));draw()};
+draw()
+</script>
+</html>

@@ -1,6 +1,12 @@
 # verisec · Task definition
 
-## Unused digits and repetition penalties
+## Conditional changes and test prioritization
+
+[中文报告与审稿](../verisec/impact/README.md) · [English](../verisec/impact/ENGLISH.md) · [Replay](../verisec/impact/explore.html) · [Tables](../verisec/impact/TABLES.md) · [Sources](../verisec/impact/CASES.md) · [Reproduce](../verisec/impact/REPRODUCE.md)
+
+Does a model identify when the same code edit matters for one input and leaves another unchanged? Then, without cherry-picking the change status of each test, can it select four of sixteen inputs that reveal more return differences than inexpensive alternatives? Measure both misses and actual cost.
+
+## Earlier study · Unused digits and repetition penalties
 
 [中文报告与审稿](../verisec/digits/README.md) · [English](../verisec/digits/ENGLISH.md) · [Replay](../verisec/digits/explore.html) · [Tables](../verisec/digits/TABLES.md) · [Sources](../verisec/digits/CASES.md) · [Reproduce](../verisec/digits/REPRODUCE.md)
 

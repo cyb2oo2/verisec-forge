@@ -1,0 +1,25 @@
+# When does an operator exchange matter?
+
+[Chinese report](README.md) · [Review in Chinese](REVIEW.md) · [Protocol](PROTOCOL.md) · [Tables](TABLES.md) · [Source credits](CASES.md) · [Run the tools](REPRODUCE.md)
+
+**For these short executable functions, run every test.** The primary Qwen2.5-Coder 7B Instruct checkpoint changed its answer on 43/120 inputs that required a change and 43/120 that required stability. Only 2/120 blocks were completely correct. In a separate pool its ranking advantage over a local probe reversed across cohorts. Both preregistered claims failed.
+
+## Design
+
+We acquired the remaining 155 owners in a previously frozen search of Python exercise repositories. Of 512 declarations from 109 repositories, 329 supported a token exchange and matched a finite specification. Of 1,690 possible exchanges, 1,095 failed bounded evaluation, 232 lacked a match and 363 supported the target comparison. We obtained 196 eligible candidates following support and tokenizer checks. The final 30 distinct owners have different normalized syntax shapes and edited finite return vectors, with 12 projects in A and 18 in B. Eight calculation families are represented. Area and trading problems account for 20 of 30. These are real source declarations with controlled changes. None of the changes are alleged upstream faults.
+
+Exchange two operators while holding the input, lexical multiset, numeric literals and identifier positions fixed. Find two permutations with equal original answers. The revised program changes the result on one permutation and preserves it on the other. Four blocks per project, four independent calls per block. Separately sample sixteen additional inputs from the remaining domain per project by hash. Input sampling uses no individual outcome, but projects were selected using full-domain behavior. The 720 distinct calls and their renamed versions were verified with CPython.
+
+We froze the [design](https://github.com/cyb2oo2/verisec-forge/commit/9c3e84e99fba1749dbe98c9c3d0c2e19228ac559) after separate interface calibration and before main inference. We committed all [10,800 raw responses](https://github.com/cyb2oo2/verisec-forge/commit/cfe8c5e) before scoring. The Qwen2.5-Coder 7B and 3B models passed plain chat controls. Qwen3.5 2B passed with a prefilled answer prefix. DeepSeek-Coder 1.3B failed the calibration protocol. No parameter-count or cross-family inference follows. Repetition penalties were disabled.
+
+## Results and operational interpretation
+
+Correct alignment minus exchanged alignment on changed-input calls was +3.125 and +2.78 percentage points for Q7 in A and B. Exactly one complete block per cohort was correct. The combined descriptive advantage was +2.92 points, with a 95% owner bootstrap interval from −3.75 to +11.67. Of 480 matched calls, 132 were correct with intact code, 117 with middle lines permuted, 98 after local renaming and 77 with the body withheld. An input nearest-neighbor baseline got 116. Line shuffling may break syntax and body masking changes answerability. Neither provides a clean estimate of semantic understanding.
+
+The extra pool contained 375 changed returns and 105 unchanged. Predicting change from distinct valid free answers missed 216 changes (57.60%) and produced 33 false alarms (31.43%). Only 44/480 calls had both outputs correct. These are measurements of return differences, not defect detection.
+
+At four tests per project, Q7 probability shift captured 101 changed returns against 93.75 expected under uniform choice, 98.87 for an old-only local operator probe and 100.08 for a lexical nearest-neighbor control trained on the opposite cohort. Q7 improved precision over the probe by 9.64 points in A and lost 3.47 in B. Both cohorts needed at least +10 points versus the probe and random, plus a paired owner sign tail below .025 versus the probe. Combined improvement was +1.77 points with a descriptive interval from −3.92 to +6.91. Increasing the budget to eight tests gave 192 hits for Q7 and 198.64 expected for the probe. A post hoc coverage check gave both lexical and Q7 selection 29/30 projects at the main budget. All projects in the pool had positives.
+
+The [forward-only tool](rank_run.py) took 40.47 seconds with weights loaded on an RTX 4070 Ti. It agreed with the main run on 118/120 selected IDs and captured 101 changed returns. Running all 480 revised functions took an estimated 0.188 ms from warm microbenchmarks. Equal serial execution costs would need to exceed 112.42 ms per omitted call just to pay for ranking, before accounting for missed changes. The [standalone backtest](budget.py) can evaluate existing logs at any fixed per-project budget.
+
+**Internal assessment 4/10, Reject.** The matched controls and reusable audit support a narrow measurement result. Public exercises, limited algorithm diversity, high change prevalence, first-token aggregation, imperfect control prompts and non-independent families limit generalization. The next decision should be based on time-separated, complete real test histories including unchanged projects and rare failures.
