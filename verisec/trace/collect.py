@@ -2,7 +2,7 @@
 from concurrent.futures import ThreadPoolExecutor
 import re
 from common import *
-sys.path.insert(0, str(SEEK))
+sys.path.insert(1, str(SEEK))
 from archive import get
 from utils import norm, forbidden
 
