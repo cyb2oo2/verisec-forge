@@ -7,6 +7,9 @@ TRACE=HOME.parent/"trace"
 sys.path.insert(1,str(TRACE))
 from common import encode, sha, owner, require, read as _read, save as _save
 from collect import eligible
+# collect also uses seek helpers. Keep trace ahead of the older domain module.
+sys.path.remove(str(TRACE))
+sys.path.insert(1,str(TRACE))
 
 
 def read(name):
