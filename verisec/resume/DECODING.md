@@ -1,0 +1,5 @@
+# Exploratory decoding audit after the main results
+
+The archived Q7 output includes 809 initial digits that do not match the highest-scored raw digit. The saved generation settings specify a repetition penalty of 1.1 for both Qwen checkpoints. Greedy generation can include a logit processor. This discrepancy motivates a diagnostic outside the frozen primary analysis.
+
+Run both Qwen checkpoints on every one of the 2,108 current prompts and all 936 prompts of the previous trace study with two explicit settings, 1.1 and 1.0. Use the same model instance, batch, prompt IDs, precision, greedy budget and code for both, alternating generation order by batch. Retain first-step digit logits, processed digit scores, prompt digit presence and both decoded outputs. Check original agreement and the per-digit transformation. Compare the previous open return, direct judgment, joint success and contradiction counts. Recompute both current cohorts, switches and exact returns on the free answers. Do not tune a strength or substitute this run for the primary result. The change affects an inference setting. It does not establish an internal computation mechanism.
