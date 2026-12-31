@@ -1,6 +1,12 @@
 # Reproducing verisec
 
-## Crossed program judgments and execution states
+## Reachable intermediate states and decoding sensitivity
+
+[中文报告与审稿](verisec/resume/README.md) · [English](verisec/resume/ENGLISH.md) · [Replay](verisec/resume/explore.html) · [Tables](verisec/resume/TABLES.md) · [Sources](verisec/resume/CASES.md) · [Reproduce](verisec/resume/REPRODUCE.md)
+
+Run `python -B -S verisec/resume/verify.py` and `python -B -S verisec/resume/publish.py --check` at the root. The archive includes digit scores, calibration, negative controls, a single-prompt rerun and a separate paired decoding audit. The portable adapter can score external responses.
+
+## Earlier study · Crossed program judgments and execution states
 
 [中文报告与审稿](verisec/trace/README.md) · [English](verisec/trace/ENGLISH.md) · [Replay](verisec/trace/explore.html) · [Tables](verisec/trace/TABLES.md) · [Sources](verisec/trace/CASES.md) · [Reproduce](verisec/trace/REPRODUCE.md)
 

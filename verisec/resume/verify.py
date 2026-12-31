@@ -107,7 +107,7 @@ def independent(p,q,log,method,result):
             hits=0
             for (arm,t) in product(("live","dead"),range(2)):
                 k,r=d[arm,t,0],d[arm,t,1]
-                changed=y[k]!=y[r] and y[k]!=None and y[r]!=None
+                changed=y[k]!=y[r] and y[k] is not None and y[r] is not None
                 if changed:
                     units[u]+=(1 if t==0 else -1)*(1 if arm=="live" else -1)
                 if arm=="live":

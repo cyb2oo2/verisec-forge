@@ -1,6 +1,12 @@
 # verisec · Result status
 
-## Crossed program judgments and execution states
+## Reachable intermediate states and decoding sensitivity
+
+[中文报告与审稿](../verisec/resume/README.md) · [English](../verisec/resume/ENGLISH.md) · [Replay](../verisec/resume/explore.html) · [Tables](../verisec/resume/TABLES.md) · [Sources](../verisec/resume/CASES.md) · [Reproduce](../verisec/resume/REPRODUCE.md)
+
+In two 16-owner cohorts Qwen2.5-Coder 7B had live-minus-dead switch contrasts of +4/64 and −3/64. Both failed the prespecified criterion. Disabling the checkpoint repetition penalty changed 869/2,048 answers. It also changed previous trace results. See the paired replay for both settings.
+
+## Earlier study · Crossed program judgments and execution states
 
 [中文报告与审稿](../verisec/trace/README.md) · [English](../verisec/trace/ENGLISH.md) · [Replay](../verisec/trace/explore.html) · [Tables](../verisec/trace/TABLES.md) · [Sources](../verisec/trace/CASES.md) · [Reproduce](../verisec/trace/REPRODUCE.md)
 

@@ -2,6 +2,14 @@
 
 [![CI](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml)
 
+**When should a changed variable affect the result?**
+
+[中文报告与审稿](verisec/resume/README.md) · [English](verisec/resume/ENGLISH.md) · [Replay](verisec/resume/explore.html) · [Tables](verisec/resume/TABLES.md) · [Sources](verisec/resume/CASES.md) · [Reproduce](verisec/resume/REPRODUCE.md)
+
+Qwen2.5-Coder 7B changed its answer on 28/128 comparisons requiring a change and on 34/128 requiring stability. Just 1/128 four-call sets was fully correct. Both project cohorts failed the prespecified test. An exploratory paired replay changed only the repetition penalty, altering 869/2,048 answers while leaving the replication criterion unmet.
+
+## Earlier study · Crossed program judgments and execution states
+
 **Can a model judge the result of a call without predicting it correctly?**
 
 [中文报告与审稿](verisec/trace/README.md) · [English](verisec/trace/ENGLISH.md) · [Replay](verisec/trace/explore.html) · [Tables](verisec/trace/TABLES.md) · [Sources](verisec/trace/CASES.md) · [Reproduce](verisec/trace/REPRODUCE.md)

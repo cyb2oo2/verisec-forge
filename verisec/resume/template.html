@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>verisec · 中间状态干预回放</title>
+<style>
+:root{--ink:#182d3c;--muted:#526676;--line:#d5dfdf;--good:#006551;--bad:#a33d27;--sea:#10454a}
+*{box-sizing:border-box}
+body{margin:0;background:#f2f5f2;color:var(--ink);font:15px/1.55 "Segoe UI","Microsoft YaHei",sans-serif}
+main{max-width:1180px;margin:auto;padding:0 24px 26px}
+header,.head,nav,.controls,.stats,.context{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{border-bottom:1px solid var(--line);padding:16px 0}
+header b{font:bold 23px Georgia,serif;letter-spacing:-1px}
+header i{font:bold 12px Consolas,monospace;letter-spacing:2px;color:var(--good);margin-left:18px}
+small,.note{font-size:13px;color:var(--muted)}
+.head{margin:20px 0 16px;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(21px,3vw,31px);letter-spacing:-1px}
+h2{font-size:19px}h3{font-size:16px}
+select,button{font:inherit;color:inherit;background:white;border:1px solid #bccbca;padding:8px 11px;border-radius:8px;cursor:pointer;min-width:0}
+select:hover,button:hover{border-color:var(--good)}
+:focus-visible{outline:3px solid #157ab8;outline-offset:2px}
+.stats{background:var(--sea);color:white;border-radius:14px;padding:17px 22px;gap:16px;justify-content:flex-start}
+.stats div{min-width:125px}
+.stats b{display:block;font:600 25px/1.4 Consolas,monospace}
+.stats small{color:#c5e1dc}
+#gate{margin-left:auto;max-width:300px;color:#d5f7de;font-size:14px}
+#gate.warn{color:#ffda94}
+.cols{display:grid;grid-template-columns:1.12fr 1fr;gap:16px;margin-block:16px}
+section{padding:20px;min-width:0;border-radius:15px;background:white;border:1px solid var(--line)}
+nav{gap:6px;margin-bottom:15px}
+#block{flex:1}
+.context{font-size:13px;flex-wrap:wrap;margin:12px 0}
+#prefix{max-width:100%;padding:5px 8px}select:disabled{opacity:.65}
+#matrix{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px;align-items:center;margin:12px 0}
+#matrix>*{text-align:center;min-width:0}
+#matrix button{display:grid;gap:4px;background:#f7faf9;padding:11px 0;font-size:14px}
+#matrix button[aria-pressed=true]{border-color:#234259;outline:2px solid #234259;outline-offset:0}
+#matrix b{font-size:17px}
+#matrix span{font-family:Consolas,monospace}
+#matrix .label{font-size:14px;font-weight:600}
+.caption{display:block;color:var(--muted);font-size:12px;font-weight:400}
+.good,.bad,.nil{font:600 12px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;border-radius:4px;padding:1px 8px;justify-self:center}
+.good{color:var(--good);background:#dff3eb}.bad{color:var(--bad);background:#fee9e2}.nil{color:#565d6b;background:#e5ebef}
+#explain{border-top:1px solid var(--line);margin-top:15px;padding-top:13px}
+#source{color:var(--good);display:inline-block;font-size:13px;margin:6px 0;overflow-wrap:anywhere;text-underline-offset:3px}
+code,pre,.mono{font:14px/1.5 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}
+pre{padding:10px;background:#f2f6f4;border-radius:8px;margin:7px 0 12px}
+#path{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}
+#path div{text-align:center;border-bottom:2px solid #9ebfb4;padding:7px 0;position:relative}
+#path div:not(:last-child)::after{content:"→";position:absolute;right:-11px;top:28px;color:#819c9d}
+#path b{display:block;font:600 24px/1.3 Consolas,monospace}
+#raw{background:#f5f3ec;color:#343e4a}
+#choice{font-size:14px;margin-top:12px}
+#recap{font-weight:600;font-size:14px;padding-top:10px}
+#id{font-size:12px}
+footer{margin-top:14px}
+@media(max-width:930px){.cols{grid-template-columns:1fr}.stats{flex-wrap:wrap}.stats div{min-width:0;flex:auto}#gate{margin-left:0;max-width:100%}}
+@media(max-width:590px){main{padding-inline:12px}header small{display:none}.controls{display:grid;grid-template-columns:1.25fr 1fr;width:100%;gap:6px}
+select{padding:8px 4px;font-size:13px}section{padding:13px}.stats{padding:14px;display:grid;grid-template-columns:1fr 1fr;gap:9px}
+#gate{grid-column:1/-1;font-size:13px}.stats b{font-size:21px}#matrix{gap:6px}#matrix button,#matrix .label{font-size:13px}#matrix b{font-size:15px}#matrix button em{padding-inline:5px}
+#path small{font-size:12px}nav button{padding:7px 10px}.context{gap:6px}.head{margin-block:14px}}
+</style>
+<main>
+<header><div><b>verisec</b><i>RESUME / 01</i></div><small>32 个项目　·　64 组干预　·　2,048 道程序题</small></header>
+<div class="head"><div><h1>改写一个变量，结果该不该变？</h1><p class="note">末两项只交换顺序。每个格子单独提问，模型看不到其他回答。</p></div>
+<div class="controls">
+<select id="model" aria-label="模型和读出"><option value="Q7/open">7B · 自然回答</option><option value="Q7/paired-1.0">7B · 关闭重复惩罚</option><option value="Q7/digits">7B · 数字概率</option><option value="Q1/open">1.5B · 自然回答</option><option value="Q1/paired-1.0">1.5B · 关闭重复惩罚</option><option value="Q1/digits">1.5B · 数字概率</option><option value="DS/open">DeepSeek · 自然回答</option><option value="DS/digits">DeepSeek · 数字概率</option></select>
+<select id="mode" aria-label="干预方式"><option value="live">改写有效变量</option><option value="dead">写入无关变量</option><option value="guard">分支不可达</option><option value="natural">原始计算</option><option value="resume">仅看最后两步</option></select></div></div>
+<div class="stats" aria-live="polite"><div><small>第一行 · 回答改变</small><b id="switch"></b></div><div><small>第二行 · 回答改变</small><b id="false"></b></div><div><small>四次全部算对</small><b id="all"></b></div><div><small>无效回答</small><b id="invalid"></b></div><p id="gate"></p></div>
+<div class="cols"><section>
+<nav><button id="prev" aria-label="上一组">←</button><select id="block" aria-label="切换题组"></select><button id="next" aria-label="下一组">→</button></nav>
+<h2 id="title"></h2><div class="context"><label for="prefix">前三个输入</label><select id="prefix" aria-label="输入前缀"></select></div>
+<div id="matrix"></div><p class="note" id="explain"></p><p id="recap"></p>
+</section><section aria-live="polite">
+<h2 id="focus"></h2><a id="source" target="_blank" rel="noreferrer"></a>
+<pre id="details"></pre><h3 id="watch"></h3><div id="path"></div>
+<p class="note" id="choice"></p><pre id="raw"></pre>
+<p class="note" id="comparison"></p><span class="note mono" id="id"></span>
+</section></div>
+<footer class="note">顶部统计合并两组项目。前两项记录回答是否改变，第三项要求四个整数全部正确。无效回答不会被计为改变。<br>轨迹来自 Python 执行。查看「数字概率」时，判定选取首个词元上原始概率最高的数字，右侧同时保留自由回答。关闭重复惩罚是追加的解码对照。</footer>
+</main>
+<script>
+const data=__DATA__
+const $=id=>document.getElementById(id)
+const label={profit:"一次买卖最大收益",sum:"最大连续和",product:"最大连续积",loot:"不相邻最大和"}
+const notes={live:"在还剩两轮时写入指定值。第一行应当改变返回值，第二行应保持不变。",dead:"写入另一个从未使用的局部变量。两行的真实结果都不应随写入值改变。",guard:"只有循环编号等于 7 才会写入，本题不可能执行到。两行都不应改变。",natural:"分别从两组真实输入开始执行。没有额外写入。两列使用不同的输入前缀。",resume:"直接给出该时刻的局部变量，把剩下两轮展开为顺序语句。没有执行前缀。"}
+function add(root,tag,text,cls=""){
+ const el=document.createElement(tag)
+ el.textContent=text
+ el.className=cls
+ root.append(el)
+ return el
+}
+const fmt=v=>v==null?"无效":v
+const arr=x=>"["+x.join(", ")+"]"
+let pick=0
+data.blocks.forEach((b,i)=>$("block").add(new Option(String(i+1).padStart(2,"0")+" / 64 · "+b.group+" · "+label[b.family],i)))
+function refresh(){
+ const r=$("model").value,m=$("mode").value,i=+$("prefix").value
+ const b=data.blocks[+$("block").value],stat=data.stats[r],z=stat.stats[m],n=z[1]
+ const full=!["natural","resume"].includes(m)
+ $("prefix").disabled=!full
+ $("prefix").parentNode.style.display=full?"flex":"none"
+ $("switch").textContent=z[2]+"/"+n
+ $("false").textContent=z[3]+"/"+n
+ $("all").textContent=z[8]+"/"+n
+ $("invalid").textContent=z[10]+"/"+4*n
+ $("gate").textContent=(stat.gate?"通过基础校准。":"校准未通过，仅供诊断。")+(r.endsWith("1.0")?"追加的解码复查。":"")+(["dead","guard"].includes(m)?"两行都应保持不变。":"第一行应改变，第二行应不变。")
+ $("gate").className=stat.gate?"":"warn"
+ $("title").textContent=m==="natural"?"换用另一条真实输入":m==="resume"?"从两种状态继续计算":"在最后两轮前尝试写入 "+(m==="dead"?b.dead:b.slot)
+ const grid=$("matrix")
+ grid.replaceChildren()
+ add(grid,"small","最后两项")
+ for(let j=0;j<2;j++){
+  let a=add(grid,"div","")
+  add(a,"b",m==="natural"?arr(b.prefixes[j]).replaceAll(" ",""):(m==="resume"?"起点 ":"写入 ")+b.states[j])
+  if(full)add(a,"small",i===j?"原值":"替换值","caption")
+ }
+ function read(t,j){
+  const key=[t,m,full?i:j,j].join(",")
+  const h=["dead","guard"].includes(m)?i:j
+  const actual=b.truth[t][h],v=b.answers[r][key]
+  return {key,h,actual,y:v[0],raw:v[1],correct:actual===v[0]}
+ }
+ let hits=0
+ for(let t=0;t<2;t++){
+  const lbl=add(grid,"div",arr(b.tails[t]),"label")
+  add(lbl,"small",read(t,0).actual===read(t,1).actual?"应当不变":"应当改变","caption")
+  for(let j=0;j<2;j++){
+   const a=read(t,j),pos=2*t+j
+   hits+=Number(a.correct)
+   const btn=add(grid,"button","")
+   btn.setAttribute("aria-pressed",String(pick===pos))
+   add(btn,"span","真实 "+a.actual)
+   add(btn,"b","模型 "+fmt(a.y))
+   add(btn,"em",a.y==null?"格式无效":a.correct?"✓ 正确":"× 错误",a.y==null?"nil":a.correct?"good":"bad")
+   btn.onclick=()=>{pick=pos;refresh();grid.querySelectorAll("button")[pos].focus({preventScroll:true})}
+  }
+ }
+ $("explain").textContent=notes[m]
+ $("recap").textContent="所选四次调用，模型答对 "+hits+" 次。"
+ const t=pick>>1,j=pick%2,c=read(t,j)
+ $("source").href=b.url
+ $("source").textContent=b.repo+" ↗"
+ $("focus").textContent=label[b.family]+"　·　"+(t?"第二行":"第一行")
+ let prefix=b.prefixes[full?i:j]
+ let line=m==="resume"?"剩余输入　"+arr(b.tails[t]):"完整输入　"+arr(prefix.concat(b.tails[t]))
+ line+="\n"+b.var+" 在题中记为 "+b.slot
+ line+="\n"+(full?("原值 "+b.states[i]+"　"+(m==="dead"?"另写 "+b.dead+" = "+b.states[j]:m==="guard"?"未执行写入":"写入 "+b.slot+" = "+b.states[j])):"起始状态 "+b.slot+" = "+b.states[j])
+ $("details").textContent=line
+ $("watch").textContent="局部变量 "+b.slot+" 的实际轨迹"
+ const path=$("path")
+ path.replaceChildren()
+ b.observed[t][c.h].forEach((v,h)=>{
+  let el=add(path,"div","")
+  add(el,"small",["剩两轮时","剩一轮时","返回之前"][h])
+  add(el,"b",v)
+ })
+ $("choice").textContent="程序返回 "+c.actual+"，当前读出为 "+fmt(c.y)+"。自由回答原文如下。"
+ $("raw").textContent=JSON.stringify(c.raw)
+ let other=""
+ if(!r.startsWith("DS/")){
+  const base=r.split("/")[0]
+  const native=b.answers[base+"/open"][c.key][0],neutral=b.answers[base+"/paired-1.0"][c.key][0]
+  other="默认解码 "+fmt(native)+"　·　关闭重复惩罚 "+fmt(neutral)
+ }
+ $("comparison").textContent=other
+ $("id").textContent="Block "+b.id
+}
+function step(delta){
+ $("block").selectedIndex=($("block").selectedIndex+64+delta)%64
+ const b=data.blocks[+$("block").value]
+ $("prefix").replaceChildren()
+ b.prefixes.forEach((x,i)=>$("prefix").add(new Option(arr(x)+"　·　原值 "+b.states[i],i)))
+ pick=0
+ refresh()
+}
+$("prev").onclick=()=>step(-1)
+$("next").onclick=()=>step(1)
+$("block").onchange=()=>step(0)
+$("model").onchange=$("prefix").onchange=$("mode").onchange=refresh
+step(0)
+</script>
+</html>

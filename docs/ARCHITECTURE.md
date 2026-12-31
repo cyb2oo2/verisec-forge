@@ -1,6 +1,12 @@
 # verisec · Architecture
 
-## Crossed program judgments and execution states
+## Reachable intermediate states and decoding sensitivity
+
+[中文报告与审稿](../verisec/resume/README.md) · [English](../verisec/resume/ENGLISH.md) · [Replay](../verisec/resume/explore.html) · [Tables](../verisec/resume/TABLES.md) · [Sources](../verisec/resume/CASES.md) · [Reproduce](../verisec/resume/REPRODUCE.md)
+
+A scalar checkpoint has two reachable settings. Execute both in two permutations of the final inputs. Compare meaningful writes, dead assignments, unreachable branches, natural runs and unrolled continuations. Independent line events check that the remaining locals match the donor history. Model answers are graded separately from these executions.
+
+## Earlier study · Crossed program judgments and execution states
 
 [中文报告与审稿](../verisec/trace/README.md) · [English](../verisec/trace/ENGLISH.md) · [Replay](../verisec/trace/explore.html) · [Tables](../verisec/trace/TABLES.md) · [Sources](../verisec/trace/CASES.md) · [Reproduce](../verisec/trace/REPRODUCE.md)
 

@@ -2,6 +2,8 @@
 
 [中文与详细审稿](README.md) · [All tables](TABLES.md) · [Authors and calls](CASES.md) · [Offline browser](explore.html) · [Reproduction and external answers](REPRODUCE.md)
 
+**Follow-up.** Free responses below inherited the checkpoint repetition penalty of 1.1. A [paired decoding audit on the next study](../resume/ENGLISH.md) set only that parameter to 1.0. The 7B model recovered 46/96 returns and 23/96 joint answers, with 56/96 contradictions and 48/96 verdicts correct. The original scores are retained as run-specific results.
+
 Qwen2.5-Coder 7B Instruct correctly judged 48/96 claims on held-out Python calls, predicted 29/96 actual returns and got **both right on 11 calls**. Its verdict and independently generated number contradicted each other on 67 calls. The last two counts come from a post-score consistency audit. They reproduced without batching. When a trusted interpreter supplied the answer in the prompt, the model got all 96 comparisons right.
 
 ## Design

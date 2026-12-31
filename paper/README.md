@@ -1,6 +1,12 @@
 # verisec · Paper status
 
-## Crossed program judgments and execution states
+## Reachable intermediate states and decoding sensitivity
+
+[中文报告与审稿](../verisec/resume/README.md) · [English](../verisec/resume/ENGLISH.md) · [Replay](../verisec/resume/explore.html) · [Tables](../verisec/resume/TABLES.md) · [Sources](../verisec/resume/CASES.md) · [Reproduce](../verisec/resume/REPRODUCE.md)
+
+Internal assessment 5/10, Reject. Matched executable interventions and a controlled decoding replay expose useful measurement issues. The sample is composed of four exercise families, with only one fully calibrated primary checkpoint. The two cohorts do not establish transfer to new algorithms or any internal neural mechanism.
+
+## Earlier study · Crossed program judgments and execution states
 
 [中文报告与审稿](../verisec/trace/README.md) · [English](../verisec/trace/ENGLISH.md) · [Replay](../verisec/trace/explore.html) · [Tables](../verisec/trace/TABLES.md) · [Sources](../verisec/trace/CASES.md) · [Reproduce](../verisec/trace/REPRODUCE.md)
 
