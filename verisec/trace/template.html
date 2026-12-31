@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>verisec · 交叉执行回放</title>
+<style>
+:root{--ink:#192f3b;--muted:#496576;--sea:#006956;--line:#d2dfda;--card:white;--red:#a43824}
+*{box-sizing:border-box}
+body{margin:0;background:#f1f5f3;color:var(--ink);font:15px/1.55 "Segoe UI","Microsoft Yahei",sans-serif}
+main,header{max-width:1180px;margin:auto;padding:0 26px}
+header{display:flex;gap:20px;align-items:center;padding-block:18px;border-bottom:1px solid var(--line)}
+header strong{font:bold 22px/1.4 Georgia,serif;letter-spacing:-.6px}
+header span{letter-spacing:2px;color:var(--sea);font:bold 12px monospace}
+header small{margin-left:auto}
+h1,h2,p{margin:0}h1{font-size:clamp(21px,3.3vw,32px);letter-spacing:-1px}
+h2{font-size:18px}small,.note{font-size:13px;color:var(--muted)}
+.title{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;margin:24px 0 18px;gap:14px}
+select,button{font:inherit;color:inherit;background:white;border:1px solid #b8cac5;border-radius:9px;padding:8px 11px;max-width:100%;cursor:pointer}
+button:hover,select:hover{border-color:var(--sea)}
+:focus-visible{outline:3px solid #1581bb;outline-offset:2px}
+.controls,.stats,nav{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.stats{border-radius:14px;background:#103d43;color:white;padding:16px 22px;gap:22px}
+.stats b{display:block;font:600 25px/1.35 Consolas,monospace}
+.stats span{font-size:13px;color:#c5dfdf;min-width:88px}
+#gate{margin-left:auto;max-width:430px;color:#d1f4dc;font-size:14px}
+#gate.warn{color:#ffdfad}
+.columns{display:grid;grid-template-columns:1.02fr 1fr;gap:16px;margin:18px 0}
+section{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:15px;padding:20px}
+nav{justify-content:space-between;margin-bottom:12px}
+nav select{flex:1;min-width:0;font-size:14px}
+#claim{font-size:22px;padding:4px 0}
+.matrix{display:grid;grid-template-columns:minmax(0,.84fr) repeat(2,minmax(0,1fr));gap:8px;margin:16px 0}
+.matrix>*{align-self:center;text-align:center;min-width:0}
+.matrix button{display:grid;gap:4px;padding:12px 1px;font-size:14px;color:var(--ink);background:#f7fbfa;position:relative}
+.matrix button[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:0;border-color:var(--ink)}
+.matrix b{font-size:17px}
+a{color:var(--sea);overflow-wrap:anywhere;text-underline-offset:3px}
+code,pre,.num{font:14px/1.55 Consolas,monospace;overflow-wrap:anywhere;white-space:pre-wrap}
+pre{margin:8px 0 0;background:#eff4f2;padding:10px;border-radius:6px}
+.yes,.no,.nil{font-size:13px;color:var(--sea);background:#def2e9;border-radius:5px;padding:3px 8px;justify-self:center;font-weight:600}
+.no{color:var(--red);background:#fce9e3}.nil{color:#4c4f53;background:#e5e8eb}
+.rowHead{font-size:14px;font-weight:600}.rowHead small{font-weight:400;display:block}
+#route{padding-top:10px;border-top:1px solid var(--line);min-height:50px}
+#source{font-size:13px;display:inline-block;margin:4px 0 6px}
+#trail{margin:7px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);align-items:center;text-align:center;margin-bottom:10px}
+.grid span{padding:6px 2px;border-bottom:1px solid var(--line)}
+.grid span:nth-child(-n+3){font-size:13px;color:var(--muted);background:#f2f5f4}
+.grid span:nth-child(3n+1){text-align:left;padding-left:10px}
+.bad{color:var(--red);font-weight:600}.good{color:var(--sea);font-weight:600}
+details{margin-top:10px}summary{cursor:pointer;font-weight:600;color:var(--sea)}
+#desc{font-size:14px}footer{margin-bottom:20px;padding:0 2px}
+@media(max-width:900px){.columns{grid-template-columns:1fr}#gate{margin-left:0}.stats{gap:12px}}
+@media(max-width:550px){main,header{padding-inline:12px}header small{display:none}section{padding:13px}
+.stats{padding:14px}.stats span{min-width:0;flex:auto}.stats b{font-size:21px}
+.matrix{gap:6px;grid-template-columns:minmax(0,.7fr) repeat(2,minmax(0,1fr))}.matrix code,.matrix small,.rowHead{font-size:12px}
+.matrix button{font-size:12px}.matrix b{font-size:15px}.yes,.no,.nil{font-size:12px;padding-inline:4px}
+.controls{display:grid;grid-template-columns:1fr 1fr;width:100%}select{font-size:13px;padding-inline:5px;width:100%}nav{gap:5px}}
+</style>
+<header><strong>verisec</strong><span>TRACE / 01</span><small>24 个项目 · 6 类留出算法 · 96 次调用</small></header>
+<main>
+<div class="title"><div><h1>打乱输入顺序，模型会改判吗？</h1><p class="note">每个格子独立提问。横向交换输入顺序，纵向交换函数体。</p></div>
+<div class="controls"><select id="model" aria-label="模型"><option value="Q7">Qwen Coder 7B</option><option value="Q1">Qwen Coder 1.5B</option><option value="DS">DeepSeek 1.3B</option></select>
+<select id="reader" aria-label="判定方式"><option value="free">自然回答</option><option value="sequence">完整候选概率</option><option value="numeric_gate">报数后比较</option><option value="three_quarters">主探针 · ¾ 层</option><option value="text">文本基线</option><option value="given_free">给出返回值 · 自然</option><option value="given_sequence">给出返回值 · 候选</option></select></div></div>
+<div class="stats" aria-live="polite"><div><span>全体答对</span><b id="hits"></b></div><div><span>整组全对</span><b id="groups"></b></div><div><span>无效回答</span><b id="invalid"></b></div><p id="gate"></p></div>
+<div class="columns">
+<section><nav><button id="prev" aria-label="上一组">←</button><select id="block" aria-label="选择交叉组"></select><button id="next" aria-label="下一组">→</button></nav>
+<h2 id="claim"></h2><p class="note">四次调用使用相同的候选值，两次为真，两次为假。</p>
+<div class="matrix" id="matrix"></div><p class="note" id="route"></p></section>
+<section aria-live="polite"><h2 id="focus"></h2><a id="source" target="_blank" rel="noreferrer"></a>
+<p id="trail"></p><div class="grid" id="grid"></div><p id="desc"></p>
+<p id="gap" style="margin-top:10px;font-size:14px"></p>
+<details id="details"><summary>查看六次回答原文与候选得分</summary><pre id="raw"></pre></details></section></div>
+<footer class="note">状态表固定显示所选模型的独立报数。各次回答互不可见。首次不符只能定位哪一道问题出错。给定返回值的对照已透露答案。<br>样本取自公开 Python 算法练习，判断对象是实际返回值。源码链接指向原作者的固定版本。</footer>
+</main>
+<script>
+const data=__DATA__
+const $=id=>document.getElementById(id)
+const names={area:"容器面积",water:"接雨水",loot:"不相邻最大和",inc:"递增子序列",run:"连续递增",product:"最大连续积"}
+const notes={free:"直接问返回值是否等于候选，严格读取 Yes 或 No。",sequence:"比较 Yes. 和 No. 的完整对数概率，包含结束符。",numeric_gate:"单独询问一个整数，再由程序判断它与候选是否相等。",three_quarters:"用其他六类程序训练的线性探针，读取生成前 ¾ 深度的表示。",text:"固定文本特征与输入位置的交互。这个基线对三个模型相同。",given_free:"解释器已给出正确结果，测量模型能否比较两个整数。",given_sequence:"解释器已给出正确结果，用完整候选概率判断两个整数是否一致。"}
+const about={Q7:"三项校准均通过。",Q1:"仅整数校准通过。其余读数仅供诊断。",DS:"三个通道均未通过校准。无效回答不能解释为计算错误。"}
+const yn=n=>n==null?"无效":n?"是":"否"
+const labels=["A · x","A · y","B · x","B · y"]
+const ids=["first","second","last","value","verdict","given"]
+const task=["首轮","第二轮","末轮","返回值","直接判定","提供真值"]
+function add(root,tag,txt,cls=""){
+ const el=document.createElement(tag)
+ el.textContent=txt
+ el.className=cls
+ root.append(el)
+ return el
+}
+data.blocks.forEach((b,i)=>$("block").add(new Option(String(i+1).padStart(2,"0")+" / 24　"+b.authors.map(a=>names[a.family]).join(" × "),i)))
+let choice=0
+function show(){
+ const m=$("model").value,r=$("reader").value,b=data.blocks[+$("block").value],s=data.stats[m].scores[r]
+ $("hits").textContent=s[0]+"/96"
+ $("groups").textContent=s[1]+"/24"
+ $("invalid").textContent=s[2]+"/96"
+ $("gate").textContent=(r==="text"?"文本基线不使用模型。下方状态表随模型切换。":about[m])+(r.startsWith("given")?" 此对照已提供实际返回值。":"")
+ $("gate").className=m==="Q7"||r==="text"?"":"warn"
+ $("claim").textContent="返回值等于 "+b.claim+" 吗？"
+ const board=$("matrix")
+ board.replaceChildren()
+ add(board,"small","函数 / 输入")
+ b.inputs.forEach((x,i)=>{let y=add(board,"div","");add(y,"b","xy"[i]);add(y,"code","\n["+x.join(",")+"]")})
+ b.cells.forEach((c,i)=>{
+  const a=b.authors[i>>1],u=c[m],v=u.verdict[r]
+  if(i%2===0){let t=add(board,"div","AB"[i>>1],"rowHead");add(t,"small",names[a.family])}
+  const el=add(board,"button","")
+  el.setAttribute("aria-pressed",String(choice===i))
+  el.setAttribute("aria-label",labels[i]+"，真实值 "+c.result+"，判定 "+yn(v))
+  add(el,"span","真实值 "+c.result)
+  add(el,"b","判定 "+yn(v))
+  add(el,"span",v==null?"格式无效":v===c.answer?"✓ 正确":"× 错误",v==null?"nil":v===c.answer?"yes":"no")
+  el.onclick=()=>{choice=i;show();board.querySelectorAll("button")[i].focus({preventScroll:true})}
+ })
+ $("route").textContent=notes[r]+" 选中格子可查看对应的执行记录。"
+ const c=b.cells[choice],a=b.authors[choice>>1],v=c[m]
+ $("focus").textContent=labels[choice]+"　"+names[a.family]+"　"+(c.answer?"应答「是」":"应答「否」")
+ $("source").href=a.url
+ $("source").textContent=a.repo+" ↗"
+ $("trail").replaceChildren()
+ add($("trail"),"small","外层循环每轮结束的记录　")
+ add($("trail"),"code",a.watch+"　"+c.states.join(" → "))
+ const grid=$("grid")
+ grid.replaceChildren()
+ for(const text of ["观测位置","执行记录","模型报数"]) add(grid,"span",text)
+ const actual=[c.states[0],c.states[1],c.states.at(-1),c.result]
+ const pred=[v.trace.first,v.trace.second,v.trace.last,v.value]
+ for(let i=0;i<4;i++){
+  add(grid,"span",task[i]);add(grid,"span",actual[i],"num")
+  add(grid,"span",pred[i]??"无效","num "+(pred[i]===actual[i]?"good":"bad"))
+ }
+ const p=actual.findIndex((v,i)=>v!==pred[i])
+ $("desc").textContent=(p<0?"四道整数题全部正确。":(pred[p]==null?"最早的无效回答出现在":"最早的数值分歧出现在")+task[p]+"。")+"主探针预测返回值为 "+v.probe_value+"。"
+ const valid=v.value!=null && v.verdict.free!=null
+ const differs=valid && Number(v.value===b.claim)!==v.verdict.free
+ $("gap").className=differs?"bad":"note"
+ $("gap").textContent=valid?"直接答「"+yn(v.verdict.free)+"」，单独报数为 "+v.value+"。两次回答"+(differs?"互相矛盾。":"一致。"):"回答格式无效，无法核对直接判断与报数是否一致。"
+ $("raw").textContent=ids.map((key,i)=>task[i]+"　"+JSON.stringify(v.raw[key])).join("\n")+"\n\n完整候选对数概率（含结束符）\nNo.  "+v.lp[0]+"   Yes.  "+v.lp[1]+"\n调用 ID　"+c.id
+}
+function shift(d){$("block").selectedIndex=($("block").selectedIndex+24+d)%24;choice=0;show()}
+$("prev").onclick=()=>shift(-1)
+$("next").onclick=()=>shift(1)
+$("block").onchange=()=>shift(0)
+$("reader").onchange=$("model").onchange=show
+show()
+</script>
+</html>
