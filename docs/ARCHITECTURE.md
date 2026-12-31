@@ -1,6 +1,12 @@
 # verisec · Architecture
 
-## Answer encoding and source dependence
+## Crossed program judgments and execution states
+
+[中文报告与审稿](../verisec/trace/README.md) · [English](../verisec/trace/ENGLISH.md) · [Replay](../verisec/trace/explore.html) · [Tables](../verisec/trace/TABLES.md) · [Sources](../verisec/trace/CASES.md) · [Reproduce](../verisec/trace/REPRODUCE.md)
+
+Cross two pinned Python functions with two permutations of one array. Keep a fixed claim. Verify raw statements and standardized functions against bounded specifications and check loop observations independently. Compare ordinary generation, complete candidate probabilities, open state questions and a linear readout fitted on six other algorithm families. The language model stays frozen.
+
+## Earlier study · Answer encoding and source dependence
 
 [中文报告与审稿](../verisec/invariance/README.md) · [English](../verisec/invariance/ENGLISH.md) · [Tables](../verisec/invariance/TABLES.md) · [Sources](../verisec/invariance/CASES.md) · [Reproduce](../verisec/invariance/REPRODUCE.md)
 

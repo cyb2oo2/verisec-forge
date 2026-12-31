@@ -2,6 +2,14 @@
 
 [![CI](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml)
 
+**Can a model judge the result of a call without predicting it correctly?**
+
+[中文报告与审稿](verisec/trace/README.md) · [English](verisec/trace/ENGLISH.md) · [Replay](verisec/trace/explore.html) · [Tables](verisec/trace/TABLES.md) · [Sources](verisec/trace/CASES.md) · [Reproduce](verisec/trace/REPRODUCE.md)
+
+Qwen2.5-Coder 7B got 48/96 direct decisions right and 29/96 open integers right on Python calls from 24 held-out projects. Only 11 calls were right on both. In an exploratory check, 67 pairs of answers contradicted each other, including on an unpadded rerun. The frozen linear probe got 48/96. Supplying the true result raised direct decisions to 96/96. That control asks only for comparison. These are behavior measurements on exercises.
+
+## Earlier study · Answer encoding and source dependence
+
 **Can an answer change when the visible text stays identical?**
 
 [中文报告与审稿](verisec/invariance/README.md) · [English](verisec/invariance/ENGLISH.md) · [Tables](verisec/invariance/TABLES.md) · [Sources](verisec/invariance/CASES.md) · [Reproduce](verisec/invariance/REPRODUCE.md)

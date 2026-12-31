@@ -1,6 +1,12 @@
 # verisec · Result status
 
-## Answer encoding and source dependence
+## Crossed program judgments and execution states
+
+[中文报告与审稿](../verisec/trace/README.md) · [English](../verisec/trace/ENGLISH.md) · [Replay](../verisec/trace/explore.html) · [Tables](../verisec/trace/TABLES.md) · [Sources](../verisec/trace/CASES.md) · [Reproduce](../verisec/trace/REPRODUCE.md)
+
+The primary Qwen2.5-Coder 7B probe got 48/96 on new project owners and algorithm families. The text control and complete candidate scoring both got 49/96. The predeclared evidence threshold failed. The 67/96 conflicting word and integer answers are exploratory. The smaller models failed the verdict calibration gates.
+
+## Earlier study · Answer encoding and source dependence
 
 [中文报告与审稿](../verisec/invariance/README.md) · [English](../verisec/invariance/ENGLISH.md) · [Tables](../verisec/invariance/TABLES.md) · [Sources](../verisec/invariance/CASES.md) · [Reproduce](../verisec/invariance/REPRODUCE.md)
 

@@ -92,3 +92,34 @@ def test_trace_raw_consistency():
         joint += predicted == c["answer"] and n == c["result"]
     assert (conflicts, joint) == (67, 11)
     assert artifact("single/summary.json")["contradictions"] == conflicts
+
+
+def test_trace_portable_evaluator(tmp_path):
+    q = artifact("catalog.json")
+    primary = [k for k, v in q["entries"].items() if v["group"] != "train" and v["task"] != "given"]
+    control = [k for k, v in q["entries"].items() if v["task"] == "given"]
+    assert (len(primary), len(control)) == (552, 96)
+    for model, z in artifact("results.json").items():
+        raw = artifact("raw/" + model + ".json")["free"]
+        for name, keys in (("primary", primary), ("control", control)):
+            (tmp_path / name).write_bytes(b"".join(
+                json.dumps({"id": k, "text": raw[k][0]}).encode() + b"\n" for k in reversed(keys)))
+        result = json.loads(run("audit_answers.py", "score", str(tmp_path / "primary"),
+                                "--oracle", str(tmp_path / "control")))
+        assert result["verdict"] == z["paired"]["free"]
+        assert result["given_return_control"] == z["paired"]["given_free"]
+        assert result["numeric_gate"] == z["paired"]["numeric_gate"]
+        assert result["returns"] == z["values"]["value"]
+        assert result["states"] == z["timeline"]
+        assert result["transitions"] == z["gaps"]["numeric_gate"]
+        assert result["calibration"] == {k: z["gates"][k] for k in ("word", "number")}
+    run("-c", """
+from audit_answers import load, Path
+import sys
+try:
+    load(Path(sys.argv[1]), [])
+except ValueError:
+    pass
+else:
+    raise AssertionError("unexpected IDs accepted")
+""", str(tmp_path / "control"))

@@ -1,6 +1,12 @@
 # verisec · Paper status
 
-## Answer encoding and source dependence
+## Crossed program judgments and execution states
+
+[中文报告与审稿](../verisec/trace/README.md) · [English](../verisec/trace/ENGLISH.md) · [Replay](../verisec/trace/explore.html) · [Tables](../verisec/trace/TABLES.md) · [Sources](../verisec/trace/CASES.md) · [Reproduce](../verisec/trace/REPRODUCE.md)
+
+Internal review 5/10, Reject. The 7B natural verdict and open integer were jointly right on 11 of 96 held-out calls. Crossed cases and a second execution observer strengthen the measurement. Only 12 project pairs, one calibrated verdict model and no causal intervention support a narrow conclusion. See the report for the distinction between planned analyses and subsequent checks.
+
+## Earlier study · Answer encoding and source dependence
 
 [中文报告与审稿](../verisec/invariance/README.md) · [English](../verisec/invariance/ENGLISH.md) · [Tables](../verisec/invariance/TABLES.md) · [Sources](../verisec/invariance/CASES.md) · [Reproduce](../verisec/invariance/REPRODUCE.md)
 
