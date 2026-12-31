@@ -40,13 +40,15 @@ def labels(name):
 
 def variants(b):
     for side in range(2):
-        for mask in ("00","01","10","11","base"):
-            yield side,mask
+        yield side,"base",0
+        for mask,order in product(("00","01","10","11"),range(2)):
+            yield side,mask,order
 
 
-def codeid(b,side,mask):
-    return sha(["cue",b["id"],side,mask])[:16]
+def codeid(b,side,mask,order):
+    return sha(["cue",b["id"],side,mask,order])[:16]
 
 
-def slots(b,mask):
-    return [b["answers"][i] if c=="1" else b["fillers"][i] for i,c in enumerate(mask)]
+def slots(b,mask,order):
+    pair=[b["answers"][i] if c=="1" else b["fillers"][i] for i,c in enumerate(mask)]
+    return pair[::-1] if order else pair
