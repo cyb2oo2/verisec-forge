@@ -1,6 +1,12 @@
 # verisec · Architecture
 
-## Reachable intermediate states and decoding sensitivity
+## Unused digits and repetition penalties
+
+[中文报告与审稿](../verisec/digits/README.md) · [English](../verisec/digits/ENGLISH.md) · [Replay](../verisec/digits/explore.html) · [Tables](../verisec/digits/TABLES.md) · [Sources](../verisec/digits/CASES.md) · [Reproduce](../verisec/digits/REPRODUCE.md)
+
+Cross two independent unused constants with input permutations that change the correct answer. Check exact token edits, preserve the complete token multiset on input exchanges, and store raw digit scores separately from the decoder and final answer. The follow-up isolates penalties on the two inserted digits.
+
+## Earlier study · Reachable intermediate states and decoding sensitivity
 
 [中文报告与审稿](../verisec/resume/README.md) · [English](../verisec/resume/ENGLISH.md) · [Replay](../verisec/resume/explore.html) · [Tables](../verisec/resume/TABLES.md) · [Sources](../verisec/resume/CASES.md) · [Reproduce](../verisec/resume/REPRODUCE.md)
 

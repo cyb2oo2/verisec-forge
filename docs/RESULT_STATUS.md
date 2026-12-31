@@ -1,6 +1,12 @@
 # verisec · Result status
 
-## Reachable intermediate states and decoding sensitivity
+## Unused digits and repetition penalties
+
+[中文报告与审稿](../verisec/digits/README.md) · [English](../verisec/digits/ENGLISH.md) · [Replay](../verisec/digits/explore.html) · [Tables](../verisec/digits/TABLES.md) · [Sources](../verisec/digits/CASES.md) · [Reproduce](../verisec/digits/REPRODUCE.md)
+
+Inserting the correct numeral into an unused tuple caused an additional loss of 41.41 and 48.24 percentage points under a whole-prompt repetition penalty in Qwen2.5-Coder 7B. Both cohorts met the frozen threshold. Two smaller models failed calibration. The two extra localization runs are exploratory.
+
+## Earlier study · Reachable intermediate states and decoding sensitivity
 
 [中文报告与审稿](../verisec/resume/README.md) · [English](../verisec/resume/ENGLISH.md) · [Replay](../verisec/resume/explore.html) · [Tables](../verisec/resume/TABLES.md) · [Sources](../verisec/resume/CASES.md) · [Reproduce](../verisec/resume/REPRODUCE.md)
 

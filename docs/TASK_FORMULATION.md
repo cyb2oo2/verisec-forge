@@ -1,6 +1,12 @@
 # verisec · Task definition
 
-## Reachable intermediate states and decoding sensitivity
+## Unused digits and repetition penalties
+
+[中文报告与审稿](../verisec/digits/README.md) · [English](../verisec/digits/ENGLISH.md) · [Replay](../verisec/digits/explore.html) · [Tables](../verisec/digits/TABLES.md) · [Sources](../verisec/digits/CASES.md) · [Reproduce](../verisec/digits/REPRODUCE.md)
+
+Does an irrelevant digit affect accuracy because the model reacts to the prompt, because decoding penalizes a repeated token, or both? Contrast prompt visibility under three decoding settings. Hold the token multiset constant when changing the correct answer. This identifies decoder sensitivity on a controlled task.
+
+## Earlier study · Reachable intermediate states and decoding sensitivity
 
 [中文报告与审稿](../verisec/resume/README.md) · [English](../verisec/resume/ENGLISH.md) · [Replay](../verisec/resume/explore.html) · [Tables](../verisec/resume/TABLES.md) · [Sources](../verisec/resume/CASES.md) · [Reproduce](../verisec/resume/REPRODUCE.md)
 

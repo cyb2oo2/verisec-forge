@@ -1,6 +1,12 @@
 # Reproducing verisec
 
-## Reachable intermediate states and decoding sensitivity
+## Unused digits and repetition penalties
+
+[中文报告与审稿](verisec/digits/README.md) · [English](verisec/digits/ENGLISH.md) · [Replay](verisec/digits/explore.html) · [Tables](verisec/digits/TABLES.md) · [Sources](verisec/digits/CASES.md) · [Reproduce](verisec/digits/REPRODUCE.md)
+
+Run `python -B -S verisec/digits/verify.py` and `python -B -S verisec/digits/publish.py --check` from the root. The archive contains 26,004 generations, first-step digit scores, a separate exploratory intervention, a source reconstruction tool and an external grader.
+
+## Earlier study · Reachable intermediate states and decoding sensitivity
 
 [中文报告与审稿](verisec/resume/README.md) · [English](verisec/resume/ENGLISH.md) · [Replay](verisec/resume/explore.html) · [Tables](verisec/resume/TABLES.md) · [Sources](verisec/resume/CASES.md) · [Reproduce](verisec/resume/REPRODUCE.md)
 

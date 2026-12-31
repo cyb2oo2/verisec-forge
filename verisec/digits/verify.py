@@ -138,3 +138,7 @@ if __name__=="__main__":
             for m in MODELS:
                 independent(m,q,x)
             print("Matched every outcome and independently enumerated both 65,536-sign contrasts.")
+            from localize import localize
+            check("extra")
+            require(localize()==read("scope-results.json"),"scope replay")
+            print("Verified paired Q7 localization and both unedited control arms.")

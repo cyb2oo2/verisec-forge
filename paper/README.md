@@ -1,6 +1,12 @@
 # verisec · Paper status
 
-## Reachable intermediate states and decoding sensitivity
+## Unused digits and repetition penalties
+
+[中文报告与审稿](../verisec/digits/README.md) · [English](../verisec/digits/ENGLISH.md) · [Replay](../verisec/digits/explore.html) · [Tables](../verisec/digits/TABLES.md) · [Sources](../verisec/digits/CASES.md) · [Reproduce](../verisec/digits/REPRODUCE.md)
+
+Internal assessment 5/10, Reject. The measured decoder interaction replicates across both project cohorts. Its direction is predictable from the processor. The size is informative, but only one model passed calibration and changes to the input can be exploited without reading the function body.
+
+## Earlier study · Reachable intermediate states and decoding sensitivity
 
 [中文报告与审稿](../verisec/resume/README.md) · [English](../verisec/resume/ENGLISH.md) · [Replay](../verisec/resume/explore.html) · [Tables](../verisec/resume/TABLES.md) · [Sources](../verisec/resume/CASES.md) · [Reproduce](../verisec/resume/REPRODUCE.md)
 

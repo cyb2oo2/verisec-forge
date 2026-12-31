@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>无关数字会改变答案吗？ · verisec</title>
+<style>
+*{box-sizing:border-box}
+:root{font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif;color:#192e37;background:#f5f6f2;--ink:#142b38;--faint:#536674;--red:#b5442a;--green:#006859;--line:#d2dbd9}
+body{margin:0}main{max-width:1090px;margin:auto;padding:30px 28px 60px}
+header,section{border-bottom:1px solid var(--line);padding:20px 0}
+header{padding-top:0}h1,h2,p{margin:0}p,.sub{color:var(--faint);font-size:14px}
+h1{font-size:clamp(26px,3vw,36px);letter-spacing:-.02em}h2{font-size:20px}
+h2+p,h1+p{margin-top:5px}nav,.spread,.flex{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+nav,.spread{justify-content:space-between}nav{margin-bottom:16px;font-size:14px}nav b{letter-spacing:.08em}nav b span{color:var(--green)}
+select,button{background:white;border:1px solid #adbbb9;padding:7px 12px;border-radius:7px;color:var(--ink);font:inherit;cursor:pointer;max-width:100%}
+button:hover,select:hover{border-color:var(--green)}button[aria-pressed=true]{background:var(--ink);color:white}
+a{color:var(--green);text-underline-offset:3px;overflow-wrap:anywhere}
+code,.mono,td,.badge{font-family:Consolas,monospace;font-variant-numeric:tabular-nums}
+.badge{color:var(--green);font-weight:bold;font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:15px 0}
+.stat{border:1px solid var(--line);border-radius:10px;padding:12px 16px;background:white}
+.stat b{font-size:22px}.stat small{font-size:13px;color:var(--faint)}
+.good{color:var(--green)}.bad{color:var(--red)}
+.track{height:8px;background:#edf1f0;border-radius:5px;overflow:hidden;flex:1}.track i{display:block;height:100%;background:var(--green)}.track i.hot{background:var(--red)}
+.bar{display:flex;align-items:center;gap:10px;font-size:13px;margin-top:5px}.bar span{width:52px;text-align:right}
+#key{width:min(100%,410px)}
+#meta{margin:9px 0 13px}
+table{background:white;width:100%;border-collapse:collapse;margin:12px 0;font-size:15px;border:1px solid var(--line);table-layout:fixed}
+td,th{padding:10px 5px;text-align:center;border-bottom:1px solid var(--line)}
+th{background:#e9eeeb;font-weight:500;font-size:13px}td button{font:inherit;width:100%;display:block;overflow-wrap:anywhere;min-height:56px;border:none;padding:5px;background:#f7f9f9}
+td button[aria-pressed=true]{outline:2px solid var(--green);background:#d5eee7;color:var(--ink)}
+td button small{display:block;font-size:12px}td button b{font-size:17px}
+#detail td{white-space:pre-wrap;overflow-wrap:anywhere}#detail td:first-child{font:14px system-ui}
+#inputs{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;font-size:16px;margin:10px 0}
+#inputs div{padding:7px 12px;background:#e5efeb;border-left:3px solid var(--green)}
+#arm{display:flex;gap:4px;flex-wrap:wrap;font-size:14px}
+footer{padding-top:15px;font-size:13px;color:var(--faint)}
+@media(max-width:720px){
+h1{font-size:clamp(20px,5.9vw,26px);text-wrap:balance}
+main{padding:16px 12px 30px}.stats{grid-template-columns:1fr;gap:7px}
+.stat{padding:8px 12px}.stat b{font-size:18px}.stat .bar{margin-top:1px}
+#inputs{grid-template-columns:1fr;margin:10px 0;font-size:14px}
+th,td{padding:6px 2px;font-size:12px}td button{padding:4px 0}td button small{font-size:11px}td button b{font-size:15px}
+button,select{font-size:14px;padding:6px 8px}#detail td:first-child{font-size:12px}h2{font-size:18px}#key{width:100%}
+}
+</style>
+<main>
+<header>
+<nav><b>verisec <span>/ DIGITS</span></b><div class="flex">
+<select id="model" aria-label="模型"><option value="Q7">Qwen2.5-Coder 7B</option><option value="Q1">Qwen2.5-Coder 1.5B</option><option value="DS">DeepSeek-Coder 1.3B</option></select>
+<select id="group" aria-label="项目组"><option value="AB">全部项目</option><option value="A">A 组</option><option value="B">B 组</option></select></div></nav>
+<h1>只改一个无关数字，答案会变吗？</h1>
+<p>在函数开头加入从未读取的 <code>aux</code>。对照同一输入，分别让正确数字出现在这行或保持缺席。以下只统计自由回答，无效输出计错。</p>
+</header>
+<section>
+<div class="spread"><h2>正确数字出现前后的准确率</h2><span id="den" class="sub"></span></div>
+<div id="stats" class="stats"></div>
+<p id="effect"></p>
+</section>
+<section>
+<div class="spread"><h2>逐例复核</h2><div class="flex"><button id="prev" aria-label="上一个案例">←</button><button id="next" aria-label="下一个案例">→</button></div></div>
+<div class="spread" id="meta"><select id="key" aria-label="选择案例"></select><a id="link" rel="noreferrer" target="_blank"></a></div>
+<p>两个输入的数字频次相同。横向看无用赋值的影响，纵向看模型能否跟随真实答案变化。点击任意格，查看原始输出和首步概率。</p>
+<div id="inputs"></div>
+<div class="spread"><div id="arm"></div><label class="sub"><input type="checkbox" id="order"> 交换两个位置</label></div>
+<table id="grid" aria-label="逐例预测"></table>
+<p>✓ 表示正确，× 表示错误，∅ 表示格式无效。列名为 <code>aux</code> 的取值，括号下方每格显示回答和正确数字的首步概率。</p>
+</section>
+<section>
+<div class="spread"><h2 id="title"></h2><span class="badge" id="id"></span></div>
+<table id="detail" aria-label="原始预测"></table>
+<p id="extra"></p>
+<p>概率使用全部词表归一化。另一数字取自配对输入的正确结果。关闭惩罚时的概率来自原始分数。只惩罚生成内容时，首步也不扣分。自由回答可以包含多个词元。</p>
+</section>
+<footer>本页含全部 128 组程序配对。汇总只使用加入无用赋值的 2,048 道题。单个案例不能代替跨项目复核。<a href="https://github.com/cyb2oo2/verisec-forge/tree/main/verisec/digits" target="_blank" rel="noreferrer">实验方案、原始数据与限制 ↗</a></footer>
+</main>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+"use strict";
+const data=JSON.parse(document.getElementById("data").textContent),get=id=>document.getElementById(id);
+const arms=["off","full","generated"],names=["关闭惩罚","整段惩罚","只惩罚生成"],families={sum:"最大连续和",product:"最大连续积",area:"最大容水面积",loot:"不相邻最大和"};
+let cases,arm=1,selected="010";
+function node(host,name,txt,cls){
+ const el=document.createElement(name);
+ if(txt!==undefined)el.textContent=txt;
+ if(cls)el.className=cls;
+ host.appendChild(el);return el;
+}
+function pct(val){return (100*val).toFixed(2)+"%"}
+function delta(val){return (val>0?"+":"")+(100*val).toFixed(2)}
+function totals(){
+ const g=data.summary[get("model").value][get("group").value];
+ const stats=get("stats");stats.replaceChildren();
+ arms.forEach((a,j)=>{
+ const t=g.arms[a].total,gap=t.target*2/t.n,box=node(stats,"div",undefined,"stat"),h=node(box,"div",undefined,"spread");
+ node(h,"strong",names[j]);node(h,"small",g.arms[a].gate?"通过校准":"未通过校准");
+ const v=node(box,"div");node(v,"b",delta(gap),gap<0?"bad":"good");node(v,"small"," 个百分点");
+ for(const [label,r] of [["缺席",(t.correct-t.target)/t.n],["出现",(t.correct+t.target)/t.n]]){
+ const line=node(box,"div",undefined,"bar");node(line,"label",label);
+ node(node(line,"div",undefined,"track"),"i",undefined,label==="出现"?"hot":"").style.width=pct(r);node(line,"span",pct(r));
+ }
+ });
+ let e=g.effects.full;
+ get("den").textContent="每种设置 · 出现与缺席各 "+e.n+" 题";
+ get("effect").textContent=(!g.arms.full.gate||!g.arms.off.gate?"校准失败，不能由此评估推理。整段惩罚下无效回答 "+g.arms.full.total.invalid+"/"+g.arms.full.total.n+"。":"")+"整段惩罚与关闭惩罚的差值之差为 "+delta(e.count/e.n)+" 个百分点。预设主检验只看 7B，A、B 两组必须分别通过。";
+}
+function rebuild(){
+ cases=data.cases.filter(c=>get("group").value.includes(c.group));
+ const k=get("key");k.replaceChildren();
+ cases.forEach((c,i)=>node(k,"option",(i+1)+" / "+cases.length+" · "+c.group+" · "+families[c.family]+" · "+c.repo).value=i);
+ draw();
+}
+function draw(){
+ totals();
+ const c=cases[Number(get("key").value)],m=get("model").value,o=Number(get("order").checked);
+ const row=(i,k)=>c.rows[i+k+(k==="base"?0:o)];
+ get("link").href=c.url;get("link").textContent=c.repo+" ↗";
+ get("inputs").replaceChildren();
+ c.inputs.forEach((x,i)=>node(get("inputs"),"div","输入 "+(i+1)+"   ["+x.join(", ")+"] → "+c.answers[i],"mono"));
+ get("arm").replaceChildren();
+ names.forEach((label,j)=>{const btn=node(get("arm"),"button",label);btn.setAttribute("aria-pressed",j===arm);btn.onclick=()=>{arm=j;draw()}});
+ const tab=get("grid");tab.replaceChildren();
+ const labels=["base","00","10","01","11"],head=node(tab,"tr");node(head,"th","输入");
+ for(const k of labels)node(head,"th",k==="base"?"原函数":"("+row(0,k).slots.join(",")+")");
+ for(let i=0;i<2;i++){
+ const tr=node(tab,"tr");node(tr,"th",i+1);
+ for(const k of labels){
+ const a=row(i,k)[m][arm],hit=a[1]===c.answers[i],b=node(node(tr,"td"),"button");
+ b.setAttribute("aria-pressed",i+k===selected);
+ node(b,"b",a[1]===null?"∅":a[1]+(hit?" ✓":" ×"),hit?"good":"bad");node(b,"small",pct(a[2]));
+ b.onclick=()=>{selected=i+k;draw()};
+ }
+ }
+ const i=Number(selected[0]),z=row(i,selected.slice(1));
+ get("id").textContent=c.id+" / "+z.key;
+ get("title").textContent="输入 "+(i+1)+" · "+(z.slots?"aux = ("+z.slots.join(", ")+")":"原函数")+" · 返回 "+c.answers[i];
+ const t=get("detail");t.replaceChildren();const h=node(t,"tr");
+ for(const label of ["设置","完整回答","正确数字 "+c.answers[i],"另一数字 "+c.answers[1-i]])node(h,"th",label);
+ const more=m==="Q7";
+ get("extra").textContent=more?"最后两行是同一批题的事后定位实验。两项均惩罚已生成内容，分别再惩罚提示中无用赋值的两个数字，或它们以外的部分。":"";
+ const labels2=names.concat(["另罚两数字","另罚其余提示"]);
+ z[m].concat(more?z.extra:[]).forEach(([txt,val,p,q],j)=>{
+ const tr=node(t,"tr");node(tr,"td",labels2[j]);node(tr,"td",JSON.stringify(txt),val===c.answers[i]?"good":"bad");
+ node(tr,"td",pct(p));node(tr,"td",pct(q));
+ });
+}
+get("model").onchange=get("order").onchange=get("key").onchange=draw;get("group").onchange=rebuild;
+function move(n){get("key").value=(Number(get("key").value)+cases.length+n)%cases.length;draw()}
+get("next").onclick=()=>move(1);get("prev").onclick=()=>move(-1);rebuild();
+</script>
+</html>

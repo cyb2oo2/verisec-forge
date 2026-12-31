@@ -2,6 +2,14 @@
 
 [![CI](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/cyb2oo2/verisec-forge/actions/workflows/ci.yml)
 
+**Can an unused digit change the answer?**
+
+[中文报告与审稿](verisec/digits/README.md) · [English](verisec/digits/ENGLISH.md) · [Replay](verisec/digits/explore.html) · [Tables](verisec/digits/TABLES.md) · [Sources](verisec/digits/CASES.md) · [Reproduce](verisec/digits/REPRODUCE.md)
+
+On 32 new Python exercise projects, Qwen2.5-Coder 7B accuracy fell from 48.34% to 6.35% when the correct digit replaced an unused constant under the checkpoint’s repetition penalty. Without the penalty it went from 28.61% to 31.45%. Both preregistered cohorts passed. With the penalty off, the model answered both calls correctly on just 50/1,024 input exchanges.
+
+## Earlier study · Reachable intermediate states and decoding sensitivity
+
 **When should a changed variable affect the result?**
 
 [中文报告与审稿](verisec/resume/README.md) · [English](verisec/resume/ENGLISH.md) · [Replay](verisec/resume/explore.html) · [Tables](verisec/resume/TABLES.md) · [Sources](verisec/resume/CASES.md) · [Reproduce](verisec/resume/REPRODUCE.md)
